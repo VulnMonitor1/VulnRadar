@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T21:17:23+00:00",
-  "count": 7863,
+  "generated_at": "2026-12-01T10:45:49+00:00",
+  "count": 7874,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -329346,7 +329346,7 @@
           "CWE-79"
         ],
         "cpe_count": 0,
-        "reference_count": 26
+        "reference_count": 28
       }
     },
     {
@@ -875679,7 +875679,7 @@
           "CWE-362",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -875918,7 +875918,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -884416,7 +884416,7 @@
         "cwe_ids": [
           "CWE-1390"
         ],
-        "cpe_count": 0,
+        "cpe_count": 17,
         "reference_count": 1
       }
     },
@@ -884656,7 +884656,7 @@
           "CWE-822",
           "CWE-829"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -884895,7 +884895,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -885135,7 +885135,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -885302,7 +885302,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -885345,7 +885345,7 @@
         "cwe_ids": [
           "CWE-193"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 1
       }
     },
@@ -886027,14 +886027,14 @@
       "active_threat": false,
       "probability_score": 0.01655,
       "nvd": {
-        "cvss_v3_score": 4.7,
+        "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-94"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -886266,15 +886266,15 @@
       "active_threat": false,
       "probability_score": 0.00327,
       "nvd": {
-        "cvss_v3_score": 4.1,
-        "cvss_v3_severity": "MEDIUM",
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-122",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -886429,7 +886429,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 20,
         "reference_count": 1
       }
     },
@@ -886738,7 +886738,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 21,
         "reference_count": 1
       }
     },
@@ -886970,14 +886970,14 @@
       "active_threat": false,
       "probability_score": 0.00321,
       "nvd": {
-        "cvss_v3_score": 4.1,
+        "cvss_v3_score": 4.4,
         "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -887323,7 +887323,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -887563,7 +887563,7 @@
           "CWE-639",
           "CWE-287"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -887802,7 +887802,7 @@
         "cwe_ids": [
           "CWE-639"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -925348,7 +925348,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 21,
         "reference_count": 1
       }
     },
@@ -925826,7 +925826,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -926316,7 +926316,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -926555,7 +926555,7 @@
         "cwe_ids": [
           "CWE-415"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -926794,7 +926794,7 @@
         "cwe_ids": [
           "CWE-191"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -927033,7 +927033,7 @@
         "cwe_ids": [
           "CWE-191"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -927272,7 +927272,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -927511,7 +927511,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -927750,7 +927750,7 @@
         "cwe_ids": [
           "CWE-73"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -927990,7 +927990,7 @@
           "CWE-125",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -928229,7 +928229,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -928468,7 +928468,7 @@
         "cwe_ids": [
           "CWE-497"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -928574,7 +928574,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -928813,7 +928813,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -928981,7 +928981,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -929220,7 +929220,7 @@
         "cwe_ids": [
           "CWE-522"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -929459,7 +929459,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 20,
         "reference_count": 1
       }
     },
@@ -929698,7 +929698,7 @@
         "cwe_ids": [
           "CWE-121"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -929937,7 +929937,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -930176,7 +930176,7 @@
         "cwe_ids": [
           "CWE-208"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -930415,7 +930415,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -930619,7 +930619,7 @@
           "CWE-36",
           "CWE-306"
         ],
-        "cpe_count": 0,
+        "cpe_count": 21,
         "reference_count": 1
       }
     },
@@ -930762,7 +930762,7 @@
         "cwe_ids": [
           "CWE-401"
         ],
-        "cpe_count": 0,
+        "cpe_count": 12,
         "reference_count": 1
       }
     },
@@ -931001,7 +931001,7 @@
         "cwe_ids": [
           "CWE-787"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -934372,6 +934372,126 @@
       }
     },
     {
+      "cve_id": "CVE-2026-120359",
+      "description": "FindBin::libs versions from 4.1.0 before 5.4.0 for Perl add the current directory to LD_LIBRARY_PATH with the ld_lib option.\n\nWhen LD_LIBRARY_PATH is unset, ld_lib sets it to the directories found followed by a trailing colon. The dynamic linker reads the empty element after it as the current directory. The option exists only in the module installed on Perl 5.40 and later.\n\nA local attacker who can write to the working directory of a program the script runs can plant a shared library that runs as the script's user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "5.4.0",
+              "status": "affected",
+              "version": "4.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00315,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-427"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120361",
+      "description": "FindBin::Bin versions from 4.0.1 before 5.4.0 for Perl execute code from the script's directory name via a string eval.\n\nThe module defines Bin by interpolating the script's directory, or the current directory for perl -e, into a single-quoted literal inside a string eval, without escaping. A single quote in any directory name ends the literal and the rest of the name is compiled as Perl code. FindBin::Bin is installed only on Perl 5.40 and later, and FindBin::libs loads it.\n\nAn attacker who can name a directory can run code as any user who runs a script inside it.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "5.4.0",
+              "status": "affected",
+              "version": "4.0.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00398,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-95"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120362",
+      "description": "Email::Address::XS versions before 1.06 for Perl allow injection of extra addresses when formatting a display name that contains \"=?\".\n\nThe formatter treats any display name or group name containing \"=?\" as an RFC 2047 encoded word and writes it without quoting or escaping. A name such as \"=? <admin@example.com>, x\" is emitted as address-list syntax.\n\nAn attacker who controls a display name passed to format_email_addresses or format can add recipients to the formatted address list.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.06",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00363,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-120631",
       "description": "CGI::Cookie versions from 4.67 before 5.00 for Perl allow denial of service via the client cookie expires value used as a regex in parse.\n\nCGI's cookie method reads the Cookie request header through parse, which interpolates the header's expires value unescaped into the substitution pattern that removes it from the cookie string.\n\nA client can make the request die with an invalid pattern, or tie up the process with one that backtracks catastrophically.",
       "cvss_score": 7.5,
@@ -935174,6 +935294,75 @@
         ],
         "cpe_count": 0,
         "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-120705",
+      "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and prior to \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2, GeoServer exposes the built-in WFS 2.0 stored query urn:ogc:def:query:OGC-WFS::GetFeatureById through the public GetFeature operation. The stored query substituted the caller's ID parameter into an XML template without escaping, then parsed the result without GeoServer's entity resolver. An unauthenticated caller could inject XML, including an xi:include, into the query. This issue has been patched in \"org.geoserver:gs-wfs-core\" versions 2.27.7, 2.28.6, and 3.0.2 and \"org.geotools:gt-metadata\" versions 33.7, 34.6, and 35.2.",
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:N/A:N",
+      "affected": [
+        {
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "versions": [
+            {
+              "version": "< 33.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 34.0, < 34.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 35.0, < 35.2",
+              "status": "affected"
+            },
+            {
+              "version": "< 2.27.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.28.0, < 2.28.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 3.0.0, < 3.0.2",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-120705",
+        "vendorProject": "OSGeo",
+        "product": "GeoServer",
+        "vulnerabilityName": "OSGeo GeoServer XML Injection Vulnerability",
+        "dateAdded": "2026-11-27",
+        "shortDescription": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-11-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-91"
+        ],
+        "cpe_count": 6,
+        "reference_count": 8
       }
     },
     {
@@ -943581,7 +943770,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00299
+      "probability_score": 0.00299,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124291",
@@ -943610,7 +943810,19 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00239
+      "probability_score": 0.00239,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-248",
+          "CWE-1088"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124292",
@@ -943639,7 +943851,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00328
+      "probability_score": 0.00328,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-59"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-124293",
@@ -943668,7 +943891,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0028
+      "probability_score": 0.0028,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124294",
@@ -943697,7 +943931,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00571
+      "probability_score": 0.00571,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-777"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124295",
@@ -943726,7 +943971,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00393
+      "probability_score": 0.00393,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-248"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124296",
@@ -943755,7 +944011,19 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0028
+      "probability_score": 0.0028,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-789",
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124297",
@@ -943784,7 +944052,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0018
+      "probability_score": 0.0018,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-295"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124298",
@@ -943813,7 +944092,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00284
+      "probability_score": 0.00284,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-271"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124299",
@@ -943842,7 +944132,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0027
+      "probability_score": 0.0027,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-243"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124300",
@@ -943871,7 +944172,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00291
+      "probability_score": 0.00291,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-705"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
     },
     {
       "cve_id": "CVE-2026-124301",
@@ -943900,7 +944212,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0027
+      "probability_score": 0.0027,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-705"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124302",
@@ -943929,7 +944252,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00288
+      "probability_score": 0.00288,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-415"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124303",
@@ -943958,7 +944292,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0027
+      "probability_score": 0.0027,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-248"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124304",
@@ -943987,7 +944332,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0028
+      "probability_score": 0.0028,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124305",
@@ -944016,7 +944372,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00228
+      "probability_score": 0.00228,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-412"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-124306",
@@ -944045,7 +944412,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0028
+      "probability_score": 0.0028,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-436"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-124536",
@@ -945089,7 +945467,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -945115,7 +945493,7 @@
           "CWE-209"
         ],
         "cpe_count": 0,
-        "reference_count": 4
+        "reference_count": 5
       }
     },
     {
@@ -945707,6 +946085,63 @@
       }
     },
     {
+      "cve_id": "CVE-2026-129243",
+      "description": "GeoServer is an open source server that allows users to share and edit geospatial data. Prior to \"org.geoserver:gs-ows\" versions 2.27.7, 2.28.6, and 3.0.2, a service parameter with a prefix, such as service=x/WFS, was resolved to the WFS service by the dispatcher, but service security checked the unresolved name x/WFS. No rule matched, so operations restricted in service security ran without a role check. The default configuration restricts CreateStoredQuery and DropStoredQuery to administrators, so anonymous users could create and delete WFS stored queries. This issue has been patched in versions 2.27.7, 2.28.6, and 3.0.2.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:H/VA:L/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "geoserver",
+          "product": "geoserver",
+          "versions": [
+            {
+              "version": "< 2.27.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 2.28.0, < 2.28.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 3.0.0, < 3.0.2",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-129243",
+        "vendorProject": "OSGeo",
+        "product": "GeoServer",
+        "vulnerabilityName": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+        "dateAdded": "2026-11-27",
+        "shortDescription": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-11-30",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 3,
+        "reference_count": 6
+      }
+    },
+    {
       "cve_id": "CVE-2026-129448",
       "description": "Deserialization of Untrusted Data in Apache Roller versions 4.0.0 through 6.1.4 allows an unauthenticated remote attacker to execute arbitrary code. The XML-RPC endpoint accepts vendor extension types and deserializes them before authenticating the requester.\n\nThis is the same vulnerability as CVE-2026-82384, which listed only Apache Roller 6.1.5 as affected. This issue is being actively exploited.\n\nUsers are recommended to upgrade to Apache Roller 6.1.6 or later, which disables the extension types and rejects XML-RPC requests when the XML-RPC feature is disabled.\n\nUsers who cannot upgrade right away should set \"enabledForExtensions\" to \"false\" in WEB-INF/web.xml, or remove the \"/roller-services/xmlrpc\" servlet mapping, and restart Roller. Disabling XML-RPC in the administration UI is not enough, because older versions deserialize the request before checking that setting.",
       "cvss_score": 9.8,
@@ -945835,6 +946270,166 @@
         ],
         "cpe_count": 0,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-129977",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl return a public suffix one label too short for hosts under a wildcard rule.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nparse_list and add_suffix strip the leading \"*.\" from a wildcard rule and store only the rest, so the rule \"*.ck\" makes \"ck\" the public suffix. In the Public Suffix List format the wildcard matches exactly one label, which makes \"test.ck\" the public suffix of \"b.test.ck\".\n\nAn application that derives registrable domains from the result treats hosts of different registrants, such as \"b.test.ck\" and \"c.test.ck\", as one domain, for example when scoping cookies.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1023"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-129978",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss public suffixes in hosts that contain uppercase letters.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffix_exists is an exact hash lookup, and neither the host nor the stored rules are folded to lowercase. With the rules \"uk\" and \"co.uk\" loaded, \"example.CO.UK\" has no public suffix and the public suffix of \"sub.example.CO.uk\" is \"uk\".\n\nAn attacker who controls the case of a host name, such as a cookie domain, can have a public suffix like \"CO.UK\" pass a check that rejects \"co.uk\".",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-178"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-129979",
+      "description": "Net::PublicSuffixList versions before 0.99_01 for Perl miss internationalized public suffixes in hosts given in punycode form.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nThe Public Suffix List gives internationalized rules in Unicode form, and the module does no IDNA conversion before its exact-match lookup. For the listed suffix that is \"xn--55qx5d.cn\" in punycode, suffix_exists is false for that spelling and split_host reports the suffix of \"a.xn--55qx5d.cn\" as \"cn\".\n\nAn attacker can have an internationalized public suffix in punycode form, the form used in DNS and HTTP, pass a check that rejects public suffixes, for example as a cookie domain.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_01",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-172"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-129980",
+      "description": "Net::PublicSuffixList versions before 0.99_03 for Perl allow CPU and memory exhaustion via hosts with many labels in suffixes_in.\n\nNet::PublicSuffixList looks up host name suffixes from the Mozilla Public Suffix List.\n\nsuffixes_in builds one candidate suffix per label of the host, each a join of that label and every label to its right, and holds them all before any lookup. The work and the memory grow with the square of the label count, and nothing limits the host length. longest_suffix_in and split_host call suffixes_in.\n\nVersion 0.99_01 limited the candidates to the depth of the deepest loaded rule. Version 0.99_03 added an early return for an object with no rules loaded.\n\nAn attacker who supplies a host name with many labels can exhaust CPU and memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.99_03",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -946091,7 +946686,19 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00344
+      "probability_score": 0.00344,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306",
+          "CWE-352"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-130888",
@@ -948024,7 +948631,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00393
+      "probability_score": 0.00393,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-136716",
@@ -948170,6 +948788,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137097",
+      "description": "Net::WoRMS versions before 1.901 for Perl allow SQL injection via SOAP response fields in the SQL output of printRecord.\n\nNet::WoRMS is a tool for querying the World Register of Marine Species (WoRMS).\n\nThe SQL output format writes each record from the WoRMS SOAP service as an INSERT statement. String values escape ' as \\', which standard SQL does not treat as an escape, and backslashes are left as they are. The AphiaID and valid_AphiaID values are written unquoted with no numeric check. The default endpoint uses plain HTTP.\n\nAn attacker who controls the SOAP response, including anyone on the network path to the default endpoint, can run arbitrary SQL when the generated script is loaded into a database.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.901",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-138257",
       "description": "HTTP::Message::Signature versions before 0.0.4 for Perl do not limit the number of public keys read from a signatures directory.\n\nThe directory is fetched from the host named in the request's Signature-Agent header. Every key in it is decoded and kept, and verify searches all of them for the signature's keyid.\n\nA remote client can point the verifier at a directory holding a very large number of keys, using memory and CPU for each request it verifies.",
       "cvss_score": null,
@@ -948196,7 +948854,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00289
+      "probability_score": 0.00289,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-138258",
@@ -948225,7 +948894,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00352
+      "probability_score": 0.00352,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-138259",
@@ -948254,7 +948934,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00309
+      "probability_score": 0.00309,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-409"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-13048",
@@ -948615,6 +949306,60 @@
         ],
         "cpe_count": 0,
         "reference_count": 6
+      }
+    },
+    {
+      "cve_id": "CVE-2026-140009",
+      "description": "ws is an open source WebSocket client and server for Node.js. Prior to 5.2.8, 6.2.7, 7.5.14, and 8.23.0, a malicious WebSocket peer can send Ping frames while stopping reads, causing ws to generate and buffer automatic Pong responses without a pending-response bound. The queued Pong frames can exhaust process memory and terminate the application; disabling autoPong where available or combining rate limiting with heartbeats mitigates the issue. This issue is fixed in versions 5.2.8, 6.2.7, 7.5.14, and 8.23.0.",
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+      "affected": [
+        {
+          "vendor": "websockets",
+          "product": "ws",
+          "versions": [
+            {
+              "version": "< 5.2.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 6.0.0, < 6.2.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 7.0.0, < 7.5.14",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.0.0, < 8.23.0",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "product:ws",
+        "vendor:websockets"
+      ],
+      "active_threat": false,
+      "probability_score": null,
+      "nvd": {
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-400",
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 5
       }
     },
     {
@@ -976030,10 +976775,10 @@
     },
     {
       "cve_id": "CVE-2026-20805",
-      "description": "Exposure of sensitive information to an unauthorized actor in Desktop Windows Manager allows an authorized attacker to disclose information locally.",
+      "description": "Exposure of sensitive information to an unauthorized actor in Desktop Window Manager allows an authorized attacker to disclose information locally.",
       "cvss_score": 5.5,
       "cvss_severity": "MEDIUM",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -980908,7 +981653,7 @@
     },
     {
       "cve_id": "CVE-2026-20832",
-      "description": "Windows Remote Procedure Call Interface Definition Language (IDL) Elevation of Privilege Vulnerability",
+      "description": "Double free in Windows Remote Procedure Call Interface Definition Language (IDL) allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -995302,7 +996047,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -995463,7 +996208,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "vendor:microsoft"
@@ -995539,7 +996283,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -995580,18 +996324,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -995760,7 +996492,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -995790,7 +996521,7 @@
       "affected": [
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -995831,18 +996562,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -995903,7 +996622,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -995969,7 +996687,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -996010,18 +996728,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -996118,7 +996824,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -996196,7 +996901,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -996213,18 +996918,6 @@
             {
               "version": "10.0.22631.0",
               "lessThan": "10.0.22631.6649",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -996357,7 +997050,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 26h1",
         "vendor:microsoft"
@@ -996433,7 +997125,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -996474,18 +997166,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -996654,7 +997334,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -996709,7 +997388,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -996750,18 +997429,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -996834,7 +997501,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -996913,7 +997579,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -996954,18 +997620,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -997134,7 +997788,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -997212,7 +997865,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -997409,7 +998062,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -997475,7 +998127,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -997516,18 +998168,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -997624,7 +998264,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -997654,7 +998293,7 @@
       "affected": [
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -997695,18 +998334,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -997779,7 +998406,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -997833,7 +998459,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -997874,18 +998500,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -997958,7 +998572,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -998036,7 +998649,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -998077,18 +998690,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -998209,7 +998810,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -998257,18 +998857,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -998394,7 +998982,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -998591,7 +999179,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -998669,7 +999256,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -998710,18 +999297,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -998842,7 +999417,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -998922,7 +999496,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -998963,18 +999537,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -999095,7 +999657,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -999174,7 +999735,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -999215,18 +999776,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -999371,7 +999920,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -999418,18 +999966,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -999566,7 +1000102,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -999607,18 +1000143,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -999787,7 +1000311,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -999865,7 +1000388,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -999906,18 +1000429,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1000038,7 +1000549,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1001374,7 +1001884,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1001415,18 +1001925,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1001595,7 +1002093,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1001773,7 +1002270,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1001814,18 +1002311,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1001994,7 +1002479,6 @@
       "is_critical": true,
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1002031,7 +1002515,7 @@
       "description": "Protection mechanism failure in MSHTML Framework allows an unauthorized attacker to bypass a security feature over a network.",
       "cvss_score": 8.8,
       "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -1002083,7 +1002567,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1002124,18 +1002608,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1002304,7 +1002776,6 @@
       "is_critical": true,
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1002440,7 +1002911,7 @@
       "description": "Access of resource using incompatible type ('type confusion') in Desktop Window Manager allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -1002492,7 +1002963,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1002533,18 +1003004,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1002665,7 +1003124,6 @@
       "is_critical": true,
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1002702,7 +1003160,7 @@
       "description": "Null pointer dereference in Windows Remote Access Connection Manager allows an unauthorized attacker to deny service locally.",
       "cvss_score": 6.2,
       "cvss_severity": "MEDIUM",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -1002754,7 +1003212,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1002795,18 +1003253,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1002975,7 +1003421,6 @@
       "is_critical": true,
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1003410,7 +1003855,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1003451,18 +1003896,6 @@
             {
               "version": "10.0.26200.0",
               "lessThan": "10.0.26200.7840",
-              "versionType": "custom",
-              "status": "affected"
-            }
-          ]
-        },
-        {
-          "vendor": "microsoft",
-          "product": "windows 11 version 26h1",
-          "versions": [
-            {
-              "version": "10.0.28000.0",
-              "lessThan": "10.0.28000.1575",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1003631,7 +1004064,6 @@
       "is_critical": true,
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1004186,7 +1004618,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1004251,7 +1004683,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1004329,7 +1004760,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1004478,7 +1004909,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "vendor:microsoft"
       ],
@@ -1004553,7 +1004983,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1004762,7 +1005192,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1005078,7 +1005507,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1005239,7 +1005668,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1005263,7 +1005691,7 @@
     },
     {
       "cve_id": "CVE-2026-23672",
-      "description": "Windows Universal Disk Format File System Driver (UDFS) Elevation of Privilege Vulnerability",
+      "description": "Out-of-bounds read in Windows Universal Disk Format File System Driver (UDFS) allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1005318,7 +1005746,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1005527,7 +1005955,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1005605,7 +1006032,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1005814,7 +1006241,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1005892,7 +1006318,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1006101,7 +1006527,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1006281,7 +1006706,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1006346,7 +1006771,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1006541,7 +1006965,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1006738,7 +1007162,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1006803,7 +1007226,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1006940,7 +1007363,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1007292,7 +1007714,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1007429,7 +1007851,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1007507,7 +1007928,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1007716,7 +1008137,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1007782,7 +1008202,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1007919,7 +1008339,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1008163,7 +1008582,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1008372,7 +1008791,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1008450,7 +1008868,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1008611,7 +1009029,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1008690,7 +1009107,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1008875,7 +1009292,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1009345,7 +1009761,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1009554,7 +1009970,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1009808,7 +1010223,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1010017,7 +1010432,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1010095,7 +1010509,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1010304,7 +1010718,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1010334,7 +1010747,7 @@
       "affected": [
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1010447,7 +1010860,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1010525,7 +1010937,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1010734,7 +1011146,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1010812,7 +1011223,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1011021,7 +1011432,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1011100,7 +1011510,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1011309,7 +1011719,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1011388,7 +1011797,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1011597,7 +1012006,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1011675,7 +1012083,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1011824,7 +1012232,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "vendor:microsoft"
       ],
@@ -1011899,7 +1012306,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1012108,7 +1012515,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1012186,7 +1012592,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1012395,7 +1012801,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1012473,7 +1012878,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1012682,7 +1013087,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1012760,7 +1013164,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1012969,7 +1013373,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1013059,7 +1013462,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1013268,7 +1013671,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1013346,7 +1013748,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1013555,7 +1013957,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1013763,7 +1014164,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1013972,7 +1014373,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1014050,7 +1014450,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1014259,7 +1014659,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1014337,7 +1014736,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1014546,7 +1014945,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1014624,7 +1015022,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1014833,7 +1015231,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1014911,7 +1015308,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1015120,7 +1015517,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1015433,7 +1015829,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1015642,7 +1016038,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1015721,7 +1016116,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1015930,7 +1016325,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1015984,7 +1016378,7 @@
         },
         {
           "vendor": "microsoft",
-          "product": "windows 11 version 22h3",
+          "product": "windows 11 version 23h2",
           "versions": [
             {
               "version": "10.0.22631.0",
@@ -1016097,7 +1016491,6 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
-        "product:windows 11 version 22h3",
         "product:windows 11 version 23h2",
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1016894,7 +1017287,7 @@
     },
     {
       "cve_id": "CVE-2026-26155",
-      "description": "Microsoft Local Security Authority Subsystem Service Information Disclosure Vulnerability",
+      "description": "Buffer over-read in Windows Local Security Authority Subsystem Service (LSASS) allows an authorized attacker to disclose information over a network.",
       "cvss_score": 6.5,
       "cvss_severity": "MEDIUM",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N/E:U/RL:O/RC:C",
@@ -1037594,11 +1037987,251 @@
         },
         {
           "vendor": "microsoft",
+          "product": "windows 10 version 1607",
+          "versions": [
+            {
+              "version": "10.0.14393.0",
+              "lessThan": "10.0.14393.9060",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 10 version 1809",
+          "versions": [
+            {
+              "version": "10.0.17763.0",
+              "lessThan": "10.0.17763.8644",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 10 version 21h2",
+          "versions": [
+            {
+              "version": "10.0.19044.0",
+              "lessThan": "10.0.19044.7184",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 10 version 22h2",
+          "versions": [
+            {
+              "version": "10.0.19045.0",
+              "lessThan": "10.0.19045.7184",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 11 version 23h2",
+          "versions": [
+            {
+              "version": "10.0.22631.0",
+              "lessThan": "10.0.22631.6936",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 11 version 23h2",
+          "versions": [
+            {
+              "version": "10.0.22631.0",
+              "lessThan": "10.0.22631.6936",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 11 version 24h2",
+          "versions": [
+            {
+              "version": "10.0.26100.0",
+              "lessThan": "10.0.26100.8246",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows 11 version 25h2",
+          "versions": [
+            {
+              "version": "10.0.26200.0",
+              "lessThan": "10.0.26200.8246",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
           "product": "windows 11 version 26h1",
           "versions": [
             {
               "version": "10.0.28000.0",
               "lessThan": "10.0.28000.1836",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2012",
+          "versions": [
+            {
+              "version": "6.2.9200.0",
+              "lessThan": "6.2.9200.26026",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2012 (server core installation)",
+          "versions": [
+            {
+              "version": "6.2.9200.0",
+              "lessThan": "6.2.9200.26026",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2012 r2",
+          "versions": [
+            {
+              "version": "6.3.9600.0",
+              "lessThan": "6.3.9600.23132",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2012 r2 (server core installation)",
+          "versions": [
+            {
+              "version": "6.3.9600.0",
+              "lessThan": "6.3.9600.23132",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2016",
+          "versions": [
+            {
+              "version": "10.0.14393.0",
+              "lessThan": "10.0.14393.9060",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2016 (server core installation)",
+          "versions": [
+            {
+              "version": "10.0.14393.0",
+              "lessThan": "10.0.14393.9060",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2019",
+          "versions": [
+            {
+              "version": "10.0.17763.0",
+              "lessThan": "10.0.17763.8644",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2019 (server core installation)",
+          "versions": [
+            {
+              "version": "10.0.17763.0",
+              "lessThan": "10.0.17763.8644",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2022",
+          "versions": [
+            {
+              "version": "10.0.20348.0",
+              "lessThan": "10.0.20348.5020",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2022, 23h2 edition (server core installation)",
+          "versions": [
+            {
+              "version": "10.0.25398.0",
+              "lessThan": "10.0.25398.2274",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2025",
+          "versions": [
+            {
+              "version": "10.0.26100.0",
+              "lessThan": "10.0.26100.32690",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "windows server 2025 (server core installation)",
+          "versions": [
+            {
+              "version": "10.0.26100.0",
+              "lessThan": "10.0.26100.32690",
               "versionType": "custom",
               "status": "affected"
             }
@@ -1037611,6 +1038244,9 @@
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [
+        "product:windows 11 version 23h2",
+        "product:windows 11 version 24h2",
+        "product:windows 11 version 25h2",
         "product:windows 11 version 26h1",
         "vendor:microsoft"
       ],
@@ -1039371,7 +1040007,7 @@
     },
     {
       "cve_id": "CVE-2026-32170",
-      "description": "Double free in Windows Rich Text Edit allows an authorized attacker to elevate privileges locally.",
+      "description": "Double free in Windows Rich Text Edit Control allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 6.7,
       "cvss_severity": "MEDIUM",
       "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1049425,7 +1050061,7 @@
     },
     {
       "cve_id": "CVE-2026-34330",
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Win32K - GRFX allows an authorized attacker to elevate privileges locally.",
+      "description": "Integer overflow or wraparound in Windows Win32K - GRFX allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1050846,7 +1051482,7 @@
     },
     {
       "cve_id": "CVE-2026-34336",
-      "description": "Integer overflow or wraparound in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
+      "description": "Buffer over-read in Windows DWM Core Library allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1053157,7 +1053793,7 @@
     },
     {
       "cve_id": "CVE-2026-34345",
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
+      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.0,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1056371,7 +1057007,7 @@
     },
     {
       "cve_id": "CVE-2026-35416",
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
+      "description": "Use after free in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.0,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1056657,7 +1057293,7 @@
     },
     {
       "cve_id": "CVE-2026-35417",
-      "description": "Use after free in Windows Win32K - GRFX allows an authorized attacker to elevate privileges locally.",
+      "description": "Access of resource using incompatible type ('type confusion') in Windows Win32K - ICOMP allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1061136,7 +1061772,7 @@
     },
     {
       "cve_id": "CVE-2026-40369",
-      "description": "Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+      "description": "Untrusted pointer dereference in Windows Kernel allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1062363,7 +1062999,7 @@
     },
     {
       "cve_id": "CVE-2026-40397",
-      "description": "Heap-based buffer overflow in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.",
+      "description": "Integer underflow (wrap or wraparound) in Windows Common Log File System Driver allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1062935,7 +1063571,7 @@
     },
     {
       "cve_id": "CVE-2026-40399",
-      "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
+      "description": "Stack-based buffer overflow in Windows TCP/IP allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1063446,7 +1064082,7 @@
     },
     {
       "cve_id": "CVE-2026-40401",
-      "description": "Windows TCP/IP Denial of Service Vulnerability",
+      "description": "Null pointer dereference in Windows TCP/IP allows an unauthorized attacker to deny service locally.",
       "cvss_score": 7.1,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C",
@@ -1065847,7 +1066483,7 @@
     },
     {
       "cve_id": "CVE-2026-40413",
-      "description": "Windows TCP/IP Denial of Service Vulnerability",
+      "description": "Null pointer dereference in Windows TCP/IP allows an unauthorized attacker to deny service over an adjacent network.",
       "cvss_score": 7.4,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C",
@@ -1066133,7 +1066769,7 @@
     },
     {
       "cve_id": "CVE-2026-40414",
-      "description": "Windows TCP/IP Denial of Service Vulnerability",
+      "description": "Null pointer dereference in Windows TCP/IP allows an unauthorized attacker to deny service over an adjacent network.",
       "cvss_score": 7.4,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:H/E:U/RL:O/RC:C",
@@ -1066979,7 +1067615,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00308
+      "probability_score": 0.00308,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-918"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-41087",
@@ -1067184,7 +1067831,7 @@
     },
     {
       "cve_id": "CVE-2026-41088",
-      "description": "Access of resource using incompatible type ('type confusion') in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
+      "description": "External control of file name or path in Windows Ancillary Function Driver for WinSock allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1067353,7 +1068000,7 @@
       "description": "Improper link resolution before file access ('link following') in Microsoft Defender allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.8,
       "cvss_severity": "HIGH",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -1086755,10 +1087402,10 @@
     },
     {
       "cve_id": "CVE-2026-45498",
-      "description": "Microsoft Defender Denial of Service Vulnerability",
+      "description": "Uncontrolled resource consumption in Microsoft Defender allows an unauthorized attacker to deny service locally.",
       "cvss_score": 4.0,
       "cvss_severity": "MEDIUM",
-      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:U/RL:O/RC:C",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L/E:F/RL:O/RC:C",
       "affected": [
         {
           "vendor": "microsoft",
@@ -1086793,8 +1087440,8 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": 7.5,
-        "cvss_v3_severity": "HIGH",
+        "cvss_v3_score": 4.0,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1187588,7 +1188235,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -1187614,7 +1188261,7 @@
           "CWE-338"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 4
       }
     },
     {
@@ -1534885,7 +1535532,7 @@
         "cwe_ids": [
           "CWE-288"
         ],
-        "cpe_count": 0,
+        "cpe_count": 26,
         "reference_count": 1
       }
     },
@@ -1568950,7 +1569597,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 21,
         "reference_count": 1
       }
     },
@@ -1570620,7 +1571267,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 24,
         "reference_count": 1
       }
     },
@@ -1574799,7 +1575446,7 @@
           "CWE-362",
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
