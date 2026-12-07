@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:53:00+00:00",
+  "generated_at": "2026-12-07T21:47:00+00:00",
   "count": 7893,
   "items": [
     {
@@ -210905,7 +210905,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02184,
+      "probability_score": 0.02202,
       "kev": {
         "cveID": "CVE-2023-25914",
         "vendorProject": "Danfoss",
@@ -304841,7 +304841,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.50447,
+      "probability_score": 0.51233,
       "kev": {
         "cveID": "CVE-2023-49897",
         "vendorProject": "FXC",
@@ -460050,7 +460050,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00682,
+      "probability_score": 0.00688,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -534109,7 +534109,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0075,
+      "probability_score": 0.00757,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -546829,7 +546829,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00288,
+      "probability_score": 0.0029,
       "nvd": {
         "cvss_v3_score": 4.7,
         "cvss_v3_severity": "MEDIUM",
@@ -562136,7 +562136,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00865,
+      "probability_score": 0.0088,
       "nvd": {
         "cvss_v3_score": 4.9,
         "cvss_v3_severity": "MEDIUM",
@@ -572761,7 +572761,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0017,
+      "probability_score": 0.00174,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -690051,7 +690051,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03011,
+      "probability_score": 0.03234,
       "kev": {
         "cveID": "CVE-2025-39682",
         "vendorProject": "Linux",
@@ -692828,7 +692828,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00219,
+      "probability_score": 0.00224,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -724669,7 +724669,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00689,
+      "probability_score": 0.00731,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -805460,7 +805460,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.15455,
+      "probability_score": 0.15588,
       "kev": {
         "cveID": "CVE-2025-6554",
         "vendorProject": "Google",
@@ -808937,7 +808937,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0128,
+      "probability_score": 0.01295,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -949325,7 +949325,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00362
     },
     {
       "cve_id": "CVE-2026-136795",
@@ -950098,7 +950098,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00316
     },
     {
       "cve_id": "CVE-2026-14256",
@@ -963820,7 +963820,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.98639,
+      "probability_score": 0.9906,
       "kev": {
         "cveID": "CVE-2026-1340",
         "vendorProject": "Ivanti",
@@ -1056096,7 +1056096,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0734,
+      "probability_score": 0.07621,
       "kev": {
         "cveID": "CVE-2026-34621",
         "vendorProject": "Adobe",
@@ -1082317,7 +1082317,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0969,
+      "probability_score": 0.07131,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1579846,7 +1579846,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.66633,
+      "probability_score": 0.70714,
       "kev": {
         "cveID": "CVE-2026-90436",
         "vendorProject": "Apache",
