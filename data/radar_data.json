@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:45:41+00:00",
-  "count": 8694,
+  "generated_at": "2026-12-12T11:00:08+00:00",
+  "count": 8696,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -317705,6 +317705,11 @@
         {
           "vendor": "red hat",
           "product": "red hat build of keycloak 26.0.6",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
           "versions": null
         },
         {
@@ -845476,6 +845481,66 @@
       "affected": [
         {
           "vendor": "microsoft",
+          "product": "microsoft visual studio 2017 version 15.9",
+          "versions": [
+            {
+              "version": "15.9.0",
+              "lessThan": "15.9.87",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2019 version 16.11",
+          "versions": [
+            {
+              "version": "16.11.0",
+              "lessThan": "16.11.65",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2022 version 17.14",
+          "versions": [
+            {
+              "version": "17.14.0",
+              "lessThan": "17.14.47",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2026 version 18.11",
+          "versions": [
+            {
+              "version": "18.11.0",
+              "lessThan": "18.11.6",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
+          "product": "microsoft visual studio 2026 version 18.13",
+          "versions": [
+            {
+              "version": "18.0",
+              "lessThan": "18.13.1",
+              "versionType": "custom",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "microsoft",
           "product": "windows 10 version 1607",
           "versions": [
             {
@@ -845657,9 +845722,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
@@ -1070858,6 +1070923,81 @@
       }
     },
     {
+      "cve_id": "CVE-2026-140097",
+      "description": "Vite is a frontend tooling framework for JavaScript. From 4.0.0 until 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7 in Vite, and prior to 1.5.1 in vite-plus, a network-exposed development server embeds request-derived module identifiers from the __vite-browser-external:<suffix> and __vite-optional-peer-dep:<suffix> virtual modules into trusted generated JavaScript without escaping. A remote unauthenticated attacker can inject an import that adds an outside file to the server.fs module allow list and can reach server-side evaluation through new Worker or import.meta.glob processing, allowing disclosure of local files and arbitrary code execution in the development-server process. This issue is fixed in Vite 6.4.6, 7.3.8, 8.1.7, 8.2.5, and 8.3.7, and in vite-plus 1.5.1.",
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "vitejs",
+          "product": "vite",
+          "versions": [
+            {
+              "version": ">= 4.0.0, < 6.4.6",
+              "status": "affected"
+            },
+            {
+              "version": ">= 7.0.0, < 7.3.8",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.0.0, < 8.1.7",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.2.0, < 8.2.5",
+              "status": "affected"
+            },
+            {
+              "version": ">= 8.3.0, < 8.3.7",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "vitejs",
+          "product": "vite-plus",
+          "versions": [
+            {
+              "version": "< 1.5.1",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.0233,
+      "kev": {
+        "cveID": "CVE-2026-140097",
+        "vendorProject": "Vite",
+        "product": "Vite",
+        "vulnerabilityName": "Vite Improper Encoding or Escaping of Output Vulnerability",
+        "dateAdded": "2026-12-11",
+        "shortDescription": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-14",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-116"
+        ],
+        "cpe_count": 0,
+        "reference_count": 17
+      }
+    },
+    {
       "cve_id": "CVE-2026-142662",
       "description": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows MIDI Service Module allows an authorized attacker to elevate privileges locally.",
       "cvss_score": 7.0,
@@ -1098156,6 +1098296,35 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-149992",
+      "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.61",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-14256",
@@ -1494733,12 +1494902,19 @@
         },
         {
           "vendor": "red hat",
-          "product": "red hat build of apache camel 4.18.1 for spring boot 3.5.14",
-          "versions": null
+          "product": "red hat build of apache camel 3.33.1.redhat",
+          "versions": [
+            {
+              "version": "4.18.1.redhat-00020",
+              "lessThan": "*",
+              "versionType": "rpm",
+              "status": "unaffected"
+            }
+          ]
         },
         {
           "vendor": "red hat",
-          "product": "red hat build of apache camel 4.18 for quarkus 3.33",
+          "product": "red hat build of apache camel 4.18.1 for spring boot 3.5.14",
           "versions": null
         },
         {
@@ -1580672,7 +1580848,7 @@
             },
             {
               "status": "affected",
-              "version": "*",
+              "version": "0",
               "lessThanOrEqual": "4.30",
               "versionType": "custom"
             }
