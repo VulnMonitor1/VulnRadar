@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:48:17+00:00",
+  "generated_at": "2026-12-13T17:28:26+00:00",
   "count": 8697,
   "items": [
     {
@@ -75062,7 +75062,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04561,
+      "probability_score": 0.04824,
       "kev": {
         "cveID": "CVE-2022-2856",
         "vendorProject": "Google",
@@ -131357,7 +131357,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.24925,
+      "probability_score": 0.25588,
       "kev": {
         "cveID": "CVE-2022-3038",
         "vendorProject": "Google",
@@ -131408,7 +131408,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.05765,
+      "probability_score": 0.05933,
       "kev": {
         "cveID": "CVE-2022-3075",
         "vendorProject": "Google",
@@ -143917,7 +143917,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.91054,
+      "probability_score": 0.9124,
       "kev": {
         "cveID": "CVE-2022-41352",
         "vendorProject": "Synacor",
@@ -178007,7 +178007,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01085,
+      "probability_score": 0.00932,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -201465,7 +201465,7 @@
         "vendor:microsoft"
       ],
       "active_threat": true,
-      "probability_score": 0.84129,
+      "probability_score": 0.84299,
       "kev": {
         "cveID": "CVE-2023-24880",
         "vendorProject": "Microsoft",
@@ -223564,7 +223564,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.06521,
+      "probability_score": 0.3265,
       "kev": {
         "cveID": "CVE-2023-28434",
         "vendorProject": "MinIO",
@@ -228847,7 +228847,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.0269,
+      "probability_score": 0.218,
       "kev": {
         "cveID": "CVE-2023-29492",
         "vendorProject": "Novi Survey",
@@ -259287,7 +259287,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.06127,
+      "probability_score": 0.05683,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -259381,7 +259381,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.06548,
+      "probability_score": 0.05886,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -259461,7 +259461,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00954,
+      "probability_score": 0.00938,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -259530,7 +259530,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00996,
+      "probability_score": 0.00981,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -259864,7 +259864,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02368,
+      "probability_score": 0.02268,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -260198,7 +260198,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0722,
+      "probability_score": 0.06699,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -260532,7 +260532,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01282,
+      "probability_score": 0.01179,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -260710,7 +260710,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0625,
+      "probability_score": 0.05693,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -260997,7 +260997,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02846,
+      "probability_score": 0.03108,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -261331,7 +261331,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01369,
+      "probability_score": 0.01457,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -261665,7 +261665,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.23857,
+      "probability_score": 0.25949,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -261999,7 +261999,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01891,
+      "probability_score": 0.01986,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -262273,7 +262273,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00705,
+      "probability_score": 0.00615,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -264005,7 +264005,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0724,
+      "probability_score": 0.0651,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -278882,7 +278882,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00864,
+      "probability_score": 0.00745,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -329503,7 +329503,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00792,
+      "probability_score": 0.00786,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -405574,7 +405574,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00776,
+      "probability_score": 0.00783,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -520491,7 +520491,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00807,
+      "probability_score": 0.00816,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -571725,7 +571725,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00458,
+      "probability_score": 0.00486,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -573943,7 +573943,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.92047,
+      "probability_score": 0.92779,
       "kev": {
         "cveID": "CVE-2025-11953",
         "vendorProject": "React Native Community",
@@ -647181,7 +647181,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.99921,
+      "probability_score": 0.99901,
       "kev": {
         "cveID": "CVE-2025-25257",
         "vendorProject": "Fortinet",
@@ -692035,7 +692035,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01247,
+      "probability_score": 0.01289,
       "kev": {
         "cveID": "CVE-2025-39964",
         "vendorProject": "Linux",
@@ -703931,7 +703931,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.01995,
+      "probability_score": 0.02159,
       "kev": {
         "cveID": "CVE-2025-48595",
         "vendorProject": "Android",
@@ -743160,7 +743160,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.95169,
+      "probability_score": 0.9523,
       "kev": {
         "cveID": "CVE-2025-54068",
         "vendorProject": "Laravel",
@@ -804860,7 +804860,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01469,
+      "probability_score": 0.01494,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1070968,7 +1070968,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.04621,
+      "probability_score": 0.04264,
       "kev": {
         "cveID": "CVE-2026-140097",
         "vendorProject": "Vite",
@@ -1097294,7 +1097294,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.12928,
+      "probability_score": 0.73983,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1102514,7 +1102514,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.79552,
+      "probability_score": 0.80686,
       "kev": {
         "cveID": "CVE-2026-16232",
         "vendorProject": "Check Point",
@@ -1178568,7 +1178568,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00504,
+      "probability_score": 0.00496,
       "nvd": {
         "cvss_v3_score": 9.1,
         "cvss_v3_severity": "CRITICAL",
@@ -1494607,7 +1494607,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00501,
+      "probability_score": 0.00536,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1731796,7 +1731796,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.32917,
+      "probability_score": 0.34909,
       "kev": {
         "cveID": "CVE-2026-94127",
         "vendorProject": "F5",
