@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:28:26+00:00",
-  "count": 8697,
+  "generated_at": "2026-12-14T07:44:29+00:00",
+  "count": 8710,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -548243,6 +548243,11 @@
         },
         {
           "vendor": "red hat",
+          "product": "red hat openshift container platform 4",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat openshift container platform 5",
           "versions": null
         },
@@ -1008035,6 +1008040,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-124547",
+      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A run of nested opening parentheses followed by as many closing ones is rescanned once per level, so the time grows with the square of the nesting depth. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.37",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-124548",
+      "description": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nThe regex that matches a day before a month name has two \\s* quantifiers separated only by an optional ordinal suffix such as \"st\" or \"th\". When a number is followed by a long run of whitespace and no month name, the regex engine tries every split of the run between the two quantifiers before failing, so the time grows with the square of the run's length. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.37",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-125134",
       "description": "Use after free in Windows Function Discovery Resource Publication allows an unauthorized attacker to execute code over an adjacent network.",
       "cvss_score": 7.5,
@@ -1049428,6 +1049491,93 @@
         "cpe_count": 1,
         "reference_count": 5
       }
+    },
+    {
+      "cve_id": "CVE-2026-129847",
+      "description": "Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe header parser drops a line in the header section that does not parse as a field, such as a line with no colon, without hashing or reporting it. Other mail parsers still read such a line, for example as part of the previous field's value.\n\nAn attacker who can modify a message in transit can change what a recipient reads in a signed field, such as Subject, while verification still passes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.35",
+              "status": "affected",
+              "version": "0.22",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129848",
+      "description": "Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe tag-list parser trims a value's trailing white space with a regular expression that takes quadratic time in a run of white space inside the value. The run can be built from folded lines, so no single line is long. The verifier parses DKIM2-Signature and Message-Instance fields while it reads the header section, before any signature or key check.\n\nAny sender can make verification of one message take minutes of CPU time.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.35",
+              "status": "affected",
+              "version": "0.20",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-129849",
+      "description": "Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.\n\nMail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.\n\nreport walks the chain one level for each i= value it finds on a DKIM2-Signature field, and parses the whole message again at every level. It does not apply the 32-level chain limit, so it walks messages the verifier has already rejected for exceeding it.\n\nA remote attacker who can submit a message to report can consume minutes of CPU time with one request.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.35",
+              "status": "affected",
+              "version": "0.18",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-129891",
@@ -1098293,6 +1098443,209 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149260",
+      "description": "ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.\n\nClearPress is a web application framework.\n\nEvery password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or the MySQL PASSWORD functions) over the password alone. None takes a salt or an iteration count, and no adaptive scheme is available to select instead.\n\nAn attacker who obtains the password table can recover passwords with precomputed tables or fast brute force, and users who share a password have the same stored hash.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149261",
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies.\n\nClearPress is a web application framework.\n\nSession tokens are encrypted with a key the application may supply. When it does not, key() returns the constant \"topsecretkey\" from the published source. ClearPress::authdecor creates the session authenticator without a key and takes the username from whatever its session cookie decrypts to.\n\nA remote attacker can forge a session cookie for any username and be authenticated as that user, in applications that use ClearPress::authdecor or create the session authenticator without a key.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149263",
+      "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.\n\nAn authenticated user can become another user without knowing the session key, even when the application sets its own.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149264",
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_request again outside an eval. The second failure propagates out of handler before the session is saved and before the util object's cleanup runs. Under mod_perl2, ClearPress::util keeps each request's util object, with the database handle the controller opened, in a process-wide table that only cleanup removes. Any rejected request triggers this without authentication, for example a method that does not match the aspect.\n\nA remote attacker can exhaust database connections, file descriptors and worker memory by repeating rejected requests. Under CGI the process exits without a response.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149265",
+      "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass.\n\nClearPress is a web application framework.\n\nThe clearpress script writes a standalone development server into each application it creates. The server maps the request path under htdocs and removes \"../\" with one substitution, so \"....//\" becomes \"../\", and serves the result if it is a regular file. It listens on all interfaces. The GrandKids example in the distribution has the same code.\n\nA remote attacker can read files outside htdocs that the server user can read, such as the application's data/config.ini with its database credentials.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149266",
+      "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.\n\nClearPress is a web application framework.\n\nprocess_request takes the entity name from the first segment of the request path and matches the path against a regular expression built from that name without \\Q. The client therefore supplies the pattern: one with catastrophic backtracking holds the match, and an invalid one makes it die. This happens for every request, before view lookup or authentication.\n\nA remote attacker can occupy every worker for as long as they choose with a few short requests.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-149267",
+      "description": "ClearPress versions before 2026.12.13 for Perl allow cross-site scripting via a percent-encoded id in the URL path.\n\nClearPress is a web application framework.\n\nClearPress::controller::process_request checks the id path segment against a character class that admits \"%\", and percent-decodes it afterwards, so any character can be written as %XX. The templates generated by the clearpress script print the id without an HTML filter, in links, the edit form action and a script string. A missing record does not stop the page from rendering.\n\nA remote attacker can run script in the application's origin for anyone who follows a crafted link, with the id double-encoded so that it survives the web server's own decoding.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2026.12.13",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-149992",
       "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
       "cvss_score": null,
@@ -1101784,6 +1102137,35 @@
         "cpe_count": 1,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-151084",
+      "description": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "13.68",
+              "status": "affected",
+              "version": "13.20",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15143",
