@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T07:44:29+00:00",
-  "count": 8710,
+  "generated_at": "2026-12-15T04:59:42+00:00",
+  "count": 8722,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -258942,9 +258942,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": true,
-      "is_critical": true,
-      "priority_label": "CRITICAL (Active Exploit in Stack)",
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
       "matched_terms": [
         "product:windows 11 version 21h2",
         "product:windows 11 version 22h2",
@@ -258953,7 +258953,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.95018,
+      "probability_score": 0.94868,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -259287,7 +259287,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.05683,
+      "probability_score": 0.05164,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -260198,7 +260198,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.06699,
+      "probability_score": 0.06089,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -260997,7 +260997,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03108,
+      "probability_score": 0.02677,
       "nvd": {
         "cvss_v3_score": 7.3,
         "cvss_v3_severity": "HIGH",
@@ -328209,7 +328209,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.91849,
+      "probability_score": 0.91947,
       "kev": {
         "cveID": "CVE-2024-11680",
         "vendorProject": "ProjectSend",
@@ -344886,7 +344886,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.9997,
+      "probability_score": 0.99965,
       "kev": {
         "cveID": "CVE-2024-1709",
         "vendorProject": "ConnectWise",
@@ -471099,7 +471099,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.41646,
+      "probability_score": 0.41378,
       "kev": {
         "cveID": "CVE-2024-41710",
         "vendorProject": "Mitel",
@@ -510181,7 +510181,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.64281,
+      "probability_score": 0.64526,
       "nvd": {
         "cvss_v3_score": 9.8,
         "cvss_v3_severity": "CRITICAL",
@@ -520491,7 +520491,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00816,
+      "probability_score": 0.00807,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -526266,7 +526266,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00543,
+      "probability_score": 0.00539,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -563659,7 +563659,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00777,
+      "probability_score": 0.0077,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -573908,7 +573908,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00297,
+      "probability_score": 0.00309,
       "nvd": {
         "cvss_v3_score": 3.1,
         "cvss_v3_severity": "LOW",
@@ -574270,7 +574270,7 @@
       "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01308,
+      "probability_score": 0.01402,
       "nvd": {
         "cvss_v3_score": 9.0,
         "cvss_v3_severity": "CRITICAL",
@@ -577238,7 +577238,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00408,
+      "probability_score": 0.00412,
       "nvd": {
         "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
@@ -578052,7 +578052,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00978,
+      "probability_score": 0.00986,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -585739,7 +585739,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.33374,
+      "probability_score": 0.3937,
       "kev": {
         "cveID": "CVE-2025-21042",
         "vendorProject": "Samsung",
@@ -585788,7 +585788,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.02047,
+      "probability_score": 0.02135,
       "kev": {
         "cveID": "CVE-2025-21043",
         "vendorProject": "Samsung",
@@ -637372,7 +637372,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03014,
+      "probability_score": 0.03264,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -644669,7 +644669,7 @@
         "vendor:microsoft"
       ],
       "active_threat": true,
-      "probability_score": 0.09794,
+      "probability_score": 0.10935,
       "kev": {
         "cveID": "CVE-2025-24990",
         "vendorProject": "Microsoft",
@@ -647116,7 +647116,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.03742,
+      "probability_score": 0.04021,
       "kev": {
         "cveID": "CVE-2025-25249",
         "vendorProject": "Fortinet",
@@ -647235,7 +647235,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.95456,
+      "probability_score": 0.9564,
       "kev": {
         "cveID": "CVE-2025-26399",
         "vendorProject": "SolarWinds",
@@ -683999,7 +683999,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00748,
+      "probability_score": 0.00742,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -684970,7 +684970,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0095,
+      "probability_score": 0.00942,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -691178,7 +691178,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.85226,
+      "probability_score": 0.85504,
       "kev": {
         "cveID": "CVE-2025-34026",
         "vendorProject": "Versa",
@@ -703686,7 +703686,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02217,
+      "probability_score": 0.02262,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -725845,7 +725845,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01163,
+      "probability_score": 0.01153,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -726578,7 +726578,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00925,
+      "probability_score": 0.00943,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -748632,7 +748632,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.90577,
+      "probability_score": 0.89246,
       "kev": {
         "cveID": "CVE-2025-54309",
         "vendorProject": "CrushFTP",
@@ -758037,7 +758037,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.05914,
+      "probability_score": 0.06399,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -759514,7 +759514,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.04138,
+      "probability_score": 0.0448,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -759594,7 +759594,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02271,
+      "probability_score": 0.02318,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -759686,7 +759686,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03704,
+      "probability_score": 0.04011,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -763862,7 +763862,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02519,
+      "probability_score": 0.02728,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -764556,7 +764556,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01177,
+      "probability_score": 0.01225,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -769774,7 +769774,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03245,
+      "probability_score": 0.03514,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -771127,7 +771127,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.04712,
+      "probability_score": 0.051,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -774470,7 +774470,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01924,
+      "probability_score": 0.01891,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -775107,7 +775107,7 @@
         "vendor:microsoft"
       ],
       "active_threat": true,
-      "probability_score": 0.02976,
+      "probability_score": 0.03077,
       "kev": {
         "cveID": "CVE-2025-59230",
         "vendorProject": "Microsoft",
@@ -778769,7 +778769,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00601,
+      "probability_score": 0.00591,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -805150,7 +805150,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00884,
+      "probability_score": 0.00805,
       "nvd": {
         "cvss_v3_score": 6.1,
         "cvss_v3_severity": "MEDIUM",
@@ -807728,6 +807728,16 @@
               "status": "unaffected"
             }
           ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat build of keycloak",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
+          "product": "red hat single sign-on 7",
+          "versions": null
         }
       ],
       "watchlist_hit": true,
@@ -808043,7 +808053,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01389,
+      "probability_score": 0.01449,
       "nvd": {
         "cvss_v3_score": null,
         "cvss_v3_severity": null,
@@ -808139,7 +808149,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00448,
+      "probability_score": 0.00467,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -812556,7 +812566,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.01046,
+      "probability_score": 0.01128,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1008066,7 +1008076,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00209
     },
     {
       "cve_id": "CVE-2026-124548",
@@ -1008095,7 +1008105,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00209
     },
     {
       "cve_id": "CVE-2026-125134",
@@ -1049519,7 +1049529,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00125
     },
     {
       "cve_id": "CVE-2026-129848",
@@ -1049548,7 +1049558,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0019
     },
     {
       "cve_id": "CVE-2026-129849",
@@ -1049577,7 +1049587,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0023
     },
     {
       "cve_id": "CVE-2026-129891",
@@ -1064963,6 +1064973,67 @@
       }
     },
     {
+      "cve_id": "CVE-2026-137155",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the `faces.js` script adds the `jakarta.faces.ViewState` field, and when a client window is used also the `jakarta.faces.ClientWindow` field, to forms which `h:form` did not render after an Ajax response, such as a search or payment form which posts to another site. All these versions add it to such a form when it is a render target of the Ajax request. Versions 4.0.15 and later, 4.1.7 and later and all 5.0 milestones add it to every form of the page with method `post` and an id. When the user submits such a form, the view state, which also serves as the token against cross-site request forgery, is sent to that other site. Whoever receives it can use it to forge a request to the application on behalf of the user.",
+      "cvss_score": 2.1,
+      "cvss_severity": "LOW",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-137204",
       "description": "Use of uninitialized resource in Windows Message Queuing allows an unauthorized attacker to disclose information over a network.",
       "cvss_score": 5.3,
@@ -1069142,6 +1069213,170 @@
       }
     },
     {
+      "cve_id": "CVE-2026-139841",
+      "description": "File::Path versions before 2.21 for Perl change the mode or owner of arbitrary files when a directory just created by make_path is replaced with a symlink.\n\nFile::Path creates and removes directory trees.\n\nWhen given the chmod, owner or group options, make_path and mkpath create each directory and then apply chown and chmod to its pathname, with no check that it still names that directory.\n\nA local user who can write to the parent directory can swap in a symlink between the two steps, so a privileged caller changes the mode or owner of the symlink's target.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "5.45.5",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-139842",
+      "description": "File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in make_path.\n\nFile::Path creates and removes directory trees.\n\nFor a missing directory, make_path and mkpath recurse on the parent before calling mkdir, and every level holds its own copy of the path. A path longer than the system allows fails every lookup, so the recursion runs once per component before the first mkdir fails. CPU time and memory grow with the square of the path length.\n\nAn attacker who can supply a path to make_path can exhaust CPU and memory with a single long path.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "5.45.5",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-139843",
+      "description": "File::Path versions before 2.21 for Perl allow memory exhaustion via a deeply nested directory tree in remove_tree.\n\nFile::Path creates and removes directory trees.\n\nAt every directory level, remove_tree and rmtree keep the path from the top of the tree to the current entry, once for messages and once as the prefix passed to the next level. The walk uses chdir, so the system's path length limit does not bound the depth, and memory grows with the square of the depth.\n\nA local user who can create directories in a tree that another process removes can exhaust that process's memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "5.45.5",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-139845",
+      "description": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinitely in remove_tree when a directory is replaced with a symlink to a FIFO.\n\nFile::Path creates and removes directory trees.\n\nWhen remove_tree or rmtree cannot chdir into an entry that lstat reported as a directory, they open it by name to change its permissions, and compare the handle with the lstat result only afterwards. The open follows symlinks and blocks. If the entry was replaced with a symlink to a FIFO after the lstat, the chdir fails and the open waits for a writer.\n\nA local user who can rename entries in a tree that another process removes can hang that process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.21",
+              "status": "affected",
+              "version": "2.12_008",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThanOrEqual": "5.45.5",
+              "status": "affected",
+              "version": "5.27.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-139913",
       "description": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
       "cvss_score": 5.5,
@@ -1071141,6 +1071376,67 @@
         "cpe_count": 0,
         "reference_count": 17
       }
+    },
+    {
+      "cve_id": "CVE-2026-141129",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the text of a `script` or `style` element of a page explicitly served as `application/xhtml+xml` (instead of default `text/html`) is written within a CDATA section without neutralizing the CDATA end sequence `]]>`. A value in that text can end the CDATA section and add script or event handler elements of its own, which the browser executes. This holds also when the page encodes the value correctly as a JavaScript or JSON string, since such an encoding leaves `]` and `>` as they are. An attacker who controls such a value can run script in the browser of the victim.",
+      "cvss_score": 2.1,
+      "cvss_severity": "LOW",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-142662",
@@ -1098128,6 +1098424,189 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146455",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, several values are written into generated JavaScript between single quotes without escaping. This covers the target attribute of h:commandLink, the fragment attribute and the target URL of h:button, and the websocket URL of f:websocket, which is derived from the Host header of the request. When such a value holds attacker-controlled data, a single quote ends the string literal and the remainder runs as script in the browser of the victim.",
+      "cvss_score": 2.1,
+      "cvss_severity": "LOW",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146459",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, text written into a CDATA section of the ajax partial response is not neutralized for the CDATA end sequence \"]]>\". This covers the scripts of PartialViewContext#getEvalScripts(), URL paths written by writeURIAttribute (e.g. h:outputLink, h:graphicImage), and unescaped component output (escape=\"false\"). When such text holds user-controlled data, an attacker can close the CDATA section and add an eval element of their own, which faces.js executes in the browser of the victim.",
+      "cvss_score": 2.1,
+      "cvss_severity": "LOW",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:A/VC:N/VI:N/VA:N/SC:L/SI:L/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146941",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, a Faces Flow definition file (`<flowName>-flow.xml`) is accepted as a Facelets view when the FacesServlet is prefix mapped, which is the case for the default `/faces/*` mapping. A request such as `/faces/<flowName>/<flowName>-flow.xml` then renders the flow definition and evaluates every EL expression in it, so the methods of the flow initializer, finalizer and method call nodes run outside the flow, on an anonymous request. The response shows the flow definition with the results of those expressions, including flow definition files which are packaged under `META-INF/flows` in a JAR and are otherwise not reachable.",
+      "cvss_score": 6.9,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:L/VI:L/VA:N/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-147192",
       "description": "YAML::Tiny versions before 1.77 for Perl take quadratic time to load a value containing a long run of whitespace.\n\nYAML::Tiny reads and writes YAML files with as little code as possible.\n\nTrailing whitespace is stripped from each scalar value with s/\\s*\\z//. Because \\s* can match the empty string, the match is attempted at every offset, and inside a run of whitespace followed by another character each attempt scans the rest of the run before failing. The time grows with the square of the run's length.\n\nAn attacker who can supply a YAML document can exhaust CPU with a single long line.",
       "cvss_score": 6.2,
@@ -1098206,6 +1098685,67 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-147453",
+      "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, the Facelets `c:set` tag evaluates the expressions in its body and then evaluates the resulting text a second time as an Expression Language expression. When the body of a `c:set` tag refers to data which a client can influence, such as a request parameter or a stored value, a client can supply an expression which the server evaluates, with access to the objects and methods reachable from the Expression Language context of the application.",
+      "cvss_score": 9.2,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+      "affected": [
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "2.3.3.102",
+              "lessThanOrEqual": "2.3.21",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "3.0.0",
+              "lessThanOrEqual": "3.0.5",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.0.0",
+              "lessThan": "4.0.32",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "4.1.0",
+              "lessThan": "4.1.23",
+              "versionType": "semver"
+            }
+          ]
+        },
+        {
+          "vendor": "eclipse foundation",
+          "product": "",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "5.0.0-M1",
+              "lessThan": "5.0.0-M15",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [
+        "vendor:eclipse foundation"
+      ],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-147577",
@@ -1098469,7 +1099009,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.0013
     },
     {
       "cve_id": "CVE-2026-149261",
@@ -1098498,7 +1099038,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00289
     },
     {
       "cve_id": "CVE-2026-149263",
@@ -1098527,7 +1099067,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00092
     },
     {
       "cve_id": "CVE-2026-149264",
@@ -1098556,7 +1099096,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00337
     },
     {
       "cve_id": "CVE-2026-149265",
@@ -1098585,7 +1099125,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00306
     },
     {
       "cve_id": "CVE-2026-149266",
@@ -1098614,7 +1099154,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00311
     },
     {
       "cve_id": "CVE-2026-149267",
@@ -1098643,7 +1099183,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": null
+      "probability_score": 0.00301
     },
     {
       "cve_id": "CVE-2026-149992",
@@ -1102153,6 +1102693,64 @@
               "lessThan": "13.68",
               "status": "affected",
               "version": "13.20",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00226
+    },
+    {
+      "cve_id": "CVE-2026-151128",
+      "description": "Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote.\n\nModule::Load loads modules and files at runtime.\n\nBoth functions build a Perl statement from these values and run it with a string eval. Nothing checks them, so a semicolon in the package name, a single quote in the module name or a slash in an import name ends the surrounding syntax, and the rest of the value runs as code.\n\nAn attacker who can choose any of these values can run arbitrary Perl code in the process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.40",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151129",
+      "description": "Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators.\n\nModule::Load loads modules and files at runtime.\n\nThis is an incomplete fix of CVE-2011-10043. Version 0.22 removes a single leading empty element when it splits a module name into path components. A name with two or more leading separators, such as \"::::tmp::x\" or \"''tmp'x\", keeps an empty first element, so it becomes the absolute path /tmp/x.pm and is loaded without searching @INC. These names contain only word characters and separators, so load treats them as module names and a check such as /^[\\w:]+$/ accepts them.\n\nAn attacker who can choose a module name passed to load or autoload, and can place a file at a path made of word characters, can run that file as Perl code.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.40",
+              "status": "affected",
+              "version": "0.22",
               "versionType": "custom"
             }
           ]
@@ -1126134,7 +1126732,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00501,
+      "probability_score": 0.00537,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -1126407,7 +1127005,7 @@
         "vendor:microsoft"
       ],
       "active_threat": true,
-      "probability_score": 0.07463,
+      "probability_score": 0.05573,
       "kev": {
         "cveID": "CVE-2026-20805",
         "vendorProject": "Microsoft",
@@ -1126712,7 +1127310,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1126961,7 +1127559,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00359,
+      "probability_score": 0.00385,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1127091,7 +1127689,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00487,
+      "probability_score": 0.00522,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1127317,7 +1127915,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01122,
+      "probability_score": 0.01202,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1127542,7 +1128140,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1127622,7 +1128220,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1127943,7 +1128541,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02437,
+      "probability_score": 0.02611,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1128096,7 +1128694,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.05422,
+      "probability_score": 0.05621,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1128177,7 +1128775,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00543,
+      "probability_score": 0.00582,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1128498,7 +1129096,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.03331,
+      "probability_score": 0.03569,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1128819,7 +1129417,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00695,
+      "probability_score": 0.00745,
       "nvd": {
         "cvss_v3_score": 6.2,
         "cvss_v3_severity": "MEDIUM",
@@ -1129044,7 +1129642,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00389,
+      "probability_score": 0.00417,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1129269,7 +1129867,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00658,
+      "probability_score": 0.00705,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1129542,7 +1130140,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00856,
+      "probability_score": 0.00888,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1129731,7 +1130329,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00532,
+      "probability_score": 0.00571,
       "nvd": {
         "cvss_v3_score": 4.4,
         "cvss_v3_severity": "MEDIUM",
@@ -1129956,7 +1130554,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.003,
+      "probability_score": 0.00322,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1130181,7 +1130779,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00658,
+      "probability_score": 0.00705,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1130502,7 +1131100,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00644,
+      "probability_score": 0.0069,
       "nvd": {
         "cvss_v3_score": 4.6,
         "cvss_v3_severity": "MEDIUM",
@@ -1130691,7 +1131289,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00555,
+      "probability_score": 0.00595,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1131012,7 +1131610,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.003,
+      "probability_score": 0.00322,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1131237,7 +1131835,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00478,
+      "probability_score": 0.00512,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1131558,7 +1132156,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00739,
+      "probability_score": 0.00792,
       "nvd": {
         "cvss_v3_score": 4.6,
         "cvss_v3_severity": "MEDIUM",
@@ -1131651,7 +1132249,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00555,
+      "probability_score": 0.00595,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1131876,7 +1132474,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00291,
+      "probability_score": 0.00311,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1132065,7 +1132663,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00679,
+      "probability_score": 0.00728,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1132194,7 +1132792,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00652,
+      "probability_score": 0.00699,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1132491,7 +1133089,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00476,
+      "probability_score": 0.00511,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1132812,7 +1133410,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.04551,
+      "probability_score": 0.04874,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1132965,7 +1133563,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00386,
+      "probability_score": 0.00414,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1133286,7 +1133884,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0342,
+      "probability_score": 0.03664,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1133511,7 +1134109,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00318,
+      "probability_score": 0.0034,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -1134107,7 +1134705,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01338,
+      "probability_score": 0.01434,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1134380,7 +1134978,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00745,
+      "probability_score": 0.00798,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1134701,7 +1135299,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01011,
+      "probability_score": 0.01083,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1134781,7 +1135379,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00587,
+      "probability_score": 0.00629,
       "nvd": {
         "cvss_v3_score": 6.2,
         "cvss_v3_severity": "MEDIUM",
@@ -1135006,7 +1135604,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00501,
+      "probability_score": 0.00537,
       "nvd": {
         "cvss_v3_score": 7.7,
         "cvss_v3_severity": "HIGH",
@@ -1135135,7 +1135733,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00313,
+      "probability_score": 0.00336,
       "nvd": {
         "cvss_v3_score": 7.4,
         "cvss_v3_severity": "HIGH",
@@ -1135215,7 +1135813,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01084,
+      "probability_score": 0.01162,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1135488,7 +1136086,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01116,
+      "probability_score": 0.01196,
       "nvd": {
         "cvss_v3_score": 8.1,
         "cvss_v3_severity": "HIGH",
@@ -1135677,7 +1136275,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00478,
+      "probability_score": 0.00512,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1135866,7 +1136464,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1135947,7 +1136545,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00477,
+      "probability_score": 0.00511,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1136268,7 +1136866,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.08279,
+      "probability_score": 0.08859,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1136457,7 +1137055,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1136648,7 +1137246,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00637,
+      "probability_score": 0.00683,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1136777,7 +1137375,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00389,
+      "probability_score": 0.00417,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1136966,7 +1137564,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00553,
+      "probability_score": 0.00592,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1137155,7 +1137753,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00389,
+      "probability_score": 0.00417,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1137344,7 +1137942,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1137533,7 +1138131,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1137856,7 +1138454,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01389,
+      "probability_score": 0.01489,
       "nvd": {
         "cvss_v3_score": 8.8,
         "cvss_v3_severity": "HIGH",
@@ -1138177,7 +1138775,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1138257,7 +1138855,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00467,
+      "probability_score": 0.005,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1138410,7 +1139008,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.04139,
+      "probability_score": 0.04433,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1138731,7 +1139329,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.19785,
+      "probability_score": 0.21099,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1138920,7 +1139518,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1139110,7 +1139708,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00293,
+      "probability_score": 0.00314,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1139432,7 +1140030,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.0154,
+      "probability_score": 0.0165,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1139549,7 +1140147,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00508,
+      "probability_score": 0.00545,
       "nvd": {
         "cvss_v3_score": 6.7,
         "cvss_v3_severity": "MEDIUM",
@@ -1139738,7 +1140336,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00324,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1139928,7 +1140526,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00324,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1140202,7 +1140800,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00799,
+      "probability_score": 0.00856,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1140281,7 +1140879,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00493,
+      "probability_score": 0.00528,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1140602,7 +1141200,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01176,
+      "probability_score": 0.0126,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1140923,7 +1141521,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01084,
+      "probability_score": 0.01162,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1141112,7 +1141710,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00402,
+      "probability_score": 0.00431,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1141301,7 +1141899,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00303,
+      "probability_score": 0.00324,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1141623,7 +1142221,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.17929,
+      "probability_score": 0.19132,
       "nvd": {
         "cvss_v3_score": 6.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1141896,7 +1142494,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00799,
+      "probability_score": 0.00856,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1142217,7 +1142815,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00909,
+      "probability_score": 0.00975,
       "nvd": {
         "cvss_v3_score": 5.3,
         "cvss_v3_severity": "MEDIUM",
@@ -1142726,7 +1143324,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.02871,
+      "probability_score": 0.02977,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1143236,7 +1143834,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00845,
+      "probability_score": 0.00906,
       "nvd": {
         "cvss_v3_score": 8.0,
         "cvss_v3_severity": "HIGH",
@@ -1143461,7 +1144059,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00679,
+      "probability_score": 0.00728,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1143734,7 +1144332,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00745,
+      "probability_score": 0.00798,
       "nvd": {
         "cvss_v3_score": 7.5,
         "cvss_v3_severity": "HIGH",
@@ -1143815,7 +1144413,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00441,
+      "probability_score": 0.00473,
       "nvd": {
         "cvss_v3_score": 6.2,
         "cvss_v3_severity": "MEDIUM",
@@ -1144136,7 +1144734,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00479,
+      "probability_score": 0.00513,
       "nvd": {
         "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
@@ -1144361,7 +1144959,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00505,
+      "probability_score": 0.00541,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1144442,7 +1145040,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00467,
+      "probability_score": 0.005,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1144667,7 +1145265,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00507,
+      "probability_score": 0.00543,
       "nvd": {
         "cvss_v3_score": 5.5,
         "cvss_v3_severity": "MEDIUM",
@@ -1144926,7 +1145524,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00456,
+      "probability_score": 0.00489,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1145006,7 +1145604,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00475,
+      "probability_score": 0.00509,
       "nvd": {
         "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
@@ -1145195,7 +1145793,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00444,
+      "probability_score": 0.00476,
       "nvd": {
         "cvss_v3_score": 4.4,
         "cvss_v3_severity": "MEDIUM",
@@ -1145259,7 +1145857,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.78414,
+      "probability_score": 0.78478,
       "kev": {
         "cveID": "CVE-2026-20963",
         "vendorProject": "Microsoft",
@@ -1145350,7 +1145948,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.00239,
+      "probability_score": 0.00256,
       "nvd": {
         "cvss_v3_score": 7.0,
         "cvss_v3_severity": "HIGH",
@@ -1150203,7 +1150801,7 @@
         "vendor:microsoft"
       ],
       "active_threat": false,
-      "probability_score": 0.01096,
+      "probability_score": 0.01137,
       "nvd": {
         "cvss_v3_score": 6.4,
         "cvss_v3_severity": "MEDIUM",
@@ -1337880,7 +1338478,7 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": true,
-      "probability_score": 0.5532,
+      "probability_score": 0.53249,
       "kev": {
         "cveID": "CVE-2026-61500",
         "vendorProject": "Rejetto",
