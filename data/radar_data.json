@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:15:35+00:00",
+  "generated_at": "2026-12-17T09:40:56+00:00",
   "count": 8776,
   "items": [
     {
@@ -1099912,9 +1099912,9 @@
       ],
       "watchlist_hit": true,
       "in_watchlist": true,
-      "in_patchthis": false,
-      "is_critical": false,
-      "priority_label": "",
+      "in_patchthis": true,
+      "is_critical": true,
+      "priority_label": "CRITICAL (Active Exploit in Stack)",
       "matched_terms": [
         "product:windows 11 version 24h2",
         "product:windows 11 version 25h2",
