@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T21:42:01+00:00",
-  "count": 8764,
+  "generated_at": "2026-12-17T02:15:35+00:00",
+  "count": 8776,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1051846,6 +1051846,818 @@
       }
     },
     {
+      "cve_id": "CVE-2026-131524",
+      "description": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+      "cvss_score": 10.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "cisco",
+          "product": "cisco secure firewall adaptive security appliance (asa) software",
+          "versions": [
+            {
+              "version": "9.16.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.1.28",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2.7",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2.11",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2.13",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.2.14",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3.14",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3.15",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.1.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.2",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3.19",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.3.23",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.2.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.2.7",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.9",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.2.8",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.14",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.18",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.9",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3.39",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.19",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.12",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3.46",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.27",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.18",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3.53",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3.55",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.38",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.39",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.3.56",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.42",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.22",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.1.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.24",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.48",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.8",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.2",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.27",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.55",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.22",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.2.10",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.57",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.28",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.24",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.2.21",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.61",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.31",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.29",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.2.22",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.62",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.34",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.67",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.70",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.40",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.1.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.71",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.4",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.47",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.7",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.37",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.76",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.9",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.38",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.50",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.1.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.10",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.1.2",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.52",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.13",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.1.6",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.53",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.82",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.16",
+              "status": "affected"
+            },
+            {
+              "version": "9.19.1.42",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.57",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.84",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.3.20",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.4",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.7",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.9",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.13",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.7",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.13",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.66",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.10",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.19",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.85",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.14",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.67",
+              "status": "affected"
+            },
+            {
+              "version": "9.24.1",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.68",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.22",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.14",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.20",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.71",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.19",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.26",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.89",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.2.32",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.76",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.3",
+              "status": "affected"
+            },
+            {
+              "version": "9.24.1.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.22",
+              "status": "affected"
+            },
+            {
+              "version": "9.24.1.9",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.28",
+              "status": "affected"
+            },
+            {
+              "version": "9.22.3.5",
+              "status": "affected"
+            },
+            {
+              "version": "9.16.4.92",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.135",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.195",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.30",
+              "status": "affected"
+            },
+            {
+              "version": "9.24.1.155",
+              "status": "affected"
+            },
+            {
+              "version": "9.23.1.32",
+              "status": "affected"
+            },
+            {
+              "version": "9.24.1.11",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.34",
+              "status": "affected"
+            },
+            {
+              "version": "9.18.4.82",
+              "status": "affected"
+            },
+            {
+              "version": "9.20.4.235",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "cisco",
+          "product": "cisco secure firewall threat defense (ftd) software",
+          "versions": [
+            {
+              "version": "7.0.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.0.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.1.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.2.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.3",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.0.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.4",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.5",
+              "status": "affected"
+            },
+            {
+              "version": "7.3.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.3",
+              "status": "affected"
+            },
+            {
+              "version": "7.3.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.4",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.6",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.5",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.4.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.3.1.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.6.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.5.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.6",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.6.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.1.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.7",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.5.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.3.1.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.8",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.8.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.6.3",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.2.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.9",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.7",
+              "status": "affected"
+            },
+            {
+              "version": "7.7.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.2.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.10",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.2.3",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.8",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.7.10",
+              "status": "affected"
+            },
+            {
+              "version": "7.7.11",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.8.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.2.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.7.10.1",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.2.4",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.10.2",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.3",
+              "status": "affected"
+            },
+            {
+              "version": "7.6.4",
+              "status": "affected"
+            },
+            {
+              "version": "10.0.0",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.4",
+              "status": "affected"
+            },
+            {
+              "version": "7.0.9",
+              "status": "affected"
+            },
+            {
+              "version": "7.2.11",
+              "status": "affected"
+            },
+            {
+              "version": "7.4.7",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-131524",
+        "vendorProject": "Cisco",
+        "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+        "vulnerabilityName": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+        "dateAdded": "2026-12-16",
+        "shortDescription": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-19",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-131530",
       "description": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains arbitrary code hidden in certain SMTP headers through an affected device. A successful exploit could allow the attacker to inject arbitrary code, leading to command execution with root privileges on the underlying operating system.\r\nNote: Cisco has assigned this security advisory a Security Impact Rating (SIR) of Critical rather than Medium as the score indicates. The overall impact is the result of a chain of weaknesses that are individually evaluated at most as Medium and that, if combined,&nbsp;could result in an attacker elevating privileges to root. The fixed software that is mentioned in this advisory blocks the whole attack chain.",
       "cvss_score": 6.5,
@@ -1099887,7 +1100699,7 @@
     },
     {
       "cve_id": "CVE-2026-145717",
-      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
+      "description": "When BIG-IP APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured on a virtual server, undisclosed requests may lead to remote code execution (RCE). \n\nImpact:\nAn unauthenticated remote attacker can make the Traffic Management Microkernel (TMM) run attacker-supplied code. There is no control plane exposure; this is a data plane issue only.\n\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
       "cvss_score": 9.8,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
@@ -1099897,12 +1100709,15 @@
           "product": "big-ip",
           "versions": [
             {
-              "lessThan": "21.1.0.4.0.48.3-EHF",
               "status": "affected",
               "version": "21.1.0",
+              "lessThan": "21.1.0.4.0.48.3-EHF",
               "versionType": "custom"
             },
             {
+              "status": "affected",
+              "version": "17.5.0",
+              "lessThan": "*",
               "changes": [
                 {
                   "at": "17.5.1.11.0.177.12-EHF",
@@ -1099913,12 +1100728,12 @@
                   "status": "unaffected"
                 }
               ],
-              "lessThan": "*",
-              "status": "affected",
-              "version": "17.5.0",
               "versionType": "custom"
             },
             {
+              "status": "affected",
+              "version": "17.1.0",
+              "lessThan": "*",
               "changes": [
                 {
                   "at": "17.1.3.7.0.57.4-EHF",
@@ -1099929,9 +1100744,6 @@
                   "status": "unaffected"
                 }
               ],
-              "lessThan": "*",
-              "status": "affected",
-              "version": "17.1.0",
               "versionType": "custom"
             }
           ]
@@ -1104757,6 +1105569,180 @@
       "probability_score": 0.0028
     },
     {
+      "cve_id": "CVE-2026-151077",
+      "description": "Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original.\n\nClone recursively copies Perl data structures.\n\nAn element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. Past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive.\n\nWrites through the clone change the shared original in every thread. Once the shared array is freed, the clone reads and writes freed memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151078",
+      "description": "Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address.\n\nClone recursively copies Perl data structures.\n\nclone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run during the clone, such as a tied FETCH, frees a recorded source, data allocated later at the same address is given the earlier clone.\n\nThe clone can hold another record's data, or a value of another type where the source has a hash or scalar. A FETCH that frees a container clone is still walking may also cause reads of freed memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151079",
+      "description": "Clone versions from 0.48_07 before 0.53 for Perl read freed memory when a tied FETCH changes the hash being cloned.\n\nClone recursively copies Perl data structures.\n\nclone copies a hash by walking its entries and cloning each value before it reads the entry's key. Cloning the value can run a tied FETCH. A FETCH that clears or rebuilds the source hash frees the entry and its key before they are read. From version 0.50, past the recursion limit, a FETCH that lists the hash restarts the walk, which then never ends.\n\nThe copy can get a key read from freed memory or a value stored under the wrong key, or the process can crash.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0.48_07",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151080",
+      "description": "Clone versions from 0.50_01 before 0.53 for Perl allow memory exhaustion by copying a scalar held in many slots once per slot past the recursion limit.\n\nClone recursively copies Perl data structures.\n\nPast the recursion limit, clone copies each plain scalar without checking whether it has already copied it. A scalar held in N slots becomes N separate scalars, and the clone no longer shares it the way the source does.\n\nA structure holding one large string in many slots makes a clone many times its size, which can exhaust memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0.50_01",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151081",
+      "description": "Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself.\n\nClone recursively copies Perl data structures.\n\nclone reads threads::shared data through its tie, and each read of a shared reference returns a new proxy. Copied data is recorded by address, so a shared hash met again is never recognised and a cycle through shared data is followed without end.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0.48_02",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-151082",
+      "description": "Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way.\n\nClone recursively copies Perl data structures.\n\nclone makes each weak reference in the copy strong and weakens them all once the copy is complete. If the clone dies part way, for example in a tied FETCH, that step never runs, so a cycle that is weak in the source is strong in the partial copy and is never freed.\n\nEach failed clone leaks its partial copy, so repeated failures can grow memory without bound.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0.48_02",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-151084",
       "description": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.",
       "cvss_score": null,
@@ -1104784,6 +1105770,35 @@
       "matched_terms": [],
       "active_threat": false,
       "probability_score": 0.0051
+    },
+    {
+      "cve_id": "CVE-2026-151127",
+      "description": "Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the Signature element of a signed Response.\n\nThe enveloped-signature transform removes the Signature element before the digest is computed, so nothing inside it is signed. new_from_xml takes the first Assertion in document order under the signed Response, including one inside its Signature, such as in a ds:Object.\n\nAn attacker holding one Response signed by the IdP can add an Assertion to its Signature and authenticate as any user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.90",
+              "status": "affected",
+              "version": "0.86",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00254
     },
     {
       "cve_id": "CVE-2026-151128",
@@ -1104871,6 +1105886,122 @@
       "matched_terms": [],
       "active_threat": false,
       "probability_score": 0.00404
+    },
+    {
+      "cve_id": "CVE-2026-154239",
+      "description": "HTTP::Message::Signature versions from 0.1.0 before 0.2.4 for Perl let one request choose the signature label verified for later requests that share an options hash.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen the options hash passed to verify or check_signature has no label, the first label in the request's Signature-Input header is written into it. An application that reuses one hash across requests checks every later request against the stored label.\n\nA remote client without a valid signature can set the stored label so that validly signed requests from other clients are refused.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.2.4",
+              "status": "affected",
+              "version": "0.1.0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-154240",
+      "description": "HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nCovered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.\n\nThis is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.\n\nA remote client without a valid signature can insert misleading text into logs that record these errors.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.2.4",
+              "status": "affected",
+              "version": "0.0.3",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-154241",
+      "description": "HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\ncheck_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.\n\nAn attacker holding a captured signed request can replay it after its signature has expired.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.2.4",
+              "status": "affected",
+              "version": "0.2.1",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-154483",
+      "description": "Clone versions before 0.53 for Perl read freed memory when a tied FETCH run during the clone unties the variable being cloned.\n\nClone recursively copies Perl data structures.\n\nTo copy a tied variable, clone clones its tie object and then goes on reading the variable's tie magic. Cloning the tie object can run perl code, such as the FETCH of a tied scalar it refers to. If that code unties the variable, perl frees the magic and clone reads freed memory, which can crash the process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.53",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-15143",
