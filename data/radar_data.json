@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:57:37+00:00",
+  "generated_at": "2026-12-18T19:44:19+00:00",
   "count": 8779,
   "items": [
     {
@@ -1056921,7 +1056921,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -1106672,7 +1106672,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
