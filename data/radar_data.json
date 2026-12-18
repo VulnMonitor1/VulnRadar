@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:10:22+00:00",
-  "count": 8777,
+  "generated_at": "2026-12-18T01:27:33+00:00",
+  "count": 8779,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1056858,6 +1056858,88 @@
       }
     },
     {
+      "cve_id": "CVE-2026-133146",
+      "description": "An improper validation vulnerability\u00a0exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "cvss_score": 9.5,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
+      "affected": [
+        {
+          "vendor": "ping identity",
+          "product": "pingam",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "8.1.0",
+              "lessThanOrEqual": "8.1.1",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "8.0.0",
+              "lessThanOrEqual": "8.0.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.5.0",
+              "lessThanOrEqual": "7.5.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.4.0",
+              "lessThanOrEqual": "7.4.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.3.0",
+              "lessThanOrEqual": "7.3.3",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.2.0",
+              "lessThanOrEqual": "7.2.2",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.1.0",
+              "lessThanOrEqual": "7.1.4",
+              "versionType": "semver"
+            },
+            {
+              "status": "affected",
+              "version": "7.0.0",
+              "lessThanOrEqual": "7.0.2",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-133146",
+        "vendorProject": "Ping Identity",
+        "product": "PingAM",
+        "vulnerabilityName": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-133275",
       "description": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct an arbitrary file upload attack due to insufficient file type validation. A successful exploit could allow an attacker to upload arbitrary files to the target system. This is MTLVULN-1861.",
       "cvss_score": 5.3,
@@ -1106405,7 +1106487,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -1106549,6 +1106631,64 @@
       "matched_terms": [],
       "active_threat": false,
       "probability_score": 0.00338
+    },
+    {
+      "cve_id": "CVE-2026-154269",
+      "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "drupal",
+          "product": "drupal core",
+          "versions": [
+            {
+              "lessThan": "10.6.24",
+              "status": "affected",
+              "version": "0.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.4.15",
+              "status": "affected",
+              "version": "11.0.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "11.5.1",
+              "status": "affected",
+              "version": "11.5.0",
+              "versionType": "semver"
+            },
+            {
+              "lessThan": "12.0.1",
+              "status": "affected",
+              "version": "12.0.0",
+              "versionType": "semver"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-154269",
+        "vendorProject": "Drupal",
+        "product": "Core",
+        "vulnerabilityName": "Drupal Core Missing Authorization Vulnerability",
+        "dateAdded": "2026-12-17",
+        "shortDescription": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-20",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
     },
     {
       "cve_id": "CVE-2026-154483",
