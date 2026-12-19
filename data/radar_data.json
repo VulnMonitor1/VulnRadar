@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:35:38+00:00",
-  "count": 8779,
+  "generated_at": "2026-12-19T04:59:18+00:00",
+  "count": 8799,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -287,7 +287,7 @@
           "CWE-287"
         ],
         "cpe_count": 48,
-        "reference_count": 2
+        "reference_count": 4
       }
     },
     {
@@ -56571,7 +56571,7 @@
           "CWE-787"
         ],
         "cpe_count": 4,
-        "reference_count": 6
+        "reference_count": 8
       }
     },
     {
@@ -89996,7 +89996,7 @@
           "CWE-787"
         ],
         "cpe_count": 7,
-        "reference_count": 14
+        "reference_count": 16
       }
     },
     {
@@ -303572,8 +303572,8 @@
         "cwe_ids": [
           "CWE-20"
         ],
-        "cpe_count": 64,
-        "reference_count": 7
+        "cpe_count": 67,
+        "reference_count": 9
       }
     },
     {
@@ -328775,6 +328775,11 @@
               "versionType": "semver"
             }
           ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "bpfman operator",
+          "versions": null
         },
         {
           "vendor": "red hat",
@@ -381820,7 +381825,7 @@
           "CWE-601"
         ],
         "cpe_count": 51,
-        "reference_count": 2
+        "reference_count": 4
       }
     },
     {
@@ -429266,7 +429271,7 @@
           "CWE-306"
         ],
         "cpe_count": 3,
-        "reference_count": 4
+        "reference_count": 6
       }
     },
     {
@@ -466857,7 +466862,7 @@
           "CWE-116"
         ],
         "cpe_count": 2,
-        "reference_count": 5
+        "reference_count": 7
       }
     },
     {
@@ -468055,7 +468060,7 @@
           "CWE-787"
         ],
         "cpe_count": 4,
-        "reference_count": 10
+        "reference_count": 11
       }
     },
     {
@@ -669600,7 +669605,7 @@
           "CWE-863"
         ],
         "cpe_count": 4,
-        "reference_count": 8
+        "reference_count": 10
       }
     },
     {
@@ -693371,6 +693376,11 @@
         },
         {
           "vendor": "red hat",
+          "product": "bpfman operator",
+          "versions": null
+        },
+        {
+          "vendor": "red hat",
           "product": "red hat directory server 11",
           "versions": null
         },
@@ -695834,7 +695844,7 @@
           "CWE-943"
         ],
         "cpe_count": 1,
-        "reference_count": 3
+        "reference_count": 4
       }
     },
     {
@@ -696502,8 +696512,8 @@
         "cwe_ids": [
           "CWE-89"
         ],
-        "cpe_count": 0,
-        "reference_count": 5
+        "cpe_count": 2,
+        "reference_count": 7
       }
     },
     {
@@ -724153,7 +724163,7 @@
           "CWE-601"
         ],
         "cpe_count": 13,
-        "reference_count": 3
+        "reference_count": 5
       }
     },
     {
@@ -724825,7 +724835,7 @@
           "CWE-79"
         ],
         "cpe_count": 4,
-        "reference_count": 1
+        "reference_count": 3
       }
     },
     {
@@ -725253,6 +725263,11 @@
               "versionType": "semver"
             }
           ]
+        },
+        {
+          "vendor": "red hat",
+          "product": "bpfman operator",
+          "versions": null
         },
         {
           "vendor": "red hat",
@@ -725871,8 +725886,8 @@
         "cwe_ids": [
           "CWE-79"
         ],
-        "cpe_count": 99,
-        "reference_count": 1
+        "cpe_count": 7,
+        "reference_count": 2
       }
     },
     {
@@ -749537,7 +749552,7 @@
           "CWE-918"
         ],
         "cpe_count": 4,
-        "reference_count": 1
+        "reference_count": 3
       }
     },
     {
@@ -846755,8 +846770,8 @@
         "cwe_ids": [
           "CWE-41"
         ],
-        "cpe_count": 22,
-        "reference_count": 2
+        "cpe_count": 139,
+        "reference_count": 4
       }
     },
     {
@@ -909063,9 +909078,9 @@
     {
       "cve_id": "CVE-2026-119252",
       "description": "Error versions before 0.17032 for Perl allow CPU exhaustion via quadratic regex backtracking on the exception message in Error::Simple new.\n\nError provides object-oriented exception handling with try and catch blocks.\n\nThe constructor removes a trailing \"at FILE line N\" from the message with a regular expression that also accepts a filehandle name after the line number. A message that repeats the start of such a suffix, up to the \"<\" of the filehandle name, is rescanned to its end from each repeat, which takes time quadratic in the message length. The constructor runs for each Error::Simple thrown and for each plain string die inside a try block.\n\nAn attacker who can place text in an exception message can make each exception take seconds of CPU time.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -909089,8 +909104,8 @@
       "active_threat": false,
       "probability_score": 0.00918,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -931218,7 +931233,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -939519,7 +939534,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -940723,8 +940738,8 @@
         "cwe_ids": [
           "CWE-347"
         ],
-        "cpe_count": 0,
-        "reference_count": 2
+        "cpe_count": 16,
+        "reference_count": 4
       }
     },
     {
@@ -948013,7 +948028,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -948191,7 +948206,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -948405,7 +948420,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -948619,7 +948634,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -948833,7 +948848,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -961204,7 +961219,7 @@
         "cwe_ids": [
           "CWE-843"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -961418,7 +961433,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -961632,7 +961647,7 @@
         "cwe_ids": [
           "CWE-476"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -961811,7 +961826,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -962025,7 +962040,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -962239,7 +962254,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -962453,7 +962468,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -962631,7 +962646,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -962845,7 +962860,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -963059,7 +963074,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -963273,7 +963288,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -963356,7 +963371,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 8,
         "reference_count": 1
       }
     },
@@ -963439,7 +963454,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 8,
         "reference_count": 1
       }
     },
@@ -963653,7 +963668,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -963868,7 +963883,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -964082,7 +964097,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -964939,7 +964954,7 @@
           "CWE-122",
           "CWE-193"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -965153,7 +965168,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -966653,7 +966668,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -966867,7 +966882,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -967081,7 +967096,7 @@
         "cwe_ids": [
           "CWE-862"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -967295,7 +967310,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -967509,7 +967524,7 @@
         "cwe_ids": [
           "CWE-497"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -967723,7 +967738,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -967937,7 +967952,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -968115,7 +968130,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -968257,7 +968272,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -968435,7 +968450,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -968649,7 +968664,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -970360,7 +970375,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -970478,7 +970493,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 10,
         "reference_count": 1
       }
     },
@@ -970692,7 +970707,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -971085,7 +971100,7 @@
           "CWE-122",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -973199,7 +973214,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -973414,7 +973429,7 @@
           "CWE-362",
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -973853,7 +973868,7 @@
           "CWE-362",
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -974067,7 +974082,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -974282,7 +974297,7 @@
           "CWE-122",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -976077,7 +976092,7 @@
         "cwe_ids": [
           "CWE-863"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -976291,7 +976306,7 @@
         "cwe_ids": [
           "CWE-497"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -976506,7 +976521,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -976720,7 +976735,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -976934,7 +976949,7 @@
         "cwe_ids": [
           "CWE-200"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -977148,7 +977163,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -977290,7 +977305,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 14,
         "reference_count": 1
       }
     },
@@ -977504,7 +977519,7 @@
         "cwe_ids": [
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -977730,7 +977745,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -977909,7 +977924,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -978337,7 +978352,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -978443,7 +978458,7 @@
         "cwe_ids": [
           "CWE-41"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -978562,7 +978577,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -978668,7 +978683,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -979787,7 +979802,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -980002,7 +980017,7 @@
           "CWE-122",
           "CWE-191"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -980109,7 +980124,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -980466,7 +980481,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -980573,7 +980588,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -980787,7 +980802,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -981001,7 +981016,7 @@
         "cwe_ids": [
           "CWE-787"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -981119,7 +981134,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 10,
         "reference_count": 1
       }
     },
@@ -981298,7 +981313,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -981512,7 +981527,7 @@
         "cwe_ids": [
           "CWE-191"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -981691,7 +981706,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -981869,7 +981884,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -982083,7 +982098,7 @@
         "cwe_ids": [
           "CWE-770"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -982189,7 +982204,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -982403,7 +982418,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -982545,7 +982560,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -982986,7 +983001,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -983200,7 +983215,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -983415,7 +983430,7 @@
           "CWE-362",
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -983629,7 +983644,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -983735,7 +983750,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -983949,7 +983964,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -984163,7 +984178,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -984377,7 +984392,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -984591,7 +984606,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -984805,7 +984820,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -984947,7 +984962,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -985161,7 +985176,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -985268,7 +985283,7 @@
           "CWE-416",
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -985482,7 +985497,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -985696,7 +985711,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -986136,7 +986151,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -986350,7 +986365,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -986528,7 +986543,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -986670,7 +986685,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -987241,7 +987256,7 @@
         "cwe_ids": [
           "CWE-126"
         ],
-        "cpe_count": 0,
+        "cpe_count": 10,
         "reference_count": 1
       }
     },
@@ -987455,7 +987470,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -987669,7 +987684,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -989062,7 +989077,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -989276,7 +989291,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -989490,7 +989505,7 @@
         "cwe_ids": [
           "CWE-497"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -989704,7 +989719,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -989918,7 +989933,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -990132,7 +990147,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -990572,7 +990587,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -990786,7 +990801,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -990964,7 +990979,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -991070,7 +991085,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -991284,7 +991299,7 @@
         "cwe_ids": [
           "CWE-923"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -991498,7 +991513,7 @@
         "cwe_ids": [
           "CWE-923"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -991712,7 +991727,7 @@
         "cwe_ids": [
           "CWE-923"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -991926,7 +991941,7 @@
         "cwe_ids": [
           "CWE-843"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -992140,7 +992155,7 @@
         "cwe_ids": [
           "CWE-23"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -993008,7 +993023,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -993222,7 +993237,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -993652,7 +993667,7 @@
         "cwe_ids": [
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -993866,7 +993881,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -994044,7 +994059,7 @@
         "cwe_ids": [
           "CWE-1230"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -994674,7 +994689,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 19,
         "reference_count": 1
       }
     },
@@ -994888,7 +994903,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 18,
         "reference_count": 1
       }
     },
@@ -995218,9 +995233,9 @@
     {
       "cve_id": "CVE-2026-123098",
       "description": "Time::Zone versions from 2.34_02 before 2.36 for Perl pass any zone name containing a slash to the C library as TZ, so a zone naming a FIFO or device blocks the process in tz_offset.\n\nTime::Zone provides miscellaneous time zone manipulation routines.\n\ntz_offset and tz2zone take such a name as an IANA time zone name, set the TZ environment variable to it and call tzset. The C library opens a TZ value that starts with \"/\" as a zone file, so a FIFO or blocking device hangs the process inside tzset. The zone argument of Date::Parse str2time and strptime reaches tz_offset too.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -995244,8 +995259,8 @@
       "active_threat": false,
       "probability_score": 0.01147,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -996285,7 +996300,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -996499,7 +996514,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -997079,7 +997094,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1001298,7 +1001313,7 @@
           "CWE-122",
           "CWE-197"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1001513,7 +1001528,7 @@
           "CWE-122",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1001727,7 +1001742,7 @@
         "cwe_ids": [
           "CWE-415"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1001833,7 +1001848,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1002047,7 +1002062,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1002261,7 +1002276,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1009321,9 +1009336,9 @@
     {
       "cve_id": "CVE-2026-124547",
       "description": "Date::Parse versions before 2.37 for Perl take quadratic time to strip nested parenthesised comments in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nComments are stripped one innermost parenthesised group at a time, each time rescanning from the start of the string. A run of nested opening parentheses followed by as many closing ones is rescanned once per level, so the time grows with the square of the nesting depth. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1009347,8 +1009362,8 @@
       "active_threat": false,
       "probability_score": 0.00911,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1009361,9 +1009376,9 @@
     {
       "cve_id": "CVE-2026-124548",
       "description": "Date::Parse versions before 2.37 for Perl take quadratic time to parse a number followed by a long run of whitespace in str2time and strptime.\n\nDate::Parse parses date strings into time values.\n\nThe regex that matches a day before a month name has two \\s* quantifiers separated only by an optional ordinal suffix such as \"st\" or \"th\". When a number is followed by a long run of whitespace and no month name, the regex engine tries every split of the run between the two quantifiers before failing, so the time grows with the square of the run's length. Nothing limits the length of the date string. The Date::Language parsers are built from the same code.\n\nAn attacker who can supply a date string can exhaust CPU.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1009387,8 +1009402,8 @@
       "active_threat": false,
       "probability_score": 0.00911,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1012711,7 +1012726,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1012793,7 +1012808,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 8,
         "reference_count": 1
       }
     },
@@ -1014291,7 +1014306,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015896,7 +1015911,7 @@
         "cwe_ids": [
           "CWE-476"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015978,7 +1015993,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 8,
         "reference_count": 1
       }
     },
@@ -1016192,7 +1016207,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1016406,7 +1016421,7 @@
         "cwe_ids": [
           "CWE-843"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1016620,7 +1016635,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1016834,7 +1016849,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1018540,14 +1018555,14 @@
       "active_threat": false,
       "probability_score": 0.00279,
       "nvd": {
-        "cvss_v3_score": 7.0,
+        "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1019324,14 +1019339,14 @@
       "active_threat": false,
       "probability_score": 0.00279,
       "nvd": {
-        "cvss_v3_score": 7.0,
+        "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1020395,14 +1020410,14 @@
       "active_threat": false,
       "probability_score": 0.00279,
       "nvd": {
-        "cvss_v3_score": 7.0,
+        "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1020823,15 +1020838,15 @@
       "active_threat": false,
       "probability_score": 0.00792,
       "nvd": {
-        "cvss_v3_score": 8.1,
-        "cvss_v3_severity": "HIGH",
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-122",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1050796,9 +1050811,9 @@
     {
       "cve_id": "CVE-2026-129847",
       "description": "Mail::DKIM2 versions from 0.22 before 0.35 for Perl allow a signed message to be altered without breaking its signature by adding a header line that is not a header field.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe header parser drops a line in the header section that does not parse as a field, such as a line with no colon, without hashing or reporting it. Other mail parsers still read such a line, for example as part of the previous field's value.\n\nAn attacker who can modify a message in transit can change what a recipient reads in a signed field, such as Subject, while verification still passes.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1050822,8 +1050837,8 @@
       "active_threat": false,
       "probability_score": 0.00323,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1050836,9 +1050851,9 @@
     {
       "cve_id": "CVE-2026-129848",
       "description": "Mail::DKIM2 versions from 0.20 before 0.35 for Perl allow CPU exhaustion via long runs of white space inside DKIM2 tag values in split_tag_list.\n\nMail::DKIM2 signs and verifies email with DKIM2.\n\nThe tag-list parser trims a value's trailing white space with a regular expression that takes quadratic time in a run of white space inside the value. The run can be built from folded lines, so no single line is long. The verifier parses DKIM2-Signature and Message-Instance fields while it reads the header section, before any signature or key check.\n\nAny sender can make verification of one message take minutes of CPU time.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1050862,8 +1050877,8 @@
       "active_threat": false,
       "probability_score": 0.00756,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1050876,9 +1050891,9 @@
     {
       "cve_id": "CVE-2026-129849",
       "description": "Mail::DKIM2::Validate versions from 0.18 before 0.35 for Perl allow CPU exhaustion via many DKIM2-Signature fields in report.\n\nMail::DKIM2::Validate builds a per-level report of a message's DKIM2 signature chain for display in a validator.\n\nreport walks the chain one level for each i= value it finds on a DKIM2-Signature field, and parses the whole message again at every level. It does not apply the 32-level chain limit, so it walks messages the verifier has already rejected for exceeding it.\n\nA remote attacker who can submit a message to report can consume minutes of CPU time with one request.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1050902,8 +1050917,8 @@
       "active_threat": false,
       "probability_score": 0.00901,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1052732,6 +1052747,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-19",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 10.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-122"
+        ],
+        "cpe_count": 193,
+        "reference_count": 2
       }
     },
     {
@@ -1056859,7 +1056885,7 @@
     },
     {
       "cve_id": "CVE-2026-133146",
-      "description": "An improper validation vulnerability\u00a0exists in default, unhardened self-hosted deployments of PingAM (including standalone PingAM with PingIDM and ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
+      "description": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service registration journeys are exposed in the top-level realm. Under these conditions, an attacker can register a username that collides with a reserved identity to gain temporary, unintended elevated access.",
       "cvss_score": 9.5,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:L/E:A",
@@ -1056937,6 +1056963,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-20",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-184"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -1071444,9 +1071481,9 @@
     {
       "cve_id": "CVE-2026-139841",
       "description": "File::Path versions before 2.21 for Perl change the mode or owner of arbitrary files when a directory just created by make_path is replaced with a symlink.\n\nFile::Path creates and removes directory trees.\n\nWhen given the chmod, owner or group options, make_path and mkpath create each directory and then apply chown and chmod to its pathname, with no check that it still names that directory.\n\nA local user who can write to the parent directory can swap in a symlink between the two steps, so a privileged caller changes the mode or owner of the symlink's target.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1071482,8 +1071519,8 @@
       "active_threat": false,
       "probability_score": 0.00167,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.5,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1071496,9 +1071533,9 @@
     {
       "cve_id": "CVE-2026-139842",
       "description": "File::Path versions before 2.21 for Perl allow CPU and memory exhaustion via a long path of many components in make_path.\n\nFile::Path creates and removes directory trees.\n\nFor a missing directory, make_path and mkpath recurse on the parent before calling mkdir, and every level holds its own copy of the path. A path longer than the system allows fails every lookup, so the recursion runs once per component before the first mkdir fails. CPU time and memory grow with the square of the path length.\n\nAn attacker who can supply a path to make_path can exhaust CPU and memory with a single long path.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 6.2,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1071534,8 +1071571,8 @@
       "active_threat": false,
       "probability_score": 0.00236,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 6.2,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1071548,9 +1071585,9 @@
     {
       "cve_id": "CVE-2026-139843",
       "description": "File::Path versions before 2.21 for Perl allow memory exhaustion via a deeply nested directory tree in remove_tree.\n\nFile::Path creates and removes directory trees.\n\nAt every directory level, remove_tree and rmtree keep the path from the top of the tree to the current entry, once for messages and once as the prefix passed to the next level. The walk uses chdir, so the system's path length limit does not bound the depth, and memory grows with the square of the depth.\n\nA local user who can create directories in a tree that another process removes can exhaust that process's memory.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1071586,8 +1071623,8 @@
       "active_threat": false,
       "probability_score": 0.0021,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.5,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1071600,9 +1071637,9 @@
     {
       "cve_id": "CVE-2026-139845",
       "description": "File::Path versions from 2.12_008 before 2.21 for Perl block indefinitely in remove_tree when a directory is replaced with a symlink to a FIFO.\n\nFile::Path creates and removes directory trees.\n\nWhen remove_tree or rmtree cannot chdir into an entry that lstat reported as a directory, they open it by name to change its permissions, and compare the handle with the lstat result only afterwards. The open follows symlinks and blocks. If the entry was replaced with a symlink to a FIFO after the lstat, the chdir fails and the open waits for a writer.\n\nA local user who can rename entries in a tree that another process removes can hang that process.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1071638,8 +1071675,8 @@
       "active_threat": false,
       "probability_score": 0.00162,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.5,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1073842,8 +1073879,8 @@
         "cwe_ids": [
           "CWE-22"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 4,
+        "reference_count": 3
       }
     },
     {
@@ -1082466,8 +1082503,8 @@
         "cwe_ids": [
           "CWE-94"
         ],
-        "cpe_count": 43,
-        "reference_count": 8
+        "cpe_count": 179,
+        "reference_count": 9
       }
     },
     {
@@ -1083762,7 +1083799,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1083976,7 +1084013,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1084190,7 +1084227,7 @@
         "cwe_ids": [
           "CWE-362"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1084404,7 +1084441,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1084510,7 +1084547,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1084628,7 +1084665,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -1084842,7 +1084879,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1085049,14 +1085086,14 @@
       "active_threat": false,
       "probability_score": 0.00294,
       "nvd": {
-        "cvss_v3_score": 6.1,
+        "cvss_v3_score": 4.6,
         "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1085270,7 +1085307,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1085484,7 +1085521,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1085583,14 +1085620,14 @@
       "active_threat": false,
       "probability_score": 0.00429,
       "nvd": {
-        "cvss_v3_score": 7.3,
+        "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-426"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1085804,7 +1085841,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1086287,7 +1086324,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1086501,7 +1086538,7 @@
         "cwe_ids": [
           "CWE-908"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1087249,7 +1087286,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1087463,7 +1087500,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1087569,7 +1087606,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1087783,7 +1087820,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1087997,7 +1088034,7 @@
         "cwe_ids": [
           "CWE-415"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1088211,7 +1088248,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1095872,7 +1095909,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1096086,7 +1096123,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1096300,7 +1096337,7 @@
         "cwe_ids": [
           "CWE-822"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1096519,14 +1096556,14 @@
       "active_threat": false,
       "probability_score": 0.00428,
       "nvd": {
-        "cvss_v3_score": 6.5,
+        "cvss_v3_score": 4.3,
         "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-522"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1096740,7 +1096777,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1096882,7 +1096919,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 14,
         "reference_count": 1
       }
     },
@@ -1097096,7 +1097133,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1097310,7 +1097347,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1098414,7 +1098451,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1098513,23 +1098550,23 @@
       "active_threat": false,
       "probability_score": 0.0093,
       "nvd": {
-        "cvss_v3_score": 6.5,
-        "cvss_v3_severity": "MEDIUM",
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-476"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
     {
       "cve_id": "CVE-2026-145688",
       "description": "Mojo::OAuth2::Tokens versions before 0.002 for Perl send the bearer access token to HTTP proxies in the CONNECT request of the user agent from ua.\n\nMojo::OAuth2::Tokens represents an OAuth2 token response.\n\nThe user agent returned by ua adds the Authorization header to every request whose origin matches a configured origin. Mojo::UserAgent builds the CONNECT request for an https:// request through an HTTP proxy from the target URL, so that request matches too, and the token reaches the proxy before TLS is set up.\n\nA proxy operator, or anyone who can read the connection to the proxy, gets the access token and can call the API as the user until it expires.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1098553,8 +1098590,8 @@
       "active_threat": false,
       "probability_score": 0.00814,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1098567,9 +1098604,9 @@
     {
       "cve_id": "CVE-2026-145689",
       "description": "Mojo::OAuth2::Metadata versions before 0.002 for Perl stop refreshing the JSON Web Key Set after one failed fetch, so signing keys the provider removed stay trusted.\n\nMojo::OAuth2::Metadata holds the metadata of an OAuth2 service, including the keys that validate its tokens.\n\nThe refresh timer re-arms itself in a catch handler declared with an empty signature. Mojo::Promise passes the rejection reason to that handler, so it dies before re-arming, and a single connection error, timeout or TLS failure ends refresh for the life of the process. validate_token keeps using the last key set fetched.\n\nAn attacker holding a signing key the provider removed, for example after a compromise, can keep forging tokens that validate.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1098593,8 +1098630,8 @@
       "active_threat": false,
       "probability_score": 0.0052,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1098827,7 +1098864,7 @@
         "cwe_ids": [
           "CWE-250"
         ],
-        "cpe_count": 0,
+        "cpe_count": 16,
         "reference_count": 1
       }
     },
@@ -1099041,7 +1099078,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1099248,14 +1099285,14 @@
       "active_threat": false,
       "probability_score": 0.00261,
       "nvd": {
-        "cvss_v3_score": 7.0,
+        "cvss_v3_score": 7.8,
         "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1099469,7 +1099506,7 @@
         "cwe_ids": [
           "CWE-415"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1099765,7 +1099802,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 20,
         "reference_count": 1
       }
     },
@@ -1099979,7 +1100016,7 @@
         "cwe_ids": [
           "CWE-59"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1100168,8 +1100205,8 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
-        "reference_count": 3
+        "cpe_count": 143,
+        "reference_count": 5
       }
     },
     {
@@ -1101201,6 +1101238,218 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146857",
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146857",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab SQL Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146859",
+      "description": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146859",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146868",
+      "description": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow an attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. This vulnerability affects MiCollab through 10.3 (10.3.0.18) and MiVoice Business Solution Virtual Instance (MiVB SVI) through 2.1 (2.1.0.9). It was exploited in the wild in December 2026.",
+      "cvss_score": 9.9,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        },
+        {
+          "vendor": "mitel",
+          "product": "mivoice business solution virtual instance (mivb svi)",
+          "versions": [
+            {
+              "lessThan": "R2.1.0.9-6",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146868",
+        "vendorProject": "Mitel",
+        "product": "MiCollab and MiVoice",
+        "vulnerabilityName": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in unauthorized access to sensitive information, modification of system configuration and application data, and disruption of services.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146879",
+      "description": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials. A successful exploit could allow an attacker to create and schedule conferences, which may result in unauthorized use of conferencing resources and access to conference metadata. It was exploited in the wild in December 2026.",
+      "cvss_score": 6.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146879",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of conferencing resources and access to conference metadata.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-146888",
+      "description": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 9.0,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-146888",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-146941",
       "description": "In Eclipse Mojarra versions 2.3.3.102 through 4.0.31, 4.1.0 through 4.1.22 and 5.0.0-M1 through 5.0.0-M14, a Faces Flow definition file (`<flowName>-flow.xml`) is accepted as a Facelets view when the FacesServlet is prefix mapped, which is the case for the default `/faces/*` mapping. A request such as `/faces/<flowName>/<flowName>-flow.xml` then renders the flow definition and evaluates every EL expression in it, so the methods of the flow initializer, finalizer and method call nodes run outside the flow, on an anonymous request. The response shows the flow definition with the results of those expressions, including flow definition files which are packaged under `META-INF/flows` in a JAR and are otherwise not reachable.",
       "cvss_score": 6.9,
@@ -1101570,9 +1101819,9 @@
     {
       "cve_id": "CVE-2026-147788",
       "description": "HTTP::Message::Signature versions before 0.2.1 for Perl include unescaped key ids from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen a signature's keyid is not found in the public keys, or does not match the signature algorithm, the error message includes the keyid as sent by the client. The error for a query-param component with multiple values includes the parameter name in the same way.\n\nA remote client can insert misleading text into logs that record these errors.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101596,8 +1101845,8 @@
       "active_threat": false,
       "probability_score": 0.00765,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101662,9 +1101911,9 @@
     {
       "cve_id": "CVE-2026-149260",
       "description": "ClearPress::authenticator::db versions before 2026.12.13 for Perl store passwords as unsalted single-iteration digests, SHA-1 by default.\n\nClearPress is a web application framework.\n\nEvery password scheme supported by ClearPress::authenticator::db is one call to a fast digest (MD5, SHA-1, SHA-2 or the MySQL PASSWORD functions) over the password alone. None takes a salt or an iteration count, and no adaptive scheme is available to select instead.\n\nAn attacker who obtains the password table can recover passwords with precomputed tables or fast brute force, and users who share a password have the same stored hash.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101688,8 +1101937,8 @@
       "active_threat": false,
       "probability_score": 0.00417,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101703,9 +1101952,9 @@
     {
       "cve_id": "CVE-2026-149261",
       "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl use a hard-coded default session key, allowing forged session cookies.\n\nClearPress is a web application framework.\n\nSession tokens are encrypted with a key the application may supply. When it does not, key() returns the constant \"topsecretkey\" from the published source. ClearPress::authdecor creates the session authenticator without a key and takes the username from whatever its session cookie decrypts to.\n\nA remote attacker can forge a session cookie for any username and be authenticated as that user, in applications that use ClearPress::authdecor or create the session authenticator without a key.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1101729,8 +1101978,8 @@
       "active_threat": false,
       "probability_score": 0.00962,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101743,9 +1101992,9 @@
     {
       "cve_id": "CVE-2026-149263",
       "description": "ClearPress::authenticator::session versions before 2026.12.13 for Perl do not authenticate session tokens, allowing a user to change the username in their own token.\n\nClearPress is a web application framework.\n\nA session token is the CBC-mode encryption of a YAML dump of the user's details, and decode_token decrypts and parses it with no integrity check. The login script shipped with ClearPress puts the username and password in the token, so a user knows the plaintext of their own token. Appending ciphertext blocks that decrypt to a second username line makes the parser return that username instead. Only the last appended block decrypts to chosen text, which limits the new username to a few characters, such as root.\n\nAn authenticated user can become another user without knowing the session key, even when the application sets its own.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101769,8 +1102018,8 @@
       "active_threat": false,
       "probability_score": 0.0024,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101783,9 +1102032,9 @@
     {
       "cve_id": "CVE-2026-149264",
       "description": "ClearPress::controller versions before 2026.12.13 for Perl skip request cleanup when a request is rejected, leaking a database handle per request under mod_perl2.\n\nClearPress is a web application framework.\n\nWhen process_request rejects a request, handler calls handle_error, which runs process_request again outside an eval. The second failure propagates out of handler before the session is saved and before the util object's cleanup runs. Under mod_perl2, ClearPress::util keeps each request's util object, with the database handle the controller opened, in a process-wide table that only cleanup removes. Any rejected request triggers this without authentication, for example a method that does not match the aspect.\n\nA remote attacker can exhaust database connections, file descriptors and worker memory by repeating rejected requests. Under CGI the process exits without a response.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1101809,8 +1102058,8 @@
       "active_threat": false,
       "probability_score": 0.01056,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101823,9 +1102072,9 @@
     {
       "cve_id": "CVE-2026-149265",
       "description": "ClearPress versions before 2026.12.13 for Perl generate a standalone server that allows path traversal by removing \"../\" from the request path in a single pass.\n\nClearPress is a web application framework.\n\nThe clearpress script writes a standalone development server into each application it creates. The server maps the request path under htdocs and removes \"../\" with one substitution, so \"....//\" becomes \"../\", and serves the result if it is a regular file. It listens on all interfaces. The GrandKids example in the distribution has the same code.\n\nA remote attacker can read files outside htdocs that the server user can read, such as the application's data/config.ini with its database credentials.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101849,8 +1102098,8 @@
       "active_threat": false,
       "probability_score": 0.01273,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101864,9 +1102113,9 @@
     {
       "cve_id": "CVE-2026-149266",
       "description": "ClearPress::controller versions before 2026.12.13 for Perl interpolate the first URL path segment into a regular expression unescaped, allowing denial of service in process_request.\n\nClearPress is a web application framework.\n\nprocess_request takes the entity name from the first segment of the request path and matches the path against a regular expression built from that name without \\Q. The client therefore supplies the pattern: one with catastrophic backtracking holds the match, and an invalid one makes it die. This happens for every request, before view lookup or authentication.\n\nA remote attacker can occupy every worker for as long as they choose with a few short requests.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1101890,8 +1102139,8 @@
       "active_threat": false,
       "probability_score": 0.01056,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101904,9 +1102153,9 @@
     {
       "cve_id": "CVE-2026-149267",
       "description": "ClearPress versions before 2026.12.13 for Perl allow cross-site scripting via a percent-encoded id in the URL path.\n\nClearPress is a web application framework.\n\nClearPress::controller::process_request checks the id path segment against a character class that admits \"%\", and percent-decodes it afterwards, so any character can be written as %XX. The templates generated by the clearpress script print the id without an HTML filter, in links, the edit form action and a script string. A missing record does not stop the page from rendering.\n\nA remote attacker can run script in the application's origin for anyone who follows a crafted link, with the id double-encoded so that it survives the web server's own decoding.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 6.1,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101930,8 +1102179,8 @@
       "active_threat": false,
       "probability_score": 0.00481,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101945,9 +1102194,9 @@
     {
       "cve_id": "CVE-2026-149851",
       "description": "Cookie versions before 0.5.0 for Perl strip the __Host- and __Secure- prefixes from cookie names, removing the protection they provide.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nThe name setter removes a leading __Secure- or __Host- from the name and sets the Secure attribute, plus a default Path of / for __Host-. A cookie created as __Host-sid is sent to the browser as sid, so the browser does not apply the prefix rules. A received __Host-sid cookie is stored as sid.\n\nA cookie the application meant to protect with a prefix can be overwritten from a sibling subdomain, and the application cannot tell a prefixed cookie from an unprefixed one of the same name.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1101971,8 +1102220,8 @@
       "active_threat": false,
       "probability_score": 0.00293,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1101985,9 +1102234,9 @@
     {
       "cve_id": "CVE-2026-149852",
       "description": "Cookie versions before 0.5.0 for Perl encrypt cookie values with a key and IV reduced to 16 possible values each.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nThe encryption key and IV are built with pack('H' x N, ...), which takes one list item per H. Only four bits derived from the first byte of the key are used and the remaining bytes are zero, and likewise for the IV, so every key becomes one of 16 and every IV one of 16. The same construction keys encrypted jar files in Cookie::Jar.\n\nAn attacker who sees one encrypted cookie can recover its value in at most 256 trial decryptions, and can encrypt chosen values that decrypt returns.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102011,8 +1102260,8 @@
       "active_threat": false,
       "probability_score": 0.00233,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102025,9 +1102274,9 @@
     {
       "cve_id": "CVE-2026-149853",
       "description": "Cookie versions before 0.5.0 for Perl encrypt cookie values without authentication, allowing a client to alter the decrypted value.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nWith encrypt enabled, as_string emits the CBC ciphertext with no integrity check, and decrypt returns whatever the ciphertext decrypts to. Only a padding error is detected. Flipping bits in one ciphertext block changes the same bits in the next plaintext block.\n\nA client who knows the layout of its own cookie value can change part of it without the key, for example a role or a user ID.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102051,8 +1102300,8 @@
       "active_threat": false,
       "probability_score": 0.00227,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102065,9 +1102314,9 @@
     {
       "cve_id": "CVE-2026-149854",
       "description": "Cookie versions before 0.5.0 for Perl send a cookie value unencrypted when both sign and encrypt are enabled.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string checks the sign option first and the encrypt option only otherwise. With both set, the value is emitted in cleartext with a signature appended, and no warning is given.\n\nA value the application meant to encrypt is readable by the client and by anything that records the Set-Cookie header.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102091,8 +1102340,8 @@
       "active_threat": false,
       "probability_score": 0.00233,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102105,9 +1102354,9 @@
     {
       "cve_id": "CVE-2026-149855",
       "description": "Cookie::Jar versions before 0.5.0 for Perl write cookies to disk unencrypted when autosaving a jar created with encrypt enabled.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nA jar created with a file and the encrypt option saves itself when it is destroyed. The automatic save passes the algorithm and key but not the encrypt option, which defaults to off, so the file is written as plain text. The automatic load does not decrypt either, so the plain file reloads without error.\n\nCookies the application chose to store encrypted can be read by anyone who can read the jar file or its backups.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 6.2,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102131,8 +1102380,8 @@
       "active_threat": false,
       "probability_score": 0.0016,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 6.2,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102145,9 +1102394,9 @@
     {
       "cve_id": "CVE-2026-149856",
       "description": "Cookie::Jar versions before 0.5.0 for Perl send cookies set without a Domain attribute to every host under the same registrable domain.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen a Set-Cookie header has no Domain attribute, extract stores the cookie under the registrable domain of the request host. add_request_header then sends it to any host with that registrable domain, and a cookie of the same name from such a host replaces it. RFC 6265 limits such a cookie to the host that set it.\n\nA sibling host receives the cookies of other hosts under the same registrable domain, including Secure and HttpOnly ones, and can overwrite them.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 8.6,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102171,8 +1102420,8 @@
       "active_threat": false,
       "probability_score": 0.00548,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 8.6,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102185,9 +1102434,9 @@
     {
       "cve_id": "CVE-2026-149857",
       "description": "Cookie::Jar versions before 0.5.0 for Perl allow SQL and command injection via cookie values when save_as_mozilla uses the sqlite3 binary.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen save_as_mozilla writes through the sqlite3 command-line program, it formats each cookie's name, value, host and path into an SQL script without quoting. Cookie values are URI-decoded when received, so a value can close the INSERT statement and add a line with a sqlite3 dot-command such as .shell. This path is used when the sqlite option is given or the DBI path fails. The DBI path binds parameters and is not affected.\n\nA site that sets a cookie in the jar can run arbitrary commands as the user saving it.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1102211,8 +1102460,8 @@
       "active_threat": false,
       "probability_score": 0.01545,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102226,9 +1102475,9 @@
     {
       "cve_id": "CVE-2026-149858",
       "description": "Cookie::Jar versions before 0.5.0 for Perl allow a site to plant cookies for other domains via line breaks in cookie values written by save_as_lwp.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract URI-decodes cookie values, so %0A becomes a line break. save_as_lwp writes the value without escaping it, and load_as_lwp reads every line starting with Set-Cookie3 as a cookie record. A value containing a line break followed by a Set-Cookie3 line adds a record with any domain.\n\nAfter the jar is saved in LWP format and reloaded, it sends the attacker's cookie to the other site.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102252,8 +1102501,8 @@
       "active_threat": false,
       "probability_score": 0.0056,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102266,9 +1102515,9 @@
     {
       "cve_id": "CVE-2026-149859",
       "description": "Cookie::Jar versions before 0.5.0 for Perl import a cookie under another domain when load_as_mozilla uses the sqlite3 binary and a value contains a \"|\".\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nWhen load_as_mozilla reads the browser database through the sqlite3 command-line program, it asks for \"|\" as the column separator and splits each output line on it. A \"|\" inside a cookie value shifts the columns that follow, so the rest of the value is read as the host, path and other fields. This path is used when the sqlite option is given or the DBI path fails.\n\nA site whose cookie is in the imported database can add a cookie for another domain to the jar, which then sends it there.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102292,8 +1102541,8 @@
       "active_threat": false,
       "probability_score": 0.00445,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102306,9 +1102555,9 @@
     {
       "cve_id": "CVE-2026-149860",
       "description": "Cookie::Domain versions before 0.5.0 for Perl load the public suffix list from a cache file in the shared temporary directory without checking its owner.\n\nCookie::Domain looks up domain names in the Public Suffix List.\n\nThe public suffix list is cached in public_suffix.json in the system temporary directory. load uses that file whenever it exists, without checking its owner or permissions, and judges its age from a timestamp inside the file. Cookie::Jar consults the list to decide which Domain attributes to accept.\n\nA local user who creates the file first controls the list for every other user. Removing a suffix such as co.uk makes their jars accept a cookie for that whole suffix and send it to unrelated sites.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 6.1,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102332,8 +1102581,8 @@
       "active_threat": false,
       "probability_score": 0.00199,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 6.1,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102346,9 +1102595,9 @@
     {
       "cve_id": "CVE-2026-149861",
       "description": "Cookie versions before 0.5.0 for Perl allow cookie attribute injection via path and domain, and HTTP header injection via same_site.\n\nCookie represents an HTTP cookie, with optional signing or encryption of its value.\n\nas_string writes the domain and path into the Set-Cookie value without validation, so a \";\" in either adds attributes. It accepts a same_site value that only starts with lax, strict or none, so the rest of the value, line breaks included, is written too. The uri method copies a URL's path into path unchanged.\n\nAn attacker who can influence these fields can retarget the cookie, for example by adding a Domain attribute, or add response headers through same_site.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 8.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102372,8 +1102621,8 @@
       "active_threat": false,
       "probability_score": 0.00293,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 8.2,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102387,9 +1102636,9 @@
     {
       "cve_id": "CVE-2026-149862",
       "description": "Cookie::Jar versions before 0.5.0 for Perl discard every cookie in a request when the Cookie header contains a cookie named 0.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nfetch creates a cookie for each pair in the Cookie header and returns an error if one cannot be made. A name is rejected when it is false in Perl, so a cookie named 0 fails and fetch returns no cookies.\n\nA site that can set a cookie for the parent domain, such as a sibling subdomain, can make the application see none of a user's cookies until that cookie expires.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102413,8 +1102662,8 @@
       "active_threat": false,
       "probability_score": 0.00506,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102427,9 +1102676,9 @@
     {
       "cve_id": "CVE-2026-149863",
       "description": "Cookie::Jar versions before 0.5.0 for Perl leave a readable copy of the browser cookie database in the temporary directory when load_as_mozilla uses the sqlite3 binary.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nload_as_mozilla first copies the browser's cookie database to a new file in the system temporary directory, created with default permissions. The copy is removed only after a successful read through DBI. It is left in place when the sqlite3 command-line program is used or the DBI read fails.\n\nOther local users can read the importing user's browser cookies from the copy, even when the original database is private.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.5,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102453,8 +1102702,8 @@
       "active_threat": false,
       "probability_score": 0.002,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.5,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102468,9 +1102717,9 @@
     {
       "cve_id": "CVE-2026-149864",
       "description": "Cookie::Jar versions before 0.5.0 for Perl allow any server to set cookies for another host via a Host header in its response.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract takes the host that a Set-Cookie header belongs to from a Host header in the response, then from the request's Host header, and only then from the request URI. The Domain attribute check and the host-only scope are applied to that host.\n\nA server the client contacts can add a Host header naming another site, and the jar stores its cookies for that site and sends them there.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102494,8 +1102743,8 @@
       "active_threat": false,
       "probability_score": 0.00209,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102508,9 +1102757,9 @@
     {
       "cve_id": "CVE-2026-149865",
       "description": "Cookie::Jar versions before 0.5.0 for Perl accept a Domain attribute for another registrable domain because its dots are matched as regex wildcards.\n\nCookie::Jar is a cookie jar for HTTP servers and clients.\n\nextract accepts a Domain attribute when the request host ends with it, but interpolates the attribute into the regular expression unescaped, so each dot matches any character. A response from www.bank-co.uk with Domain=bank.co.uk passes the check.\n\nA site whose host name differs from another domain only at a dot position can set cookies that the jar sends to that domain.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1102534,8 +1102783,8 @@
       "active_threat": false,
       "probability_score": 0.0056,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102548,9 +1102797,9 @@
     {
       "cve_id": "CVE-2026-149919",
       "description": "Clone versions before 0.52 for Perl copy perl-internal and XS extension magic to the clone, causing memory corruption and binding clones of %ENV and %SIG to the process.\n\nClone recursively copies Perl data structures.\n\nclone copies nearly every type of magic from a value to its copy, including magic that holds caches, internal pointers or process state. A store into a clone of %ENV changes the process environment, and a store into a clone of %SIG installs a signal handler. Magic holding caches or internal pointers may cause out-of-bounds reads and writes.\n\nFrom version 0.48_03, extension magic with a dup callback is attached to the copy with the original's data pointer, and the callback is called with NULL parameters. Perl calls this callback only when it copies an interpreter for a new thread. A callback that does nothing on an unthreaded perl leaves both objects pointing at one C structure. A callback that uses its parameters on a threaded perl dereferences NULL.\n\nWhen two objects share a C structure, freeing either leaves the other using freed memory, and the structure is freed a second time when that one is destroyed.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1102574,8 +1102823,8 @@
       "active_threat": false,
       "probability_score": 0.00302,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1102589,9 +1102838,9 @@
     {
       "cve_id": "CVE-2026-149992",
       "description": "XML::Parser versions before 2.61 for Perl read out of bounds when a document names a crafted encoding map in the current working directory.\n\nXML::Parser is a Perl module for parsing XML documents.\n\nWhen a document's XML declaration names an encoding expat does not support, its map is loaded from a .enc file found through @Encoding_Path. That list ends with the current working directory. convert_to_unicode uses prefix indexes and bytemap offsets from the file without bounds checks.\n\nAn attacker who supplies the document and can write a file into the parser's working directory can crash the process or read heap memory into the parsed character data.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1102615,8 +1102864,8 @@
       "active_threat": false,
       "probability_score": 0.00328,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.1,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106094,9 +1106343,9 @@
     {
       "cve_id": "CVE-2026-151076",
       "description": "Clone versions from 0.48_07 before 0.52 for Perl corrupt hash keys containing non-ASCII bytes when cloning a threads::shared hash.\n\nClone recursively copies Perl data structures.\n\nclone copies a threads::shared hash by iterating it through its tie, where each entry holds its key as a scalar. It tests the entry with HeKUTF8, which reads a byte of the key length in place of the key's flags. On little-endian platforms the test is always true, so every key is stored as UTF-8 without converting its bytes. From version 0.50 the same applies to a tied hash nested past the recursion limit.\n\nIn the copy, a byte-string key with non-ASCII bytes becomes a different key if those bytes are valid UTF-8, and malformed UTF-8 if not. Lookups by the original keys miss, distinct keys can merge, and a malformed key may be read past its end.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1106120,8 +1106369,8 @@
       "active_threat": false,
       "probability_score": 0.00647,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106158,7 +1106407,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00325
+      "probability_score": 0.00325,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-151078",
@@ -1106187,7 +1106447,19 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00339
+      "probability_score": 0.00339,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416",
+          "CWE-843"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151079",
@@ -1106216,7 +1106488,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00339
+      "probability_score": 0.00339,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151080",
@@ -1106245,7 +1106528,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00325
+      "probability_score": 0.00325,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-770"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-151081",
@@ -1106274,7 +1106568,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00339
+      "probability_score": 0.00339,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-835"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-151082",
@@ -1106303,14 +1106608,25 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00325
+      "probability_score": 0.00325,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-401"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-151084",
       "description": "Image::ExifTool versions from 13.20 before 13.68 for Perl evaluate Perl code from a JSON object in image metadata when copying tags.\n\nImage::ExifTool reads and writes meta information.\n\nGetValue treats a hash value of any tag with a ValueConv as the tags a Composite tag requires, and calls itself on each entry. An entry that is itself a hash is taken as tag information, and its ValueConv string is passed to eval. With the Struct option set, the JSON reader stores a JSON object as such a hash, and the AdjustmentsSettingsStatisticsLightMap tag has a ValueConv. A JPEG can carry the JSON in EXIF tag 0x9999 (XiaomiSettings).\n\nSetNewValuesFromFile, which serves exiftool -tagsFromFile and tag redirections, enables Struct by default.\n\nAn attacker who supplies an image or JSON file can run arbitrary Perl code as the user who copies its tags or reads it with the Struct option.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106334,8 +1106650,8 @@
       "active_threat": false,
       "probability_score": 0.01194,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106348,9 +1106664,9 @@
     {
       "cve_id": "CVE-2026-151127",
       "description": "Net::SAML2 versions from 0.86 before 0.90 for Perl allow SAML authentication bypass via a forged Assertion inside the Signature element of a signed Response.\n\nThe enveloped-signature transform removes the Signature element before the digest is computed, so nothing inside it is signed. new_from_xml takes the first Assertion in document order under the signed Response, including one inside its Signature, such as in a ds:Object.\n\nAn attacker holding one Response signed by the IdP can add an Assertion to its Signature and authenticate as any user.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106374,23 +1106690,23 @@
       "active_threat": false,
       "probability_score": 0.0057,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-347"
         ],
         "cpe_count": 0,
-        "reference_count": 2
+        "reference_count": 3
       }
     },
     {
       "cve_id": "CVE-2026-151128",
       "description": "Module::Load versions before 0.40 for Perl allow code injection through the package, module and import names passed to load_remote and autoload_remote.\n\nModule::Load loads modules and files at runtime.\n\nBoth functions build a Perl statement from these values and run it with a string eval. Nothing checks them, so a semicolon in the package name, a single quote in the module name or a slash in an import name ends the surrounding syntax, and the rest of the value runs as code.\n\nAn attacker who can choose any of these values can run arbitrary Perl code in the process.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106414,8 +1106730,8 @@
       "active_threat": false,
       "probability_score": 0.00746,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106428,9 +1106744,9 @@
     {
       "cve_id": "CVE-2026-151129",
       "description": "Module::Load versions from 0.22 before 0.40 for Perl allow files outside of @INC to be loaded via module names with repeated leading separators.\n\nModule::Load loads modules and files at runtime.\n\nThis is an incomplete fix of CVE-2011-10043. Version 0.22 removes a single leading empty element when it splits a module name into path components. A name with two or more leading separators, such as \"::::tmp::x\" or \"''tmp'x\", keeps an empty first element, so it becomes the absolute path /tmp/x.pm and is loaded without searching @INC. These names contain only word characters and separators, so load treats them as module names and a check such as /^[\\w:]+$/ accepts them.\n\nAn attacker who can choose a module name passed to load or autoload, and can place a file at a path made of word characters, can run that file as Perl code.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1106454,8 +1106770,8 @@
       "active_threat": false,
       "probability_score": 0.00816,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106503,14 +1106819,26 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-20",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78",
+          "CWE-306"
+        ],
+        "cpe_count": 10,
+        "reference_count": 3
       }
     },
     {
       "cve_id": "CVE-2026-151776",
       "description": "CryptX versions before 0.091_002 for Perl allow CPU exhaustion via an oversized modulus or public exponent in Crypt::PK::RSA import_key.\n\nCrypt::PK::RSA provides RSA public key cryptography.\n\nA key given as a hash of hex strings, a JWK or an ssh-rsa key has each component converted to a number before its size is compared with a fixed buffer, 1024 bytes for the modulus and 128 bytes for the public exponent. The conversion takes time quadratic in the component's length, so an oversized one is rejected only after that time is spent. A DER or PEM key has no limit on its public exponent. It is accepted, and each later public key operation takes time proportional to the exponent's length.\n\nAn attacker who can supply an RSA public key can make import_key, and each signature verification with a key it accepts, take seconds of CPU time.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106534,8 +1106862,8 @@
       "active_threat": false,
       "probability_score": 0.00948,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106583,6 +1106911,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2027-01-01",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -1106623,6 +1106962,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2027-01-01",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
       }
     },
     {
@@ -1106652,7 +1107002,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00356
+      "probability_score": 0.00356,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-488"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-154240",
@@ -1106681,7 +1107042,18 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00372
+      "probability_score": 0.00372,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-117"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
     },
     {
       "cve_id": "CVE-2026-154241",
@@ -1106710,14 +1107082,25 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.00338
+      "probability_score": 0.00338,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-294"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
     },
     {
       "cve_id": "CVE-2026-154269",
       "description": "Incorrect Authorization vulnerability in Drupal Drupal core allows Forceful Browsing. This issue affects Drupal core versions: from 0.0.0 to 10.6.24, from 11.0.0 to 11.4.15, from 11.5.0 to 11.5.1, from 12.0.0 to 12.0.1.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
       "affected": [
         {
           "vendor": "drupal",
@@ -1106768,6 +1107151,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-20",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1106797,7 +1107191,619 @@
       "priority_label": "",
       "matched_terms": [],
       "active_threat": false,
-      "probability_score": 0.0039
+      "probability_score": 0.0039,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155034",
+      "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when code run during a variable lookup frees the value being read.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nA lookup can run Perl code, such as an overloaded key object or a code reference in the stash, and that code can free the value being read. The XS stash takes a key's string before its overload code runs, and uses a hash slice's hash, the intermediate values of a dotted variable and the list join separator without holding a reference to them.\n\nReading freed or out-of-bounds memory can crash the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00225,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155035",
+      "description": "Template::Provider versions before 3.107 for Perl write and load compiled templates outside COMPILE_DIR via parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates.\n\nThe compiled file name is the template's path appended to COMPILE_DIR. With ABSOLUTE or RELATIVE enabled, \"..\" elements in a template name are kept, so the compiled Perl is written to, and later loaded from, a path outside COMPILE_DIR.\n\nOn Windows, the RELATIVE check and the redirect filter's parent-directory check look only for \"/\", so names using \"..\\\" or a drive-relative \"C:x\" are not refused.\n\nAn attacker who controls a template name can make the application write compiled Perl outside COMPILE_DIR, and load and run any compiled template file found at the resulting path.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00205,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-22"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155036",
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow request data passed to String() to select output filters that run code.\n\nTemplate::Plugin::String provides an object interface for string manipulation in templates.\n\nWhen the value passed to String() is a hash reference, the plugin reads it as its configuration, including the filter option that sets output filters. Request data shaped as a hash, such as a decoded JSON field, can select the evaltt, perl or redirect filter, which is applied when the string is rendered.\n\nAn attacker can run template code with access to the application's template variables, write files through redirect where OUTPUT_PATH is set, or run Perl where EVAL_PERL is enabled.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1336"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155037",
+      "description": "Template::App::ttree versions before 3.107 for Perl keep the setuid bit after a failed chown with --preserve and write through destination symlinks with --link.\n\nTemplate::App::ttree is the backend of the ttree command, which processes a directory tree of templates.\n\nWith --preserve, ttree sets each file's mode after calling chown, even when the chown failed. A setuid or setgid source file then becomes a setuid or setgid file owned by the user running ttree.\n\nWith --link, ttree copies the file when the hard link fails, and the copy follows a symbolic link already present at the destination.\n\nA user who can write to the source or destination tree can obtain a setuid program owned by the user running ttree, or overwrite files that user can write.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00199,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-59",
+          "CWE-281"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155039",
+      "description": "Template::Plugin::Image versions before 3.107 for Perl allow cross-site scripting via an unescaped image name in tag().\n\nTemplate::Plugin::Image gives templates access to image sizes and builds img tags.\n\ntag() writes the image name into the src attribute without HTML escaping, while other attributes are escaped. A name containing a double quote closes the attribute and can add event handlers.\n\nAn attacker who controls an image name, such as an uploaded file name, can inject script into pages that render the image with tag().",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155040",
+      "description": "Template::Directive versions before 3.107 for Perl allow request data to run Perl through a list value in an interpolated variable name.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe interpolated form ${name} looks up the value of name and uses it as a variable name. When that value is an array reference, the stash walks it as a variable path of names and arguments instead, so the value chooses which methods are called and with what arguments. A path through the template variable reaches the Template::Document constructor, which compiles Perl from its argument.\n\nAn attacker who can make that value a list, for example through a decoded JSON body, can call methods on template variables with chosen arguments and run Perl with EVAL_PERL disabled.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00403,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155041",
+      "description": "Template::Stash versions before 3.107 for Perl allow templates to call any loaded Perl function through package-qualified method names.\n\nTemplate::Stash stores template variables and resolves dotted variable names, calling object methods by name.\n\nBoth the Perl and the XS stash call a variable's item as a method of the object without refusing names that contain \"::\". Perl resolves such a name in the named package, so a method name such as File::Path::remove_tree calls that function with the template's arguments. Calling can() from a template also returns a code reference to a method whose name starts with an underscore, which the template can then call although the stash refuses such methods.\n\nA template author can call any function loaded in the process, such as deleting directories with File::Path.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00403,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-470"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155042",
+      "description": "Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a single-quoted string ending in a backslash.\n\nTemplate::Parser compiles templates into Perl code.\n\nA single-quoted string in a template is copied into the generated Perl without escaping a trailing backslash. In a string such as 'a\\' the backslash escapes the closing quote in Perl, so the string runs on and the following template text is compiled as Perl code. BLOCK names, file names and CONSTANTS values were emitted with similarly incomplete escaping.\n\nAnyone who can write a template can run arbitrary Perl in the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155043",
+      "description": "Template::Document versions before 3.107 for Perl allow templates to run Perl and write files with EVAL_PERL disabled via the template variable.\n\nTemplate::Document is the compiled template object, which templates see as the template variable.\n\nA template can call new() and write_perl_file() on that object. new() compiles the Perl source passed as its BLOCK argument, and write_perl_file() writes a Perl file to any path.\n\nA template author can run arbitrary Perl and write files with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-749"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155044",
+      "description": "Template::VMethods versions before 3.107 for Perl expose private object members to templates via hash virtual methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nTemplate Toolkit refuses template access to members whose names start with an underscore or a dot. The hash virtual methods, including keys, values, each and item, do not apply that rule to an object, and return its private members. Hash slices and import had the same gap.\n\nA template author can read fields an object keeps private by this convention, such as password hashes or tokens.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-863"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155045",
+      "description": "Template::Context versions before 3.107 for Perl let a filter alias defined by one template replace the html filter in later requests.\n\nTemplate::Context is the runtime context in which templates are processed.\n\nA FILTER directive with an alias, such as FILTER html = trim, stores the alias in the context's filter cache. The cache lives as long as the Template object and is not reset between process() calls, so every later template rendered by that object gets trim wherever it uses the html filter.\n\nA template author can turn off HTML escaping in pages later rendered by the same Template object, including other users' pages, causing cross-site scripting.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-79"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155046",
+      "description": "Template::Stash::XS versions before 3.107 for Perl write below the Perl argument stack when method calls fail during a dotted variable lookup.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a method call made during a lookup dies and the stash treats the error as a missing method, it pops a value the failed call never left on the stack. Each such failure lowers the stack pointer by one slot. A long dotted variable over objects whose methods fail this way moves it below the start of the stack, and later pushes write there.\n\nFor long method names the error text the stash compares against is truncated before the package name, so Perl's own missing-method error from an AUTOLOAD that delegates to another object also matches.\n\nA template that looks up such a variable corrupts memory in the rendering process, which can crash it.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-124"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155111",
+      "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute arbitrary code within the context of the web server, potentially allowing access to sensitive information, modification of system configuration and application data, and disruption of services, with potential impacts on the confidentiality, integrity and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 8.1,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155111",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting in access to sensitive information, modification of system configuration and application data, and disruption of services.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155112",
+      "description": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could allow the attacker to achieve remote code execution, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 8.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155112",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab OS Command Injection Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and availability of the system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155117",
+      "description": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A successful exploit could allow the attacker to access sensitive information, modify system configuration and application data, and disrupt services, with impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
+      "cvss_score": 7.8,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "mitel",
+          "product": "micollab",
+          "versions": [
+            {
+              "lessThan": "10.3 HF1 (10.3.0.105)",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": null,
+      "kev": {
+        "cveID": "CVE-2026-155117",
+        "vendorProject": "Mitel",
+        "product": "MiCollab",
+        "vulnerabilityName": "Mitel MiCollab Untrusted Search Path Vulnerability",
+        "dateAdded": "2026-12-18",
+        "shortDescription": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-21",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
     },
     {
       "cve_id": "CVE-2026-15143",
@@ -1223091,7 +1224097,7 @@
           "CWE-648"
         ],
         "cpe_count": 84,
-        "reference_count": 1
+        "reference_count": 3
       }
     },
     {
@@ -1323078,15 +1324084,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-22"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -1323129,15 +1324135,15 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-288"
         ],
-        "cpe_count": 0,
-        "reference_count": 1
+        "cpe_count": 1,
+        "reference_count": 3
       }
     },
     {
@@ -1706537,7 +1707543,7 @@
           "CWE-639"
         ],
         "cpe_count": 1,
-        "reference_count": 1
+        "reference_count": 3
       }
     },
     {
@@ -1735495,9 +1736501,9 @@
     {
       "cve_id": "CVE-2026-8246",
       "description": "XML::LibXML versions before 2.0210_11 for Perl abort on an integer overflow when joining more than 2 GiB of SAX character data.\n\nWith the join-character-data SAX feature enabled, XML::LibXML::SAX buffers each run of character data and joins it in CBufferCharacters. CBufferLength sums the buffered chunk lengths in bytes as a signed int, so a run longer than 2 GiB wraps the total. The output buffer is sized from the wrapped value, and the copy loop detects the mismatch and calls abort().\n\nThe abort cannot be caught with eval, so one untrusted document ends the parsing process.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1735521,8 +1736527,8 @@
       "active_threat": false,
       "probability_score": 0.00777,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
