@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:51:10+00:00",
+  "generated_at": "2026-12-20T07:58:46+00:00",
   "count": 8800,
   "items": [
     {
@@ -949472,7 +949472,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 23,
         "reference_count": 1
       }
     },
@@ -973725,7 +973725,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -974511,7 +974511,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -974725,7 +974725,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -974807,7 +974807,7 @@
         "cwe_ids": [
           "CWE-284"
         ],
-        "cpe_count": 0,
+        "cpe_count": 8,
         "reference_count": 1
       }
     },
@@ -975021,7 +975021,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -975235,7 +975235,7 @@
         "cwe_ids": [
           "CWE-476"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -975449,7 +975449,7 @@
         "cwe_ids": [
           "CWE-347"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -997308,7 +997308,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1007770,7 +1007770,7 @@
         "cwe_ids": [
           "CWE-295"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1010351,7 +1010351,7 @@
         "cwe_ids": [
           "CWE-367"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1010647,7 +1010647,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1010765,7 +1010765,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 10,
         "reference_count": 1
       }
     },
@@ -1011145,7 +1011145,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1013450,7 +1013450,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1013664,7 +1013664,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1013878,7 +1013878,7 @@
         "cwe_ids": [
           "CWE-122"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1014092,7 +1014092,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1014412,7 +1014412,7 @@
         "cwe_ids": [
           "CWE-787"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 1
       }
     },
@@ -1014626,7 +1014626,7 @@
         "cwe_ids": [
           "CWE-121"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1014840,7 +1014840,7 @@
         "cwe_ids": [
           "CWE-416"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015054,7 +1015054,7 @@
         "cwe_ids": [
           "CWE-209"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015269,7 +1015269,7 @@
           "CWE-122",
           "CWE-197"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015483,7 +1015483,7 @@
         "cwe_ids": [
           "CWE-125"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1015697,7 +1015697,7 @@
         "cwe_ids": [
           "CWE-415"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1017063,7 +1017063,7 @@
         "cwe_ids": [
           "CWE-763"
         ],
-        "cpe_count": 0,
+        "cpe_count": 22,
         "reference_count": 1
       }
     },
@@ -1056965,14 +1056965,14 @@
         "knownRansomwareCampaignUse": "Unknown"
       },
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-184"
         ],
-        "cpe_count": 0,
+        "cpe_count": 9,
         "reference_count": 3
       }
     },
@@ -1100531,14 +1100531,14 @@
       "active_threat": false,
       "probability_score": 0.01066,
       "nvd": {
-        "cvss_v3_score": 5.9,
-        "cvss_v3_severity": "MEDIUM",
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
           "CWE-787"
         ],
-        "cpe_count": 0,
+        "cpe_count": 10,
         "reference_count": 1
       }
     },
@@ -1101275,6 +1101275,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1101315,6 +1101326,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1101367,6 +1101389,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.9,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-434"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1101407,6 +1101440,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 6.5,
+        "cvss_v3_severity": "MEDIUM",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-798"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1101447,6 +1101491,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.0,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1106383,9 +1106438,9 @@
     {
       "cve_id": "CVE-2026-151077",
       "description": "Clone versions before 0.53 for Perl leave data held in threads::shared arrays shared with the clone, so writes to the clone change the original.\n\nClone recursively copies Perl data structures.\n\nAn element of a threads::shared array, or a shared element passed to clone directly, is read through a proxy. clone does not copy the hash, array or object such an element refers to, so the clone refers to the shared original. Past the recursion limit, an element of a shared array is kept in the clone as the proxy itself, which does not keep the array alive.\n\nWrites through the clone change the shared original in every thread. Once the shared array is freed, the clone reads and writes freed memory.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.4,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106409,8 +1106464,8 @@
       "active_threat": false,
       "probability_score": 0.00719,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.4,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106423,9 +1106478,9 @@
     {
       "cve_id": "CVE-2026-151078",
       "description": "Clone versions before 0.53 for Perl give new data a stale clone when a tied FETCH frees data already cloned and the new data reuses its address.\n\nClone recursively copies Perl data structures.\n\nclone records each copied source by its address and holds a reference to the copy but not to the source. If perl code run during the clone, such as a tied FETCH, frees a recorded source, data allocated later at the same address is given the earlier clone.\n\nThe clone can hold another record's data, or a value of another type where the source has a hash or scalar. A FETCH that frees a container clone is still walking may also cause reads of freed memory.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 9.1,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106449,8 +1106504,8 @@
       "active_threat": false,
       "probability_score": 0.00994,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 9.1,
+        "cvss_v3_severity": "CRITICAL",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106464,9 +1106519,9 @@
     {
       "cve_id": "CVE-2026-151079",
       "description": "Clone versions from 0.48_07 before 0.53 for Perl read freed memory when a tied FETCH changes the hash being cloned.\n\nClone recursively copies Perl data structures.\n\nclone copies a hash by walking its entries and cloning each value before it reads the entry's key. Cloning the value can run a tied FETCH. A FETCH that clears or rebuilds the source hash frees the entry and its key before they are read. From version 0.50, past the recursion limit, a FETCH that lists the hash restarts the walk, which then never ends.\n\nThe copy can get a key read from freed memory or a value stored under the wrong key, or the process can crash.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1106490,8 +1106545,8 @@
       "active_threat": false,
       "probability_score": 0.00782,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106504,9 +1106559,9 @@
     {
       "cve_id": "CVE-2026-151080",
       "description": "Clone versions from 0.50_01 before 0.53 for Perl allow memory exhaustion by copying a scalar held in many slots once per slot past the recursion limit.\n\nClone recursively copies Perl data structures.\n\nPast the recursion limit, clone copies each plain scalar without checking whether it has already copied it. A scalar held in N slots becomes N separate scalars, and the clone no longer shares it the way the source does.\n\nA structure holding one large string in many slots makes a clone many times its size, which can exhaust memory.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106530,8 +1106585,8 @@
       "active_threat": false,
       "probability_score": 0.00847,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106544,9 +1106599,9 @@
     {
       "cve_id": "CVE-2026-151081",
       "description": "Clone versions from 0.48_02 before 0.53 for Perl loop until memory is exhausted when cloning a threads::shared hash that refers to itself.\n\nClone recursively copies Perl data structures.\n\nclone reads threads::shared data through its tie, and each read of a shared reference returns a new proxy. Copied data is recorded by address, so a shared hash met again is never recognised and a cycle through shared data is followed without end.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
       "affected": [
         {
           "vendor": "",
@@ -1106570,8 +1106625,8 @@
       "active_threat": false,
       "probability_score": 0.00957,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106584,9 +1106639,9 @@
     {
       "cve_id": "CVE-2026-151082",
       "description": "Clone versions from 0.48_02 before 0.53 for Perl leak memory when cloning data with weak reference cycles dies part way.\n\nClone recursively copies Perl data structures.\n\nclone makes each weak reference in the copy strong and weakens them all once the copy is complete. If the clone dies part way, for example in a tied FETCH, that step never runs, so a cycle that is weak in the source is strong in the partial copy and is never freed.\n\nEach failed clone leaks its partial copy, so repeated failures can grow memory without bound.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1106610,8 +1106665,8 @@
       "active_threat": false,
       "probability_score": 0.0071,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1106921,7 +1106976,7 @@
           "CWE-863"
         ],
         "cpe_count": 0,
-        "reference_count": 1
+        "reference_count": 2
       }
     },
     {
@@ -1106972,15 +1107027,15 @@
           "CWE-78"
         ],
         "cpe_count": 0,
-        "reference_count": 1
+        "reference_count": 2
       }
     },
     {
       "cve_id": "CVE-2026-154239",
       "description": "HTTP::Message::Signature versions from 0.1.0 before 0.2.4 for Perl let one request choose the signature label verified for later requests that share an options hash.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen the options hash passed to verify or check_signature has no label, the first label in the request's Signature-Input header is written into it. An application that reuses one hash across requests checks every later request against the stored label.\n\nA remote client without a valid signature can set the stored label so that validly signed requests from other clients are refused.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1107004,8 +1107059,8 @@
       "active_threat": false,
       "probability_score": 0.00654,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1107018,9 +1107073,9 @@
     {
       "cve_id": "CVE-2026-154240",
       "description": "HTTP::Message::Signature versions from 0.0.3 before 0.2.4 for Perl include unescaped component names from the Signature-Input header in error messages.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nCovered component names are not required to be strings or tokens, so a client can send one as a byte sequence containing newlines or other control characters. The name appears unescaped in error messages, such as the one for an unsupported component, which are raised before the signature is checked.\n\nThis is an incomplete fix for CVE-2026-147788, which escaped key ids and query parameter names in version 0.2.1.\n\nA remote client without a valid signature can insert misleading text into logs that record these errors.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 5.3,
+      "cvss_severity": "MEDIUM",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1107044,8 +1107099,8 @@
       "active_threat": false,
       "probability_score": 0.00691,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 5.3,
+        "cvss_v3_severity": "MEDIUM",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1107058,9 +1107113,9 @@
     {
       "cve_id": "CVE-2026-154241",
       "description": "HTTP::Message::Signature versions from 0.2.1 before 0.2.4 for Perl accept an expired signature when its label is not the first in the Signature-Input header.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\ncheck_signature reads the expires parameter from the first Signature-Input member, not from the member for the label being verified. A client can place a member without an expires parameter in front of an expired signature, and the expiry test passes.\n\nAn attacker holding a captured signed request can replay it after its signature has expired.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 7.5,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1107084,8 +1107139,8 @@
       "active_threat": false,
       "probability_score": 0.0062,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 7.5,
+        "cvss_v3_severity": "HIGH",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1107160,16 +1107215,16 @@
         "cwe_ids": [
           "CWE-863"
         ],
-        "cpe_count": 0,
+        "cpe_count": 4,
         "reference_count": 2
       }
     },
     {
       "cve_id": "CVE-2026-154483",
       "description": "Clone versions before 0.53 for Perl read freed memory when a tied FETCH run during the clone unties the variable being cloned.\n\nClone recursively copies Perl data structures.\n\nTo copy a tied variable, clone clones its tie object and then goes on reading the variable's tie magic. Cloning the tie object can run perl code, such as the FETCH of a tied scalar it refers to. If that code unties the variable, perl frees the magic and clone reads freed memory, which can crash the process.",
-      "cvss_score": null,
-      "cvss_severity": null,
-      "cvss_vector": null,
+      "cvss_score": 3.7,
+      "cvss_severity": "LOW",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
       "affected": [
         {
           "vendor": "",
@@ -1107193,8 +1107248,8 @@
       "active_threat": false,
       "probability_score": 0.00655,
       "nvd": {
-        "cvss_v3_score": null,
-        "cvss_v3_severity": null,
+        "cvss_v3_score": 3.7,
+        "cvss_v3_severity": "LOW",
         "cvss_v2_score": null,
         "cvss_v2_severity": null,
         "cwe_ids": [
@@ -1107723,6 +1107778,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.1,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1188"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1107763,6 +1107829,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 8.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1107803,6 +1107880,17 @@
         "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "dueDate": "2026-12-21",
         "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.8,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-426"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1775563,7 +1775651,7 @@
           "CWE-122",
           "CWE-190"
         ],
-        "cpe_count": 0,
+        "cpe_count": 2,
         "reference_count": 1
       }
     },
