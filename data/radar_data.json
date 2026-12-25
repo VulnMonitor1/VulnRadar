@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T22:00:27+00:00",
-  "count": 8840,
+  "generated_at": "2026-12-25T02:28:00+00:00",
+  "count": 8860,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1052105,6 +1052105,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-130487",
+      "description": "JSON::YY versions before 0.07 for Perl allow stack exhaustion via unbounded recursion when decoding deeply nested JSON.\n\nJSON::YY is a JSON encoder and decoder with a document manipulation API, backed by yyjson.\n\ndecode_json, decode_json_ro, the decode method and jgetp convert parsed JSON to Perl data by recursing once per level of array or object nesting, and nothing limits the depth. max_depth applies only to encoding.\n\nDeeply nested JSON from an attacker exhausts the C stack and triggers an uncatchable segmentation fault.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.07",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-674"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
       "cve_id": "CVE-2026-130488",
       "description": "PAGI::FastAPI versions from 1.0.0 before 1.4.0 for Perl serve requests without registered authentication or CSRF middleware in applications built with to_app.\n\nadd_middleware keeps middleware objects in a separate stack. These include PAGI::Middleware classes such as Auth::Basic, and the CSRF middleware that enable_csrf installs. to_app, the entry point the documentation deploys with, never applies that stack, and nothing warns that the middleware does not run. Middleware registered as a code reference is unaffected.\n\nA remote attacker can call protected routes without credentials and forge cross-site state-changing requests.",
       "cvss_score": 8.8,
@@ -1103110,6 +1103150,207 @@
       }
     },
     {
+      "cve_id": "CVE-2026-149376",
+      "description": "JSON::Schema::Validate versions before 0.9.3 for Perl allow CPU exhaustion via exponential backtracking in the email format regular expression.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nThe comment sub-pattern of the email format installed by register_builtin_formats has an empty alternative inside a repeated group, so an opening parenthesis followed by whitespace and no closing parenthesis backtracks exponentially. A 23-character string takes about three seconds, and each further character roughly doubles that.\n\nAn attacker who can submit a string to a field with format email can exhaust CPU with a value a few dozen characters long.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.9.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1333"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149377",
+      "description": "JSON::Schema::Validate versions from 0.9.2 before 0.9.3 for Perl allow quadratic CPU use by encoding the full instance path for every scalar value in validate.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nVersion 0.9.2 extended the recursion guard in validate to scalar values. Each guard key is built by JSON-encoding the instance path, which holds every ancestor property name, so the work grows with the length of a property name times the number of scalars below it.\n\nA 512 KB request body, one 256,000-byte property name over an array of 128,000 integers, takes about 95 seconds to validate.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.9.3",
+              "status": "affected",
+              "version": "0.9.2",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-407"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149378",
+      "description": "JSON::Schema::Validate versions before 0.9.3 for Perl allow JavaScript injection via uniqueKeys key names written unescaped into code generated by compile_js.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nWith the unique_keys or extensions option set, compile_js writes the key names of each uniqueKeys entry into a single-quoted JavaScript string in the generated error message without escaping them. A key name containing an apostrophe ends the string, and the rest of the name becomes code in the generated validator.\n\nAn attacker who can supply a schema that an application compiles with compile_js can run script wherever the generated validator is loaded, such as in other users' browsers.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.9.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00224,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149379",
+      "description": "JSON::Schema::Validate versions before 0.9.3 for Perl accept line breaks, comments and display names in values that pass the email format.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nJSON Schema defines the email format as an RFC 5321 mailbox, but the email format installed by register_builtin_formats matches the RFC 2822 address grammar. It allows CR, LF and other whitespace around the address and inside comments, quoted local parts and domain literals, as well as a display name with the address in angle brackets.\n\nAn application that relies on the email format before writing the value into a mail header or SMTP command can be made to add recipients or other headers.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.9.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00216,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-93"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149380",
+      "description": "JSON::Schema::Validate versions before 0.9.3 for Perl accept non-ASCII digits in the ipv4 format and out-of-range octets in IPv6 addresses with an embedded IPv4 address.\n\nJSON::Schema::Validate is a JSON Schema validator.\n\nThe ipv4 format installed by register_builtin_formats matches octets with \\d, which matches any Unicode decimal digit in a decoded JSON string, so an address written in Arabic-Indic digits passes. The ipv6 format checks an embedded IPv4 address only for one to three digits per octet, so ::ffff:999.999.999.999 passes.\n\nAn application that relies on these formats before using the value in an allow-list or address lookup receives a value that converts to a different address or to none.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.9.3",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.0019,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-1286",
+          "CWE-1289"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-149784",
       "description": "Mail::Make versions from 0.23.0 before 0.24.0 for Perl attach local files and internal URLs named in HTML to outgoing mail in html_to_inline and url_to_inline.\n\nMail::Make is a strict, fluent MIME email builder.\n\nhtml_to_inline and url_to_inline fetch every image and background URL in the HTML and attach the content as an inline part. A file:// URL is read from local disk, and an http:// or https:// URL is fetched from any host, whatever the origin of the page.\n\nWhoever writes the HTML, such as a page passed to url_to_inline or a user-authored template passed to html_to_inline, can embed files readable by the application and responses from internal HTTP services in the mail.",
       "cvss_score": 4.1,
@@ -1104033,6 +1104274,47 @@
         ],
         "cpe_count": 0,
         "reference_count": 7
+      }
+    },
+    {
+      "cve_id": "CVE-2026-149924",
+      "description": "HTTP::Promise versions before 0.8.0 for Perl free the headers of a request still in use when cloning it to follow a redirect.\n\nHTTP::Promise is an asynchronous HTTP client that returns promises.\n\nHTTP::Promise::Headers keeps its header list in C memory held by HTTP::XSHeaders extension magic. clone deep-copies the whole message, then replaces the copy's headers with a fresh copy. With Module::Generic before v1.9.0 and Clone 0.48_03 to 0.51, the deep copy shares the original's C list, so replacing it frees the list the original still uses.\n\nsend clones the request for each redirect, and follows redirects by default. A server answering with a redirect leaves the caller's request on freed memory, which is freed again when the request is destroyed. On a threaded perl the redirect crashes the process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.8.0",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00198,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-415",
+          "CWE-416"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
       }
     },
     {
@@ -1109933,6 +1110215,122 @@
       }
     },
     {
+      "cve_id": "CVE-2026-157853",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl accept malformed IPv6 addresses and match them against network blocks.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe constructors accept any run of hexadecimal digits and colons that contains two colons. An address with fewer than eight groups and no \"::\" is padded with zero groups, so safe_new returns 2001:db8:1::/128 for \"2001:db8:1\". match and findNetblock do not validate the address and read each group up to its first character that is not a hexadecimal digit, so \"2001:db8:1::1 any text\" matches as 2001:db8:1::1.\n\nAn application that validates or range-checks an address from an untrusted source with the module accepts text that is not an IPv6 address.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-157854",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl report IPv4 addresses as contained in IPv6 blocks, and the reverse, because contains does not compare the address family.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe base address and prefix length of the two blocks are compared as integers. The IPv6 block ::/0 contains every IPv4 address, and 10.0.0.0/8 contains the IPv6 address ::a00:1. match returns false across address families.\n\nAn access list that tests peers with contains admits every IPv4 peer once it holds a rule for all of IPv6, such as any6 or ::/0.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-157855",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl report uppercase IPv6 addresses as outside a block in contains, allowing a deny rule to be bypassed.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe constructor accepts only lowercase hexadecimal digits in an IPv6 address. contains builds a block from a string argument with the constructor and does not check the result for an error, so an address the constructor cannot parse is reported as not contained. For 2001:db8::/32, contains is true for 2001:db8::1 and false for 2001:DB8::1, the same address. match accepts both.\n\nAn attacker who controls the text of an address can pass a deny rule tested with contains by writing the address in uppercase.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-157856",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl convert IPv6 addresses with a dotted-quad tail to a different address, so match and findNetblock give wrong results.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe pattern that splits off the dotted quad leaves all but the last digit of its first octet attached to the preceding group. Those digits are read as hexadecimal and the group grows to five or six digits, which shifts the groups before it left by 4 or 8 bits. Only an address with a one-digit first octet is converted correctly. findOuterNetblock, findAllNetblock and range2cidrlist use the same conversion.\n\nA rule for ::ffff:0:0/96 does not match ::ffff:203.0.113.7, the form in which a dual-stack socket reports an IPv4 peer. An address outside a block can also match it.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-158426",
       "description": "Dist::AutomationPolicy versions before 0.2.3 for Perl allow a policy file to set the path it is saved to via a filename key in from_json.\n\nDist::AutomationPolicy generates and parses distribution automation policies.\n\nThe whole validated document is passed to the constructor, and the schema allows keys that are not part of the policy format. A filename key therefore sets the filename attribute, the path relative to the project root where the policy is saved. That path can lead outside the project root.\n\nA program that reads a policy from an untrusted source and saves it to the path in the filename attribute creates or overwrites a file at a location the policy's author chose.",
       "cvss_score": null,
@@ -1109970,6 +1110368,278 @@
         ],
         "cpe_count": 0,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-158683",
+      "description": "Net::Netmask versions from 2.0001 before 3.000 for Perl remove the 0.0.0.0/0 entry from a block table when deleteNetblock is called on an invalid block.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nnew returns an object for input it cannot parse and records the error in it. That object has the base address and prefix length of 0.0.0.0/0, and deleteNetblock does not check for the error. safe_new and new2 return undef for the same input.\n\nUntrusted text passed through new to deleteNetblock deletes a stored 0.0.0.0/0 block. Lookups that matched only that block then find nothing.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "2.0001",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158684",
+      "description": "Net::Netmask versions before 3.000 for Perl allow memory exhaustion when enumerate is called on an invalid block.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nnew returns an object for input it cannot parse and records the error in it. That object has a prefix length of 0. enumerate does not check for the error and builds a list of 2**32 addresses. safe_new and new2 return undef for the same input.\n\nAn application that builds a block from untrusted text with new and enumerates it runs out of memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158685",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl accept malformed IPv6 addresses in range2cidrlist and return blocks that cover unintended addresses.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe endpoints are not validated. An IPv6 endpoint with fewer than eight groups and no \"::\" is padded with zero groups, so range2cidrlist('1:2:3', '1:2:4') returns 1:2:3::/48 and 1:2:4::/128.\n\nAn access list built from untrusted range endpoints matches addresses the endpoints did not name.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158686",
+      "description": "Net::Netmask versions from 1.9104 before 3.000 for Perl report stored IPv6 blocks as absent in checkNetblock, so a deny list check never matches them.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nstoreNetblock stores an IPv6 block under its base address with a \"0\" prefix. checkNetblock looks the block up without the prefix and returns false for every IPv6 block. findNetblock uses the prefix and finds the same block.\n\nA deny list tested with checkNetblock lets every listed IPv6 block through.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "1.9104",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158687",
+      "description": "Net::Netmask versions before 3.000 for Perl allow memory exhaustion because checkNetblock adds a table entry for each block it does not find.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nLooking up a block with a base address that is not in the table creates an empty entry for that address. Nothing removes these entries.\n\nAn attacker who can cause lookups of many distinct blocks grows the table until memory runs out.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158688",
+      "description": "Net::Netmask versions before 3.000 for Perl create 0.0.0.0/0 from a malformed hexadecimal netmask.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nA netmask passed as a separate argument is treated as hexadecimal when \"0x\" and a hexadecimal digit appear anywhere in it. The whole string is then converted, and a string that does not start with a hexadecimal number converts to 0, the netmask of 0.0.0.0/0. safe_new('10.1.2.3', 'x0xffffff00') returns 0.0.0.0/0 without an error.\n\nA rule built from such a netmask covers every IPv4 address.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158689",
+      "description": "Net::Netmask versions before 3.000 for Perl accept addresses and network blocks with a trailing newline.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe patterns that validate input end in \"$\", which also matches before a newline at the end of the string. safe_new(\"10.0.0.0/8\\n\") returns 10.0.0.0/8 and match(\"10.0.0.1\\n\") is true. Text on a further line is rejected.\n\nAn application that validates a string with the module and then uses that string keeps the newline.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158691",
+      "description": "Net::Netmask versions before 3.000 for Perl accept IPv4 addresses with trailing dots in match, findNetblock and range2cidrlist.\n\nNet::Netmask parses, manipulates and looks up IP network blocks.\n\nThe address is split on dots and trailing empty fields are dropped, so \"10.0.0.1.\" and \"10.0.0.1....\" are read as 10.0.0.1. The constructors reject the same text.\n\nAn application that range-checks a string with these functions and then uses that string accepts text that is not an IPv4 address.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.000",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-158693",
+      "description": "URI::Template versions from 0.14_01 before 0.25 for Perl allow checks on template values to be bypassed via NFKC normalization before percent-encoding.\n\nURI::Template expands URI templates (RFC 6570).\n\nVariable values and list elements are NFKC-normalized before they are percent-encoded. A character with an ASCII compatibility form is emitted as that ASCII text, not as its percent-encoded UTF-8 octets. U+2025 expands to \"..\", and fullwidth letters expand to ASCII letters. RFC 6570 has no such step.\n\nAn application that checks a value and then expands it sends a different value from the one it checked. An attacker can get \"..\", a reserved name or another user's identifier past a check that rejects them.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.25",
+              "status": "affected",
+              "version": "0.14_01",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00219,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-180"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
