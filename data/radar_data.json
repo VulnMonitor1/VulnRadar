@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T20:50:05+00:00",
-  "count": 8860,
+  "generated_at": "2026-12-27T07:04:57+00:00",
+  "count": 8880,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -907689,6 +907689,122 @@
       }
     },
     {
+      "cve_id": "CVE-2026-118506",
+      "description": "MIME::Lite versions before 3.039 for Perl allow text in a message part to add MIME parts via a predictable multipart boundary.\n\nMIME::Lite is a low-calorie MIME generator.\n\ngen_boundary builds the boundary from the time in seconds, the process id and a counter, so each message from a process that sends several reveals the boundaries of the next ones. A text/plain part with no Encoding is written unencoded, and nothing checks its content for the boundary.\n\nAn attacker who supplies the text of a part, such as through a contact form, and has seen an earlier message from the application can end that part and add parts of their own, such as an HTML body or an attachment.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.039",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-118507",
+      "description": "MIME::Lite versions before 3.039 for Perl allow header injection via line breaks in MIME attributes such as Filename and Type.\n\nMIME::Lite is a low-calorie MIME generator.\n\nThe CR and LF strip in fields is `tr/\\r\\n//` without the d modifier, which counts the characters and removes none. A line break in the Filename, Type, Id or Disposition of a message or part starts a new header line, and a blank line ends the header.\n\nAn attacker who chooses one of these values, such as the name of an uploaded file, can add headers to the message. With sendmail -t, the default on Unix, an injected Bcc header adds a recipient.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.039",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-118508",
+      "description": "MIME::Lite versions before 3.039 for Perl allow CPU exhaustion via a Type without a slash matched as a regular expression.\n\nMIME::Lite is a low-calorie MIME generator.\n\nWhen MIME::Types is installed and a message or part has no Encoding, suggest_encoding passes its Type to MIME::Types::by_mediatype, which matches a value without \"/\" as a regular expression against every known type. A 15-byte Type such as `(.*.*.*.*)\\d{9}` backtracks for seconds, and an invalid one such as `x(` fails to compile.\n\nA remote attacker can exhaust CPU, or make new and attach die, in any application that passes an untrusted content type as Type.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.039",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-118509",
+      "description": "MIME::Lite versions before 3.039 for Perl send mail to an address hidden in a quoted display name when Mail::Address is not used.\n\nMIME::Lite is a low-calorie MIME generator.\n\nWhen Mail::Address is not installed or $MIME::Lite::PARANOID is set, a built-in parser extracts the envelope addresses for send_by_smtp and send_by_smtp_simple, and the sender for sendmail -f. It takes the first <...> in each address, including one inside a quoted display name. A header such as \"<attacker@example.com>\" <alice@example.org> names alice@example.org, but the message is sent to attacker@example.com.\n\nAn attacker who chooses the display name of an address, such as in a sign-up form, can receive mail meant for that address. Mail clients show only the intended recipient.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.039",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-118527",
       "description": "Use of predictable filenames in Ivanti Connect Secure before versions 25.1.1.3 and 22.8R2.6 allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk.",
       "cvss_score": 4.3,
@@ -940896,6 +941012,383 @@
         "cpe_count": 0,
         "reference_count": 3
       }
+    },
+    {
+      "cve_id": "CVE-2026-120363",
+      "description": "Email::MIME versions from 1.943 before 1.955 for Perl return extra addresses from header_str for an encoded display name that contains \"=?\".\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nFor an address header, header_str decodes the display names and formats the addresses again with Email::Address::XS. Versions of that module before 1.06 do not quote a name that contains \"=?\", so a decoded name such as \"=? <admin@example.com>, x\" becomes part of the address list.\n\nAn attacker who sends a message can add a recipient to a reply or forwarded message that an application addresses with the returned value.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "1.943",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120603",
+      "description": "Email::MIME versions before 1.955 for Perl collapse whitespace in folded Content-Type and Content-Disposition headers, hiding message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nWhen a header value continues on a new line, the line break and the whitespace after it are replaced with one space. Only the line break should be removed, so a quoted boundary folded at several spaces is read differently by other mail software.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see an attachment that the recipient's mail software shows.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120604",
+      "description": "Email::MIME versions before 1.955 for Perl do not return the content of message parts without headers, hiding it from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nA part that has no headers begins with a blank line. That line is removed before the part is parsed, so its content is taken for a header and the body is empty. as_string still returns the original text of the message.\n\nAn attacker can send a message with text that a filter using walk_parts does not see and that is still passed on to the recipient.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120605",
+      "description": "Email::MIME versions from 1.943 before 1.955 for Perl report malformed addresses as valid when the display name is encoded.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nEmail::Address::XS marks an address that it could not parse cleanly as invalid. When Email::MIME decodes the display name or comment of the address and stores the result, the mark is cleared.\n\nAn attacker can encode the display name in a malformed From header, such as one with two addresses, to pass an application's is_valid check.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "1.943",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120606",
+      "description": "Email::MIME versions before 1.955 for Perl allow CPU exhaustion via long runs of whitespace in header values.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nValues passed to header_str_set, or to create as header_str, are checked for trailing whitespace with a pattern that is tried again from every position in a run of whitespace, in time quadratic in the length of the run.\n\nAn attacker who controls a header value, such as the subject of a message an application sends or forwards, can keep the process busy for seconds with tens of kilobytes of spaces.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120607",
+      "description": "Email::MIME versions before 1.955 for Perl return a file name invented for an earlier message part from the filename method.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nNames invented by filename(1) are cached under the memory address of the part and never removed. A later part allocated at the same address gets the cached name, even if its own headers give a different one.\n\nAn attacker can send messages to a long-running filter so that an attachment is reported with a harmless name instead of its own, for example with the extension .txt instead of .exe.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120608",
+      "description": "Email::MIME versions before 1.955 for Perl decode RFC 2047 encoded words in Content-Type and Content-Transfer-Encoding headers, allowing hidden content to pass filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nEncoded words are not allowed in these headers. A message is split with the boundary as written, but when a part is modified the message is rebuilt with the decoded boundary, and text that was not a delimiter before can become one. An encoded transfer encoding is also applied to the body, which other mail software does not do.\n\nAn attacker can send a message that contains an additional part after a filter using walk_parts has modified it.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120609",
+      "description": "Email::MIME versions before 1.955 for Perl accept any whitespace after a multipart boundary, hiding the content of message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nOnly spaces and tabs may follow the boundary on a delimiter line. Email::MIME also accepts characters such as form feed and vertical tab, and splits a part at a line that other mail software treats as content.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see the content of an attachment that the recipient's mail software shows.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120610",
+      "description": "Email::MIME versions before 1.955 for Perl allow memory exhaustion via large message parts in nested multipart messages.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nWhile a multipart message is parsed, several copies of the text of each part are kept at every level of nesting. The memory used grows with the size of the message multiplied by the nesting depth.\n\nAn attacker can make an application that parses a message use more than 50 times the size of the message in memory.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120614",
+      "description": "Email::MIME::ContentType versions from 1.023 before 1.029 for Perl allow CPU exhaustion via long parameter values when building headers.\n\nEmail::MIME::ContentType parses and builds MIME Content-Type and Content-Disposition headers.\n\nValues are checked for characters that need quoting with a pattern that has nested repetition. For a long value with such a character at the end, the check takes time quadratic in its length.\n\nAn attacker who controls the name of a file that an application attaches to a message can keep the process busy for seconds with a name of tens of kilobytes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.029",
+              "status": "affected",
+              "version": "1.023",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120615",
+      "description": "Email::MIME versions before 1.955 for Perl do not recognise multipart delimiters after a bare carriage return, hiding message parts from filters.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nA bare carriage return is accepted as a line ending in headers, but a multipart delimiter is only found after a line feed. Other mail software may split a message at a delimiter that follows a bare carriage return.\n\nAn attacker can send a message in which a filter based on Email::MIME does not see an attachment that the recipient's mail software may show.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120616",
+      "description": "Email::MIME versions from 1.954 before 1.955 for Perl do not apply the MAX_PARTS limit to the whole message, allowing memory exhaustion via nested multipart messages.\n\nEmail::MIME parses, builds and modifies MIME messages.\n\nThe number of parts is counted separately for each branch of nested parts, so a message with several parts at every level can have far more parts in total than the limit allows. This is an incomplete fix for CVE-2024-4140.\n\nAn attacker can exhaust the memory and CPU time of an application with a message of about 1 MB.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.955",
+              "status": "affected",
+              "version": "1.954",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-120617",
+      "description": "Email::MIME::ContentType versions before 1.029 for Perl allow CPU exhaustion via headers with many parameters.\n\nEmail::MIME::ContentType parses and builds MIME Content-Type and Content-Disposition headers. Email::MIME uses it to parse every part of a message.\n\nEach parameter is removed from the front of the header value after it has been parsed, and the rest of the value is copied. The time taken is quadratic in the number of parameters.\n\nAn attacker can keep an application that parses a message busy for seconds with a message of less than 1 MB.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.029",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-120631",
@@ -1111403,6 +1111896,93 @@
         "cpe_count": 0,
         "reference_count": 4
       }
+    },
+    {
+      "cve_id": "CVE-2026-160301",
+      "description": "Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle.\n\nCatalyst::Plugin::CSRFToken provides CSRF protection for Catalyst applications.\n\ncsrf_token generates one token per session and form ID and returns the same value on every call for that token's lifetime. When a response carrying the token also echoes attacker-controlled input and is compressed, the chosen values and the resulting compressed lengths form a BREACH oracle.\n\nAn attacker able to query it can recover the token and pass the CSRF check.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.100",
+              "status": "affected",
+              "version": "1.001",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-160349",
+      "description": "MooX::Cmd versions before 1.002 for Perl drop empty command line arguments, so an option given an empty value takes the next argument as its value.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces and splits the result on white space before the command classes parse their options. An empty string leaves only an extra space, so it disappears and the arguments after it move up one place. With `report --owner '' --dry_run`, the owner option is set to \"--dry_run\" and the dry_run flag is not set.\n\nAn attacker who can supply an empty value to an application that passes it to such a command can change the value of that option and suppress the argument that follows it.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "1.002",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-160350",
+      "description": "MooX::Cmd versions before 0.009 for Perl allow argument injection via white space in a command line argument.\n\nMooX::Cmd is an easy Moo way to build command organized CLI apps.\n\nnew_with_cmd joins @ARGV with spaces, without quoting, and splits the result on white space before it looks for a subcommand and the command classes parse their options. A single argument that contains white space becomes several. With `report --owner 'bob --admin'`, the owner option is set to \"bob\" and the admin flag is set.\n\nAn attacker who can supply an argument value to an application that runs such a command can add options or select a different subcommand, even when the application passes the arguments as a list without a shell.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.009",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-16028",
