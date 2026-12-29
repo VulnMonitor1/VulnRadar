@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T16:20:23+00:00",
-  "count": 8880,
+  "generated_at": "2026-12-29T01:01:41+00:00",
+  "count": 8940,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -869140,6 +869140,122 @@
       }
     },
     {
+      "cve_id": "CVE-2026-110271",
+      "description": "Mojo::Server::Daemon versions before 9.51 for Perl do not emit the finish event of WebSockets when data is sent together with the handshake.\n\nMojo::Server::Daemon is a non-blocking HTTP and WebSocket server.\n\nData that arrives with the handshake request is parsed as a new HTTP request, which replaces the WebSocket as the transaction of the connection. The WebSocket is then not closed when the connection ends.\n\nA remote client can make an application that frees resources in a finish handler keep them for every such connection.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.51",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-110274",
+      "description": "Mojolicious::Static versions before 9.51 for Perl send more data than the declared Content-Length for range requests that end at the first byte.\n\nMojolicious::Static serves static files for Mojolicious applications.\n\nFor \"Range: bytes=0-0\" the response declares a length of 1. Mojo::Asset::Memory treats an end offset of 0 as no limit, so the whole asset is sent. Only assets held in memory are affected, such as files in the DATA section of an application.\n\nA reverse proxy that reuses the connection may read the additional data as the response to the request of another client.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.51",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-110276",
+      "description": "Mojo::DOM versions before 9.51 for Perl write the content of style and script elements unescaped where browsers read it as markup, allowing cross-site scripting through sanitized HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nThe content of these elements is stored as raw text and never escaped. Browsers parse it as markup inside svg and math elements, and also after strip has removed the surrounding style or script element.\n\nAn application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.51",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-110277",
+      "description": "Mojo::DOM versions before 9.51 for Perl do not end CDATA sections, processing instructions and DOCTYPE declarations where browsers do, allowing cross-site scripting through sanitized HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nIn HTML documents these tokens are read up to a terminator such as \"]]>\" and written out unchanged. Browsers end them at the first \">\", so the text after it is markup to a browser but not to Mojo::DOM.\n\nAn application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.51",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-110447",
       "description": "Collabora Online Built-in CODE Server before 26.4.303 (richdocumentscode), a Nextcloud app, allows remote code execution, as exploited in the wild in September and October 2026, a different vulnerability than CVE-2025-66208. This is an OS command injection in proxy.php when the CODE server isn't running (e.g., the product was recently restarted). The vulnerability is not present in standalone Collabora Online servers; only this deployment with CODE Server is affected.",
       "cvss_score": 9.2,
@@ -1066939,7 +1067055,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -1067628,6 +1067744,35 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-136273",
+      "description": "Mojo::UserAgent versions before 9.54 for Perl accept truncated responses as complete when the connection is closed early.\n\nMojo::UserAgent is a non-blocking HTTP and WebSocket user agent.\n\nA closed connection is only reported as an error if no status line has been received. A response cut short in the headers or the body is returned without an error, even if it is shorter than its Content-Length or its last chunk is missing.\n\nAn attacker who can interrupt the connection, including one protected by TLS, can make an application use partial data as if it were complete.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.54",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-136557",
@@ -1074037,7 +1074182,7 @@
           "product": "microsoft visual studio 2026 version 18.12",
           "versions": [
             {
-              "version": "18.12.0",
+              "version": "18.0.0",
               "lessThan": "18.12.2",
               "versionType": "custom",
               "status": "affected"
@@ -1074416,6 +1074561,117 @@
         ],
         "cpe_count": 1,
         "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-139968",
+      "description": "Movable Type contains a code injection vulnerability, which may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type advanced",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "8.8.9",
+              "status": "unaffected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "six apart ltd.",
+          "product": "movable type premium advanced edition",
+          "versions": [
+            {
+              "version": "9.3.3",
+              "status": "unaffected"
+            },
+            {
+              "version": "9.0.13",
+              "status": "unaffected"
+            },
+            {
+              "version": "2.21",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02231,
+      "kev": {
+        "cveID": "CVE-2026-139968",
+        "vendorProject": "Six Apart",
+        "product": "Movable Type",
+        "vulnerabilityName": "Six Apart Movable Type Code Injection Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
       }
     },
     {
@@ -1102821,6 +1103077,151 @@
       }
     },
     {
+      "cve_id": "CVE-2026-146559",
+      "description": "Mojo::DOM versions from 9.51 before 9.55 for Perl allow CPU exhaustion via script, style, title and textarea elements in deeply nested HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor each of these start tags the parser checks the ancestors of the element for svg and math elements. With many such tags inside deeply nested elements, parsing takes time quadratic in the size of the document.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.55",
+              "status": "affected",
+              "version": "9.51",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146560",
+      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via deeply nested block elements.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nA start tag of a block element such as div closes an open p element. To find one, the parser checks every ancestor of the current element, so parsing takes time quadratic in the nesting depth.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of less than 100 kilobytes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.55",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146562",
+      "description": "Mojo::Content::MultiPart versions before 9.55 for Perl allow memory exhaustion via multipart bodies with many small parts.\n\nMojo::Content::MultiPart parses HTTP multipart content.\n\nAn object is created and kept for each part, with no limit on their number. A body of many empty parts uses several times the memory of a body of the same size with one part.\n\nA remote client can use large amounts of memory in a server with a request below the default max_message_size, before it is routed.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.55",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146563",
+      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via large documents matched against :nth-child, :has and sibling selectors.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor selectors that depend on the position of an element, the list of its siblings is built again for every candidate. For \":has\" the descendants of every candidate are searched, and in nested elements these overlap. Both take time quadratic in the number of elements.\n\nAn application that uses such a selector on HTML from an untrusted source can be blocked for seconds by a small document.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.55",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-146564",
+      "description": "Mojo::DOM versions before 9.55 for Perl allow CPU exhaustion via list items and table cells in deeply nested HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nStart tags such as li, dd, td and tr close an open element of the same kind. The search for it checks every ancestor up to the enclosing list or table, or to the root if there is none, so parsing takes time quadratic in the size of the document.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.55",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-146857",
       "description": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacker run arbitrary operating system commands with potential impacts to the confidentiality, integrity, and availability of the system. It was exploited in the wild in December 2026.",
       "cvss_score": 7.2,
@@ -1109218,6 +1109619,55 @@
       }
     },
     {
+      "cve_id": "CVE-2026-152654",
+      "description": "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability. A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "sonicwall",
+          "product": "sma1000",
+          "versions": [
+            {
+              "status": "affected",
+              "version": "12.4.3-03670 (platform-hotfix) and older versions"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.01991,
+      "kev": {
+        "cveID": "CVE-2026-152654",
+        "vendorProject": "SonicWall",
+        "product": "SMA1000 Appliances",
+        "vulnerabilityName": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 9.8,
+        "cvss_v3_severity": "CRITICAL",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-288"
+        ],
+        "cpe_count": 0,
+        "reference_count": 1
+      }
+    },
+    {
       "cve_id": "CVE-2026-154239",
       "description": "HTTP::Message::Signature versions from 0.1.0 before 0.2.4 for Perl let one request choose the signature label verified for later requests that share an options hash.\n\nHTTP::Message::Signature verifies HTTP Message Signatures (RFC 9421).\n\nWhen the options hash passed to verify or check_signature has no label, the first label in the request's Signature-Input header is written into it. An application that reuses one hash across requests checks every later request against the stored label.\n\nA remote client without a valid signature can set the stored label so that validly signed requests from other clients are refused.",
       "cvss_score": 7.5,
@@ -1110079,6 +1110529,1305 @@
         "cpe_count": 1,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-155261",
+      "description": "Rocket Terminal Emulator Web Edition (RTE Web)  allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable networks and hosts. All 10.* versions of RTE Web are affected.",
+      "cvss_score": 7.2,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:L/A:N",
+      "affected": [
+        {
+          "vendor": "rocket software",
+          "product": "rocket terminal emulator web edition (rte web)",
+          "versions": [
+            {
+              "version": "10.0.0",
+              "status": "affected",
+              "lessThan": "*",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00584,
+      "kev": {
+        "cveID": "CVE-2026-155261",
+        "vendorProject": "Rocket Software",
+        "product": "Rocket Terminal Emulator",
+        "vulnerabilityName": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "dateAdded": "2026-12-28",
+        "shortDescription": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2026-12-31",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": 7.2,
+        "cvss_v3_severity": "HIGH",
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-306",
+          "CWE-441"
+        ],
+        "cpe_count": 0,
+        "reference_count": 2
+      }
+    },
+    {
+      "cve_id": "CVE-2026-155543",
+      "description": "Template::Stash::Context versions before 3.107 for Perl allow request data to call class methods and run Perl by assigning to a member of a string.\n\nTemplate::Stash::Context is an experimental stash, selected with the STASH option, that lets templates choose list or scalar context.\n\n_assign() treats any value that is not a hash or a list as an object, a plain string included. An assignment to a member of a string therefore calls that member as a class method of the package the string names, with the assigned value as its argument. Where request data supplies the string, the member name and the assigned value, it chooses the class, the method and the argument.\n\nA remote user can call Template::Document->new() and run arbitrary Perl with EVAL_PERL disabled.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155544",
+      "description": "Template::Provider versions before 3.107 for Perl allow reading files outside INCLUDE_PATH on Windows and Cygwin via backslash parent-directory elements in a template name.\n\nTemplate::Provider loads and compiles templates for Template Toolkit.\n\nWith the RELATIVE option off, the default, fetch() and load() refuse a template name containing ../ but treat a backslash as an ordinary character. On Windows and Cygwin a name such as ..\\secret.txt passes that check and is joined to an INCLUDE_PATH directory as a path to its parent.\n\nAn attacker who controls a template name can read files outside INCLUDE_PATH through INSERT, or have them processed as templates through process(), INCLUDE, PROCESS or WRAPPER.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155545",
+      "description": "Template::Plugin::Datafile versions before 3.107 for Perl allow templates to read Perl package variables via PerlIO layers in the encoding option.\n\nTemplate::Plugin::Datafile constructs records from a simple data file.\n\nnew() places the encoding option inside an :encoding() layer of the open() mode without checking it. A value such as UTF-8):scalar( closes that layer early and adds a :scalar layer, which reads the Perl package variable named by the file name instead.\n\nA template author can print package variables the application never passed to the template, such as keys or passwords loaded at startup.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155546",
+      "description": "Template::Plugin::Assert versions before 3.107 for Perl expose one request's template variables to later templates via the assert virtual methods.\n\nTemplate::Plugin::Assert traps undefined values in templates.\n\nload() installs the hash and list assert virtual methods for the whole process, as a closure over the variables of the request that first loads the plugin. Every later assert result, in any template the process renders, carries those variables.\n\nA template author can read the variables of that earlier request, such as another user's account data or session tokens.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155547",
+      "description": "Template::Document versions before 3.107 for Perl allow templates to plant blocks in cached templates that run in other users' pages via blocks().\n\nTemplate::Document is the compiled template object, which the provider caches and shares between requests.\n\nblocks() returns the document's own table of named blocks rather than a copy, and a template can call it on a cached document, for example one fetched through a VIEW. Processing the document puts that table ahead of the providers when names are looked up, so an entry a template adds replaces the template of that name.\n\nA template author can make every later page that processes the cached document run a block of their choosing, with that request's variables in scope.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155548",
+      "description": "Template::View versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via unchecked base and map view options.\n\nTemplate::View implements the VIEW directive. Each view keeps its Template::Context as a private member.\n\n_init() checks only that base is true before copying its data member into the new view's data, and uses map as given. A template can supply another view object as that data member, or as map, and so read that view's private members, including its Template::Context.\n\nA template author can call the perl filter through that context and run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155549",
+      "description": "Template::VMethods versions before 3.107 for Perl expose and delete private members via a key argument to the item, exists, defined, delete and sort virtual methods.\n\nTemplate::VMethods implements the virtual methods of template variables.\n\nTemplate Toolkit hides members whose names start with _ or . from templates. The hash methods item, exists, defined and delete, and the field arguments of the list sort method, do not apply that rule to a key passed as an argument. The check in item compares against a copy of the private-name pattern taken before it is set, so it never matches.\n\nWhere a template passes a request value as the key, a remote user can read, test for or delete private members of application data, and sort rows by a private field.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155550",
+      "description": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash with a variable first key in a CALL directive.\n\nTemplate::Directive generates the Perl code for template directives.\n\ncall() emits the compiled CALL expression as the start of a Perl statement. For a hash such as { $title => 1 }, Perl parses the opening brace as a bare block, so a following / starts a pattern match that swallows the opening quote of the next string literal, and the rest of that literal compiles as Perl.\n\nA template author can run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155551",
+      "description": "Template::Stash::XS versions before 3.107 for Perl return an object's hash field in place of a method's error when the error quotes Perl's missing-method text.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a method called from a template dies with a string, the stash treats the method as missing if Perl's missing-method text appears anywhere in the error. Nothing checks whether the class defines the method, and the stash falls back to the object's hash entry of the same name.\n\nA remote user who passes that text to a method which quotes its argument in an error gets the field the method guards, or undef where there is none, instead of the error.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155552",
+      "description": "Template::Parser versions before 3.107 for Perl allow cross-site scripting into other templates via a DEBUG directive honoured without DEBUG_DIRS.\n\nTemplate::Parser compiles template documents into Perl code.\n\nThe manual says DEBUG directives are ignored unless the DEBUG_DIRS option is set, but [% DEBUG on %] turns DEBUG_DIRS on in the parser even when it was not configured. The provider reuses that parser, so every template the same Template object compiles afterwards prints the stored DEBUG format before each directive, outside any filter.\n\nA template author can insert markup or script into other authors' pages that the html filter does not escape.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155553",
+      "description": "Template::Filters versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a PerlIO layer in the redirect filter binmode option.\n\nTemplate::Filters provides the post-processing filters for template blocks.\n\nThe redirect filter passes its binmode option to binmode() unchecked. A :scalar layer naming a package variable, such as the one holding the prefix the code generator writes before every output statement, sends the redirected text into that variable instead of the file.\n\nA template author can plant Perl that runs in every template the process compiles afterwards, including other users' pages.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155554",
+      "description": "Template::Stash::XS versions before 3.107 for Perl build malformed UTF-8 strings when the list join virtual method joins UTF-8 items with a byte separator.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nlist_dot_join() appends the separator as raw bytes after a UTF-8 item has upgraded the result, so a separator byte above 0x7F leaves the joined value flagged as UTF-8 but malformed.\n\nWhere request data supplies the items or the separator, substr on the result can copy heap memory from before the string into the page, and the trim and collapse virtual methods never return.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155555",
+      "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a list held in a template variable is used as a variable name.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a template variable holding a list is used as a variable name, do_getset() walks that list as the identifier and passes the argument lists in it to each lookup without holding a reference. A macro called during the lookup can assign to the variable and free arguments still in use, such as the separator list_dot_join() is appending.\n\nA template author can print freed heap memory, including heap pointers, into the page.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155556",
+      "description": "Template::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by passing a macro reference to INCLUDE.\n\nTemplate::Context is the runtime context in which templates are processed.\n\nprocess() treats any code reference as a compiled template and calls it with the live Template::Context. A template can create a reference to one of its own macros, and INCLUDE of that reference binds the macro's argument to the context.\n\nThrough the context a template author can turn EVAL_PERL back on and run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155557",
+      "description": "Template::Plugin::Filter versions before 3.107 for Perl allow a template to replace the html filter for later requests via install_filter().\n\nTemplate::Plugin::Filter is the base class for filter plugins.\n\ninstall_filter() is meant for a filter plugin's own init() but can be called from any template that loads the plugin. It registers a pass-through filter under any name, replacing an existing filter such as html or uri, and the replacement stays in place for later requests on the same Template object.\n\nA template author can disable html escaping in other authors' pages, so user data printed through the filter becomes cross-site scripting.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155560",
+      "description": "Template::VMethods versions before 3.107 for Perl allow CPU exhaustion via a regular expression built from the size argument of the chunk virtual method.\n\nTemplate::VMethods implements the virtual methods for template variables.\n\ntext_chunk() interpolates its size argument into a regular expression quantifier without checking that it is a number. A size such as 1}(.*){12}x{1 closes the quantifier and appends a pattern that never matches, so the engine tries every split of the text, and run time grows exponentially with the repeat count.\n\nA remote user who supplies the size can stall the rendering process for minutes per request.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155561",
+      "description": "Template::Namespace::Constants versions before 3.107 for Perl allow a constant value containing a backslash to run Perl with EVAL_PERL disabled.\n\nTemplate::Namespace::Constants folds CONSTANTS values into templates at compile time.\n\nident() writes each folded value into the generated Perl as a single-quoted literal, escaping single quotes but not backslashes. A value containing \\' ends the literal early, and the rest of the value is compiled as Perl. A template can also build such a value from any constant through a folded virtual method, such as replace().\n\nWhoever supplies a CONSTANTS value, and any template author, can run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155563",
+      "description": "Template::Stash versions before 3.107 for Perl leak one request's variables into later requests via a key in imported data that replaces the stash parent link.\n\nTemplate::Stash holds the variables of a template.\n\nThe stash keeps the link to its parent as the _PARENT member of the same hash that holds the variables, and restores that parent at the end of each process() call. update(), the import virtual method and the short FOREACH form, which imports each item, copy every key of a hash into the stash, _PARENT included.\n\nAn attacker who supplies a data record with a false _PARENT value keeps that request's stash, with its variables, as the base for later requests on the same Template object. Any other non-stash value makes every later process() call die.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155564",
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by freeing the string text during replace().\n\nTemplate::Plugin::String is an object oriented interface for string manipulation.\n\nreplace() substitutes in place in the object's text member. When the search argument is a String object with a macro as its output filter, that macro runs during the substitution and can delete the text member, so the replacement is written into freed memory that Perl may have reused for another value.\n\nA template author can overwrite a value such as a plugin factory entry and so run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155567",
+      "description": "Template::Directive versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a double-quoted string with nothing to interpolate.\n\nTemplate::Directive generates the Perl code for template directives.\n\nquoted() returns no Perl term for a double-quoted string that yields no items, such as \"$\". The operator and operand that follow are joined onto the preceding generated code, so \"$\" / '...' compiles to a Perl pattern match on the single-quoted text, and a (?{ }) block in it runs as Perl.\n\nA template author can run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155600",
+      "description": "Template::Plugin::Scalar versions before 3.107 for Perl expose private stash members to templates via a method name with a colon prefix.\n\nTemplate::Plugin::Scalar calls object methods in scalar context.\n\nThe stash refuses private names, those starting with an underscore or a dot, as written. AUTOLOAD then strips everything up to the last :: from the method name and reads that stash entry without checking it again, so scalar.$n with n set to ':_PARENT' returns the _PARENT member. That is the base stash every request starts from.\n\nA template author can change the variables that later requests on the same Template object see, including other users' requests.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155601",
+      "description": "Template::Directive versions before 3.107 for Perl let the string Template::Iterator in FOREACH data make template processing fail.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe code generated for FOREACH uses the list value as an existing iterator when UNIVERSAL::isa() reports it as a Template::Iterator. That is also true of the class name as a plain string once the class is loaded, which any earlier FOREACH does, so the string is called as an iterator object and the loop dies.\n\nAn attacker who stores the string Template::Iterator in a value that a template loops over, such as a form field, makes that page fail for every visitor until the value is removed.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155602",
+      "description": "Template::Plugin::Date versions before 3.107 for Perl do not restore the process locale when strftime() dies in format().\n\nGiven a locale, format() switches the whole process to it before formatting and switches back afterwards, with nothing to catch an error in between. An all-digit time too large for localtime(), such as a nanosecond timestamp, leaves the date empty, so strftime() dies before the switch back.\n\nA remote user who supplies such a time can leave the process in the template's locale for every later request it serves, changing date, format filter and case filter output for other users.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155603",
+      "description": "Template::Plugins versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled when a chained plugin provider declines a plugin.\n\nTemplate::Plugins loads plugins for the USE directive.\n\nfetch() puts the Template::Context at the front of the caller's argument list before it knows whether it can serve the request, and leaves it there when it declines. When LOAD_PLUGINS chains two providers and the first declines, the second adds the context again. The plugin then receives it in place of the template's first argument, so the template can read the private context back from the plugin.\n\nA template author can use that context to run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155605",
+      "description": "Template::Provider versions before 3.107 for Perl serve a cached template from outside a per-request INCLUDE_PATH when the requested name spells its relative path.\n\nTemplate::Provider loads and compiles templates for Template Toolkit.\n\n_fetch() caches each compiled file template under its path, the INCLUDE_PATH directory joined with the name, and _fetch_path() looks a requested name up in that cache before searching the INCLUDE_PATH. With a relative directory such as tenants/alice, that cache key is also a valid template name.\n\nWhere an application reuses one Template object and picks a relative INCLUDE_PATH per request, such as per tenant, a user who controls the template name can render another tenant's templates once they are cached.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155606",
+      "description": "Template::Directive versions before 3.107 for Perl leak one request's variables into later requests when LAST or NEXT is used inside a MACRO.\n\nTemplate::Directive generates the Perl code for template directives.\n\nA MACRO body is compiled into an eval between calls that localise and restore the variable stash. A LAST, NEXT or BREAK in the body becomes a Perl loop jump that leaves the eval and the macro before the stash is restored. process() then restores only one level, so the context stays on the request's stash.\n\nLater requests on the same Template object see the earlier request's variables, such as a signed-in user's name or CSRF token, wherever they do not set them themselves.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155607",
+      "description": "Template::Stash::XS versions before 3.107 for Perl store auto-vivified hashes under a mis-encoded UTF-8 key, so data written for one name is read under another.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen an assignment such as notes.$name.text = value creates the intermediate hash, dotop() stores it without marking the key as UTF-8. A non-ASCII key is stored under its UTF-8 bytes read as Latin-1 characters, a different key that ordinary lookups miss. The hash slice fetch has the same omission.\n\nWhere a template keys shared data by a user name, a user who registers the Latin-1 spelling of another user's name can read what the template stored for that user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155608",
+      "description": "Template::Directive versions before 3.107 for Perl let a list item with import or loop keys take over later items and the loop iterator in short-form FOREACH.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe short form [% FOREACH list %] copies each hash item's keys into the loop's variables by looking up import on the stash, which finds a variable named import before the hash method. The loop iterator is set only once, before the first item. An item with an import key therefore stops every later item being imported, and an item with a loop key replaces the iterator.\n\nA user who can add an item with chosen keys to such a list can repeat it in place of every later row and set the loop.count and other iterator values printed on the page.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155609",
+      "description": "Template::Plugin::String versions before 3.107 for Perl allow regular expression denial of service via the pop() and shift() argument.\n\nTemplate::Plugin::String is an object-oriented interface for string manipulation.\n\npop() and shift() are documented to remove a literal suffix or prefix, but interpolate their argument unquoted into a substitution, so it is matched as a regular expression.\n\nA remote user who supplies that argument can cause catastrophic backtracking that exhausts CPU in the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155610",
+      "description": "Template::Parser versions before 3.107 for Perl allow a template file name containing a line feed to run Perl with EVAL_PERL disabled.\n\nTemplate::Parser compiles template documents into Perl code.\n\nlocation() writes the template's file name unescaped into the #line comment emitted before each directive, which the default FILE_INFO option enables. A line feed in the name ends the comment, so the rest of the name is compiled as Perl. With directive debugging on, _parse() also writes the name unescaped into a single-quoted string, where a quote breaks out the same way.\n\nSomeone who can name a file that the application later renders as a template can run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155611",
+      "description": "Template::VMethods versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a use after free in the list sort method.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nlist.sort reads items from the caller's live list without holding a reference to them. Sorting a String plugin object runs its output filter, where template code can splice the remaining items out of the list and free them while the sort still uses them. Several other list methods and the List and URL plugins share this pattern.\n\nA template author can crash the rendering process, or place the Template::Context in a freed slot and use it to run arbitrary Perl.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155612",
+      "description": "Template::Directive versions before 3.107 for Perl loop forever when NEXT inside TRY or CATCH skips the last FOREACH item.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe generated FOREACH loop ends when its error variable holds the end-of-list status that NEXT fetches from the iterator. TRY and anonymous BLOCK declare their own variable of the same name, so a NEXT inside them stores that status where the loop never sees it. On the last item the body runs again with an undefined item, and FOREACH has no iteration limit.\n\nA remote user who makes the last item take such a NEXT, for example with a date that fails to format, can hold the rendering process in an endless loop.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155613",
+      "description": "Template::VMethods versions before 3.107 for Perl allow memory exhaustion via unbounded counts in the list first, last and slice methods.\n\nTemplate::VMethods implements the virtual methods that templates call on variables.\n\nfirst and last use their count, and slice its bounds, directly as a Perl slice range without limiting them to the size of the list. The result is padded with undef to the requested size, so memory grows with the number rather than with the list.\n\nA remote user whose number reaches one of these methods, such as a page size, can exhaust memory and end the process with an out of memory error that no eval can catch.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155614",
+      "description": "Template::Filters versions before 3.107 for Perl allow templates to write files outside OUTPUT_PATH via a redirect file name that changes after its check.\n\nTemplate::Filters implements the post-processing filters for template blocks, including redirect, which writes the output of a FILTER block to a file below OUTPUT_PATH.\n\nThe redirect filter rejects a file name containing ../ when the filter is created, but reads the name again only after the FILTER block has run. A name with overloaded stringification, such as a String plugin object or the error exception in a CATCH block, can be extended inside the block, so the name opened is not the name checked. INSERT and USE check and then read their names in the same way.\n\nA template author can create or overwrite any file the rendering process can write, with chosen content.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155615",
+      "description": "Template::Stash versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a hash slice of the root stash.\n\nTemplate::Stash is the store for template variables.\n\nThe hash slice branch of _dotop lacks the check that keeps virtual methods off the root stash, so a list used as a top-level variable name slices the stash itself. The slice returns a MACRO's code reference uncalled, and PROCESS of that reference calls it with the live Template::Context. The XS stash reaches the same code through getref.\n\nA template author can use the context to turn EVAL_PERL back on and run arbitrary Perl, also in later requests on the same Template object.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155616",
+      "description": "Template::Exception versions before 3.107 for Perl allow CPU exhaustion via an exception type ending in many dots in select_handler.\n\nTemplate::Exception is the exception class behind THROW, TRY and CATCH.\n\nTo find the closest CATCH handler, select_handler strips the last dotted element from the exception type with a regex until a handler matches. Each trailing dot costs one pass, and each pass rescans the letters before the dots from every start position, so the cost is cubic in the length of the type.\n\nA remote user whose value becomes part of a thrown exception type can tie up the rendering process for seconds of CPU per request.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155617",
+      "description": "Template::Plugin::Dumper versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a Sortkeys code reference.\n\nTemplate::Plugin::Dumper is the plugin interface to Data::Dumper.\n\nThe plugin passes every option, Sortkeys and Freezer included, to the Data::Dumper object unchecked, and get_dump_obj returns that object to the template. Data::Dumper calls a code reference given as Sortkeys with each hash it dumps, so a template-made closure used to dump the plugin itself receives the plugin's private Template::Context.\n\nA template author can use that context to turn EVAL_PERL back on and run arbitrary Perl in the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155618",
+      "description": "Template::Stash::Context versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled by overwriting the _CLASS stash member.\n\nTemplate::Stash::Context is an alternative variable stash that lets templates choose list or scalar context.\n\nThe stash reads and writes an object as a raw hash when its class matches the _CLASS member. That member sits among the template variables, and a macro argument such as _CLASS = 'Template::Context' replaces it inside the macro. A template can then read the private members of other objects and set EVAL_PERL on the live Template::Context.\n\nA template author can run arbitrary Perl through the perl filter, in the current request and in later requests on the same Template object.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155619",
+      "description": "Template::Parser versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via a quoted BLOCK name containing a newline.\n\nTemplate::Parser compiles template documents into Perl code.\n\nThe grammar strips the quotes from a quoted BLOCK name with a pattern that does not match across a newline, so a name containing one keeps its quotes. The name is then written unescaped between single quotes in the generated Perl, for a BLOCK inside a VIEW and in compiled template files, so the text after the inner quote runs as Perl code.\n\nA template author can run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155621",
+      "description": "Template::Stash::XS versions before 3.107 for Perl read freed memory when a macro called by the list join virtual method frees the list being joined.\n\nTemplate::Stash::XS is the default XS implementation of the Template Toolkit variable store.\n\nWhen a dotted variable such as page.tags.join is evaluated, the list is held only by its parent hash. list_dot_join() calls any code reference found among the list items, and a macro passed in that way can delete the list from its parent, freeing it. The loop then keeps reading the freed list and its element array.\n\nA template author can crash the rendering process or write freed heap memory into the page.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155623",
+      "description": "Template::Directive versions before 3.107 for Perl allow templates to write private object members and run Perl with EVAL_PERL disabled via compiled BLOCK subs that accept any object as their context.\n\nTemplate::Directive generates the Perl code for template directives.\n\nThe sub compiled for each template and BLOCK checks only that its context argument is true. A template can call one of its own blocks through template.blocks with a View object in place of the Template::Context, choosing the stash the block uses. Variables the block sets are then stored directly in an object of the template's choosing, bypassing accessors and the private-member rule.\n\nA template author can overwrite private members of application objects, or set EVAL_PERL on the live Template::Context and run arbitrary Perl through the perl filter.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155624",
+      "description": "Template::Plugin::Filter versions before 3.107 for Perl allow templates to run Perl with EVAL_PERL disabled via an object passed to merge_config().\n\nTemplate::Plugin::Filter is the base class for plugin filters.\n\nmerge_config() checks only that its argument is true before copying it as a hash, and templates can call it. Passing the plugin object itself, as in f.merge_config(f), returns an unblessed copy that includes the private _CONTEXT member, the live Template::Context.\n\nA template author can use that context to load a new Template engine with EVAL_PERL enabled and run arbitrary Perl with the permissions of the rendering process.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-155684",
+      "description": "Template::Provider versions before 3.107 for Perl allow memory exhaustion via an unbounded cache of missing template names.\n\nTemplate::Provider loads and compiles templates.\n\nEach template name that is not found is added to a negative cache, and an entry is only removed when the same name is requested again. CACHE_SIZE does not apply to this cache. With COMPILE_DIR or COMPILE_EXT set, each missing name also adds an entry to the cache of compiled file paths, which is never pruned.\n\nA remote user who can choose the name of an included template, as in INCLUDE $page, can grow the memory of a persistent process without bound by requesting distinct missing names.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "3.107",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-156441",
@@ -1111455,6 +1113204,46 @@
       }
     },
     {
+      "cve_id": "CVE-2026-159183",
+      "description": "SQL::Abstract versions from 1.69 before 2.000004 for Perl allow SQL injection via a hashref column value in insert and update.\n\nA hashref column value is expanded as an SQL expression instead of being bound. Its keys are read as operators, and both the keys and their arguments can end up in the SQL text. A decoded JSON object such as `{\"-literal\":[\"(SELECT ...)\"]}` or `{\"-and\":[\"is_admin = 1\",2]}` is such a value.\n\nHashref and arrayref column values in the rowvalues rows of SQL::Abstract::Plugin::ExtraClauses, and in the -values rows of insert, are expanded the same way, as are a rowvalues row that is itself a hashref and a -op key in the hash passed to update().\n\nupdate() with a hashref column value is affected from version 1.69. insert(), the rowvalues rows and the -op key are affected from version 1.90_01.\n\nAn attacker who controls a column value, for example in a JSON request body, can copy data from other tables into the row, or set other columns in an update.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "2.000004",
+              "status": "affected",
+              "version": "1.69",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": 0.00347,
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-89"
+        ],
+        "cpe_count": 0,
+        "reference_count": 3
+      }
+    },
+    {
       "cve_id": "CVE-2026-15143",
       "description": "A flaw was found in the file_type content detector of guardrails-detectors. This vulnerability allows a remote attacker to supply an arbitrary XML Schema Definition (XSD) string, which is processed without proper restrictions. This can lead to server-side requests to arbitrary URLs or local file reads, potentially resulting in sensitive information disclosure, such as cloud provider credentials or access to internal network services.",
       "cvss_score": 9.3,
@@ -1112085,6 +1113874,64 @@
       }
     },
     {
+      "cve_id": "CVE-2026-160284",
+      "description": "Mojo::DOM versions before 9.53 for Perl allow CPU exhaustion via HTML with many unterminated comments or processing instructions.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nFor each \"<!--\" or \"<?\" the parser searches the rest of the document for the end of the token. When there is none it treats the \"<\" as text and repeats the search at the next one, in time quadratic in their number.\n\nAn attacker who supplies HTML to an application that parses it can block the process for seconds with a document of a few tens of kilobytes.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.53",
+              "status": "affected",
+              "version": "0",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
+      "cve_id": "CVE-2026-160285",
+      "description": "Mojo::DOM versions from 4.90 before 9.50 for Perl do not escape the content of title and textarea elements, allowing cross-site scripting through sanitized HTML.\n\nMojo::DOM is an HTML and XML DOM parser with CSS selectors.\n\nEntities in these elements are decoded when the document is parsed, and the decoded text is written out unescaped. An escaped end tag such as \"&lt;/title&gt;\" becomes a real one, and the text after it becomes markup.\n\nAn application that removes unwanted elements from untrusted HTML with Mojo::DOM does not see the hidden markup, and the output can run scripts in the browser of a user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "9.50",
+              "status": "affected",
+              "version": "4.90",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
+    },
+    {
       "cve_id": "CVE-2026-160301",
       "description": "Catalyst::Plugin::CSRFToken versions from 1.001 before 1.100 for Perl expose a stable CSRF token to a BREACH compression oracle.\n\nCatalyst::Plugin::CSRFToken provides CSRF protection for Catalyst applications.\n\ncsrf_token generates one token per session and form ID and returns the same value on every call for that token's lifetime. When a response carrying the token also echoes attacker-controlled input and is compressed, the chosen values and the resulting compressed lengths form a BREACH oracle.\n\nAn attacker able to query it can recover the token and pass the CSRF check.",
       "cvss_score": null,
@@ -1112205,6 +1114052,35 @@
         "cpe_count": 0,
         "reference_count": 2
       }
+    },
+    {
+      "cve_id": "CVE-2026-160917",
+      "description": "Net::SAML2 versions from 0.86 before 0.91 for Perl allow SAML authentication bypass via an IdP-signed element nested in a forged Assertion when part of the Response is encrypted.\n\nnew_from_xml trusts an element when a Signature anywhere in the Response references its ID and verification of that element succeeds. Verification succeeds when any signature inside the element is valid, so a forged Assertion carrying an IdP-signed element, such as in its Advice, is trusted through a second Signature the IdP never made.\n\nThe check before decryption rejects that second Signature unless it or the forged Assertion is encrypted. Decryption requires key_file, so calls without key_file are not affected.\n\nAn attacker holding any element signed by the IdP, such as their own Assertion or the IdP's signed metadata, can authenticate as any user.",
+      "cvss_score": null,
+      "cvss_severity": null,
+      "cvss_vector": null,
+      "affected": [
+        {
+          "vendor": "",
+          "product": "",
+          "versions": [
+            {
+              "lessThan": "0.91",
+              "status": "affected",
+              "version": "0.86",
+              "versionType": "custom"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": true,
+      "in_watchlist": true,
+      "in_patchthis": false,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": false,
+      "probability_score": null
     },
     {
       "cve_id": "CVE-2026-16028",
@@ -1636075,7 +1637951,7 @@
     },
     {
       "cve_id": "CVE-2026-83797",
-      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to execute code over a network.",
+      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to elevate privileges over a network.",
       "cvss_score": 8.8,
       "cvss_severity": "HIGH",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
@@ -1810991,7 +1812867,7 @@
     },
     {
       "cve_id": "CVE-2026-97805",
-      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to execute code over a network.",
+      "description": "Out-of-bounds read in Windows Partition Management Driver allows an unauthorized attacker to elevate privileges over a network.",
       "cvss_score": 9.8,
       "cvss_severity": "CRITICAL",
       "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:U/RL:O/RC:C",
