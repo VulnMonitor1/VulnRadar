@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:01:41+00:00",
+  "generated_at": "2026-12-29T08:10:55+00:00",
   "count": 8940,
   "items": [
     {
@@ -1074645,7 +1074645,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -1109638,7 +1109638,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
@@ -1110552,7 +1110552,7 @@
       ],
       "watchlist_hit": false,
       "in_watchlist": false,
-      "in_patchthis": false,
+      "in_patchthis": true,
       "is_critical": false,
       "priority_label": "",
       "matched_terms": [],
