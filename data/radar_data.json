@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T17:10:04+00:00",
-  "count": 8940,
+  "generated_at": "2026-12-29T23:29:48+00:00",
+  "count": 8942,
   "items": [
     {
       "cve_id": "CVE-2022-0028",
@@ -1114083,6 +1114083,64 @@
       "probability_score": 0.00327
     },
     {
+      "cve_id": "CVE-2026-161211",
+      "description": "The Nu Html Checker (vnu) checks HTML, CSS, and SVG documents for conformance. Prior to 26.12.22, web-service deployments using nu.validator.servlet.Main, vnu.war, or the Docker image accepted untrusted schema locations through the schema and preset request parameters. The checker fetched and compiled the referenced schemas. When processing Schematron schemas with bundled Saxon 9.1, an unauthenticated remote attacker could execute commands with the checker service account\u2019s privileges or disclose local files readable by that account. The nu.validator:validator Maven artifact with its declared Saxon-HE dependency blocks command execution through Java extensions but remains affected by local-file disclosure. Standalone command-line use is not affected when only a trusted operator selects schemas, but services that pass untrusted schema locations to the command-line checker or SimpleDocumentValidator are affected. This issue is fixed in version 26.12.22.",
+      "cvss_score": 9.8,
+      "cvss_severity": "CRITICAL",
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "affected": [
+        {
+          "vendor": "validator",
+          "product": "validator",
+          "versions": [
+            {
+              "version": "< 26.12.22",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "nu.validator",
+          "product": "validator",
+          "versions": [
+            {
+              "version": "< 26.12.22",
+              "status": "affected"
+            }
+          ]
+        },
+        {
+          "vendor": "validator",
+          "product": "vnu-jar",
+          "versions": [
+            {
+              "version": "< 26.12.22",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.02955,
+      "kev": {
+        "cveID": "CVE-2026-161211",
+        "vendorProject": "Validator",
+        "product": "Nu.Validator",
+        "vulnerabilityName": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      }
+    },
+    {
       "cve_id": "CVE-2026-16028",
       "description": "Protocol::HTTP2 versions before 1.14 for Perl allow memory exhaustion via closed streams that stream_state never removes from the connection stream table.\n\nWhen a stream reaches the CLOSED state, stream_state returns the concurrency slot and clears most of the stream's keys, but the entry itself stays in the connection stream table and nothing in the distribution removes it. Stream identifiers increase monotonically, so a peer can open and close streams on one connection indefinitely, each close leaving a residual entry that is retained for the life of the connection.\n\nSETTINGS_MAX_CONCURRENT_STREAMS does not bound this. That setting caps how many streams are live at once and is enforced, while the growth is made of streams the cap has already released, so it accumulates with concurrency never exceeding one. The client keeps the same table and grows the same way against a hostile server.\n\nMeasured against a server built on this module, roughly 920 bytes are retained per closed stream for about 19 bytes on the wire, so 100,000 sequential streams on one connection grow server resident memory by about 88 MiB. The streams are ordinary requests that the application accepts and completes.",
       "cvss_score": 7.5,
@@ -1312842,6 +1312900,56 @@
         ],
         "cpe_count": 93,
         "reference_count": 3
+      }
+    },
+    {
+      "cve_id": "CVE-2026-52728",
+      "description": "GenericObject is a plugin for GLPI that lets users define and manage custom asset types. In versions 2.12.0 through 2.14.14, the GLPI GenericObject plugin incorporates a custom object type's name into generated PHP locale code without safely handling it as data. An authenticated user with permission to update object types can inject PHP that executes on the server. The injection occurs during locale-file generation after a custom type is renamed. Version 2.14.15 fixes the issue.",
+      "cvss_score": 8.9,
+      "cvss_severity": "HIGH",
+      "cvss_vector": "CVSS:4.0/AV:N/AC:L/AT:P/PR:H/UI:N/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H",
+      "affected": [
+        {
+          "vendor": "pluginsglpi",
+          "product": "genericobject",
+          "versions": [
+            {
+              "version": ">= 2.12.0, < 2.14.15",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "watchlist_hit": false,
+      "in_watchlist": false,
+      "in_patchthis": true,
+      "is_critical": false,
+      "priority_label": "",
+      "matched_terms": [],
+      "active_threat": true,
+      "probability_score": 0.00685,
+      "kev": {
+        "cveID": "CVE-2026-52728",
+        "vendorProject": "pluginsGLPI",
+        "product": "GenericObject",
+        "vulnerabilityName": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "dateAdded": "2026-12-29",
+        "shortDescription": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnerability has been observed chained with a separate authorization weakness to achieve unauthenticated remote code execution.",
+        "requiredAction": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+        "dueDate": "2027-01-01",
+        "knownRansomwareCampaignUse": "Unknown"
+      },
+      "nvd": {
+        "cvss_v3_score": null,
+        "cvss_v3_severity": null,
+        "cvss_v2_score": null,
+        "cvss_v2_severity": null,
+        "cwe_ids": [
+          "CWE-78",
+          "CWE-94"
+        ],
+        "cpe_count": 0,
+        "reference_count": 4
       }
     },
     {
