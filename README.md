@@ -22,9 +22,9 @@
 <!-- METRICS START -->
 | 📊 **CVEs Tracked** | 🚨 **Critical** | ⚠️ **In KEV** | 🔥 **Exploit Intel** |
 |:---:|:---:|:---:|:---:|
-| 9032 | 126 | 961 | 984 |
+| 9032 | 126 | 961 | 985 |
 
-_Last scanned: 2026-12-31 17:52 UTC_
+_Last scanned: 2026-12-31 23:29 UTC_
 <!-- METRICS END -->
 
 </div>
